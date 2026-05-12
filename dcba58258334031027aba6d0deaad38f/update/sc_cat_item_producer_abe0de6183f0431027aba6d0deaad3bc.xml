@@ -74,7 +74,41 @@
         <sc_ic_item_staging/>
         <sc_ic_version/>
         <sc_template/>
-        <script/>
+        <script><![CDATA[var userSysID = gs.getUserID();
+var courseScheduleID = producer.delivery_plan;
+
+// 1) Verifica duplicidade na mesma agenda (Story anterior)
+var grCheckSchedule = new GlideRecord('x_1902784_course_0_enrollment');
+grCheckSchedule.addActiveQuery();
+grCheckSchedule.addQuery('opened_by', userSysID);
+grCheckSchedule.addQuery('delivery_plan', courseScheduleID);
+grCheckSchedule.query();
+
+if (grCheckSchedule.next()) {
+    gs.addErrorMessage('You already have an enrollment for this training schedule.');
+    current.setAbortAction(true);
+} else {
+    // 2) Verifica limite de 3 matrículas no curso (Story 8)
+    var grSchedule = new GlideRecord('x_1902784_course_0_delivery_plan');
+    grSchedule.get(courseScheduleID);
+    var courseID = grSchedule.getValue('course');
+
+    var grCheckCourse = new GlideRecord('x_1902784_course_0_enrollment');
+    grCheckCourse.addQuery('opened_by', userSysID);
+    grCheckCourse.addQuery('delivery_plan.course', courseID);
+    grCheckCourse.query();
+
+    // Contagem manual
+    var count = 0;
+    while (grCheckCourse.next()) {
+        count++;
+    }
+
+    if (count >= 3) {
+        gs.addErrorMessage('You have reached the maximum number of enrollments (3) for this course.');
+        current.setAbortAction(true);
+    }
+}]]></script>
         <short_description>Select this service to register for existing courses.</short_description>
         <show_variable_help_on_load>false</show_variable_help_on_load>
         <start_closed>false</start_closed>
@@ -83,14 +117,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-11 22:24:25</sys_created_on>
         <sys_id>abe0de6183f0431027aba6d0deaad3bc</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>76</sys_mod_count>
         <sys_name>Course Center</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>sc_cat_item_producer_abe0de6183f0431027aba6d0deaad3bc</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-12 13:55:06</sys_updated_on>
+        <sys_updated_on>2026-05-12 19:53:46</sys_updated_on>
         <table_name>x_1902784_course_0_enrollment</table_name>
         <taxonomy_topic/>
         <template/>
@@ -98,7 +132,7 @@
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>16</version>
+        <version>76</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>

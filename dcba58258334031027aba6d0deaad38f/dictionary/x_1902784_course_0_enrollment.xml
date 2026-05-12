@@ -2,6 +2,7 @@
     <element db_object_id="97c1aca18374031027aba6d0deaad319" extends="task" label="Enrollment" max_length="40" name="x_1902784_course_0_enrollment" type="collection">
         <element label="Registration Date" max_length="32" name="registration_date" reference="x_1902784_course_0_training_schedule" type="reference"/>
         <element label="Instructor" max_length="32" name="instructor" reference="sys_user" type="reference"/>
+        <element label="Date Course" max_length="32" name="date_course" reference="x_1902784_course_0_training_schedule" type="reference"/>
         <element label="Student" max_length="32" name="student" reference="sys_user" type="reference"/>
         <element label="Course Name" max_length="32" name="course_name" reference="x_1902784_course_0_course_registration" type="reference"/>
         <element label="Approval Status" max_length="40" name="approval_status" type="string"/>
