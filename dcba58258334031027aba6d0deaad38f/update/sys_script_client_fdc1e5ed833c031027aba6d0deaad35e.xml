@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Verify Duplicate Schedule</name>
+        <order/>
+        <script><![CDATA[function onSubmit() {
+    var course = g_form.getValue('course');
+    var date   = g_form.getValue('date_course');
+    var sysId  = g_form.getUniqueValue();
+
+    if (!course || !date) return true;
+
+    if (sessionStorage.getItem('sn_validated') === 'true') {
+        sessionStorage.removeItem('sn_validated');
+        return true;
+    }
+
+    var ga = new GlideAjax('x_1902784_course_0.TrainingScheduleUtils');
+    ga.addParam('sysparm_name',   'checkDuplicate');
+    ga.addParam('sysparm_course', course);
+    ga.addParam('sysparm_date',   date);
+    ga.addParam('sysparm_sysid',  sysId || '-1');
+    ga.getXML(function(response) {
+        var answer = response.responseXML.documentElement
+                        .getElementsByTagName('response')[0]
+                        .getAttribute('answer');
+
+        if (answer == 'true') {
+            g_form.showFieldMsg('date_course',
+                'There is already a training course for this date.', 'error');
+        } else {
+            sessionStorage.setItem('sn_validated', 'true');
+            g_form.submit();
+        }
+    });
+
+    return false;
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 19:03:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fdc1e5ed833c031027aba6d0deaad35e</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>Verify Duplicate Schedule</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_script_client_fdc1e5ed833c031027aba6d0deaad35e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 20:50:16</sys_updated_on>
+        <table>x_1902784_course_0_training_schedule</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

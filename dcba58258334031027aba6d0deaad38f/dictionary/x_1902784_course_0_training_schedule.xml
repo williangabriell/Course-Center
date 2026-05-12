@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="cbad9ca98334031027aba6d0deaad3a0" label="Training Schedule" max_length="40" name="x_1902784_course_0_training_schedule" type="collection">
+        <element label="Instructor" max_length="32" name="instructor" reference="sys_user" reference_qual="roles=x_1902784_course_0.training_instructor^EQ" reference_qual_condition="roles=x_1902784_course_0.training_instructor^EQ" type="reference"/>
+        <element label="Course Name" max_length="32" name="course" reference="x_1902784_course_0_course_registration" type="reference"/>
+        <element label="Capacity" max_length="40" name="capacity" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element display="true" label="Date Course" max_length="40" name="date_course" type="glide_date"/>
+        <index name="index">
+            <element name="course"/>
+        </index>
+        <index name="index2">
+            <element name="instructor"/>
+        </index>
+        <index name="index3">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>

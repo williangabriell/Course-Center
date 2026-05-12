@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1902784_course_0.user" name="x_1902784_course_0.user">90ba58258334031027aba6d0deaad3a2</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 13:46:54</sys_created_on>
+        <sys_id>10ba58258334031027aba6d0deaad3aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>90ba58258334031027aba6d0deaad3a2</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_embedded_help_role_10ba58258334031027aba6d0deaad3aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 13:46:54</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

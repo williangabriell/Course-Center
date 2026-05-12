@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="43cbdca58334031027aba6d0deaad354" label="Course Registration" max_length="40" name="x_1902784_course_0_course_registration" type="collection">
+        <element display="true" label="Course Name" max_length="40" name="course_name" type="string"/>
+        <element label="Description PT-BR" max_length="4000" name="description_pt_br" type="string"/>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Description EN" max_length="4000" name="description_en" read_only="true" type="string"/>
+        <index name="index">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>
