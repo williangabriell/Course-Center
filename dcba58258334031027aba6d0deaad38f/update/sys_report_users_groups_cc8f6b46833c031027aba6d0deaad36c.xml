@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report_users_groups">
+    <sys_report_users_groups action="INSERT_OR_UPDATE">
+        <group_id display_value="Training Administrator" name="Training Administrator">7be3f2828374031027aba6d0deaad3a6</group_id>
+        <report_id display_value="Top 5 Instructors by Schedule">6a9ea3c2833c031027aba6d0deaad33c</report_id>
+        <sys_class_name>sys_report_users_groups</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 18:33:38</sys_created_on>
+        <sys_id>cc8f6b46833c031027aba6d0deaad36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>6a9ea3c2833c031027aba6d0deaad33c</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_report_users_groups_cc8f6b46833c031027aba6d0deaad36c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 18:33:38</sys_updated_on>
+        <user_id/>
+    </sys_report_users_groups>
+</record_update>

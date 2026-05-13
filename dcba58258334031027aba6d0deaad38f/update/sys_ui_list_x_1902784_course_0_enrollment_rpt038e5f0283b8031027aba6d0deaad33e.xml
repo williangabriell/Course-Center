@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1902784_course_0_enrollment" version="2" view="RPT038e5f0283b8031027aba6d0deaad33e">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1902784_course_0_enrollment" element="NULL" name="x_1902784_course_0_enrollment" parent="NULL" relationship="NULL" sys_domain="global" view="0b8e174683b8031027aba6d0deaad36d">cb8e174683b8031027aba6d0deaad36f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_id>4f8e174683b8031027aba6d0deaad370</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>course_name</element>
+            <list_id display_value="x_1902784_course_0_enrollment" element="NULL" name="x_1902784_course_0_enrollment" parent="NULL" relationship="NULL" sys_domain="global" view="0b8e174683b8031027aba6d0deaad36d">cb8e174683b8031027aba6d0deaad36f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_id>c38e174683b8031027aba6d0deaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>instructor</element>
+            <list_id display_value="x_1902784_course_0_enrollment" element="NULL" name="x_1902784_course_0_enrollment" parent="NULL" relationship="NULL" sys_domain="global" view="0b8e174683b8031027aba6d0deaad36d">cb8e174683b8031027aba6d0deaad36f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_id>4b8e174683b8031027aba6d0deaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>opened_by</element>
+            <list_id display_value="x_1902784_course_0_enrollment" element="NULL" name="x_1902784_course_0_enrollment" parent="NULL" relationship="NULL" sys_domain="global" view="0b8e174683b8031027aba6d0deaad36d">cb8e174683b8031027aba6d0deaad36f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_id>cf8e174683b8031027aba6d0deaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>date_course</element>
+            <list_id display_value="x_1902784_course_0_enrollment" element="NULL" name="x_1902784_course_0_enrollment" parent="NULL" relationship="NULL" sys_domain="global" view="0b8e174683b8031027aba6d0deaad36d">cb8e174683b8031027aba6d0deaad36f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_id>478e174683b8031027aba6d0deaad372</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>state</element>
+            <list_id display_value="x_1902784_course_0_enrollment" element="NULL" name="x_1902784_course_0_enrollment" parent="NULL" relationship="NULL" sys_domain="global" view="0b8e174683b8031027aba6d0deaad36d">cb8e174683b8031027aba6d0deaad36f</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_id>cb8e174683b8031027aba6d0deaad372</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1902784_course_0_enrollment</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 17:19:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>cb8e174683b8031027aba6d0deaad36f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1902784_course_0_enrollment</sys_name>
+            <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+            <sys_update_name>sys_ui_list_x_1902784_course_0_enrollment_RPT038e5f0283b8031027aba6d0deaad33e</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 17:19:34</sys_updated_on>
+            <sys_user/>
+            <view display_value="Rpt038e5f0283b8031027aba6d0deaad33e" name="RPT038e5f0283b8031027aba6d0deaad33e">0b8e174683b8031027aba6d0deaad36d</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>
