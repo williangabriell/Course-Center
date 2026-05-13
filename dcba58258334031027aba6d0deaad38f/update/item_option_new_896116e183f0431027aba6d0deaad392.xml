@@ -23,7 +23,7 @@
         <dynamic_value_field display_value="">61107ab183b4c31027aba6d0deaad379</dynamic_value_field>
         <enable_also_request_for>false</enable_also_request_for>
         <example_text/>
-        <field/>
+        <field>date_course</field>
         <global>false</global>
         <help_tag>More information</help_tag>
         <help_text/>
@@ -42,10 +42,10 @@
         <macro/>
         <macroponent/>
         <mandatory>true</mandatory>
-        <map_to_field>false</map_to_field>
+        <map_to_field>true</map_to_field>
         <mask_use_confirmation>false</mask_use_confirmation>
         <mask_use_encryption>false</mask_use_encryption>
-        <name>delivery_plan</name>
+        <name>date_course</name>
         <not_available_conversation>false</not_available_conversation>
         <order>100</order>
         <post_insert_script/>
@@ -85,14 +85,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-11 22:27:31</sys_created_on>
         <sys_id>896116e183f0431027aba6d0deaad392</sys_id>
-        <sys_mod_count>7</sys_mod_count>
-        <sys_name>Select the course schedule</sys_name>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>date_course</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>item_option_new_896116e183f0431027aba6d0deaad392</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-12 19:52:42</sys_updated_on>
+        <sys_updated_on>2026-05-13 12:00:11</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>

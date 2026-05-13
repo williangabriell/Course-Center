@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=54142000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>daily_instructor_enrollment_list</internal_name>
+        <label_cache>[{"name":"43be8053-4ea6-4cbf-9450-59f48c8d9053.Records","label":"3 - Look Up Records➛Enrollment Records","reference":"x_1902784_course_0_enrollment","reference_display":"Enrollment","type":"records","base_type":"records","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item.instructor.email","label":"2 - For Each➛Training Schedule Record➛Instructor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["ah_to"]}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item","label":"2 - For Each➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["record"],"43be8053-4ea6-4cbf-9450-59f48c8d9053":["conditions"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c2121fa4-c4d6-4137-8171-08a07e34e8b2.Records","label":"1 - Look Up Records➛Training Schedule Records","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"records","base_type":"records","usedInstances":{"ff3b9668-3d35-4dc8-86ac-d45a84697632":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Daily_1.run_start_date_time","label":"Trigger - Run Daily ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"c2121fa4-c4d6-4137-8171-08a07e34e8b2":["conditions"]},"attributes":{"test_input_hidden":"true"}}]</label_cache>
+        <master_snapshot>f9f05ff583b8c31027aba6d0deaad372</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Daily Instructor Enrollment List</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>06f05ff583b8c31027aba6d0deaad3ab</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 20:42:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>51530b7d8338c31027aba6d0deaad383</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>Daily Instructor Enrollment List</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_hub_flow_51530b7d8338c31027aba6d0deaad383</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:35</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_variable_value action="DELETE" query="document_key=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_flow_timer_trigger action="DELETE">
+        <active>true</active>
+        <day_of_month>1</day_of_month>
+        <day_of_week/>
+        <name/>
+        <published_version/>
+        <run_period/>
+        <run_start>2026-05-12 21:41:45</run_start>
+        <sys_class_name>sys_flow_timer_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>06f05ff583b8c31027aba6d0deaad3ab</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:35</sys_updated_on>
+        <time>1970-01-01 11:45:00</time>
+        <timer_type>11</timer_type>
+        <trigger_definition/>
+    </sys_flow_timer_trigger>
+    <sys_flow_trigger_auto_script action="DELETE" query="name=Trigger:06f05ff583b8c31027aba6d0deaad3ab^sys_idNOT IN06f05ff583b8c31027aba6d0deaad3ac"/>
+    <sys_flow_trigger_auto_script action="DELETE">
+        <active>true</active>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_time/>
+        <max_drift/>
+        <name>Trigger:06f05ff583b8c31027aba6d0deaad3ab</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek/>
+        <run_period/>
+        <run_start>2026-05-12 21:41:45</run_start>
+        <run_time>1970-01-01 11:45:00</run_time>
+        <run_type>daily</run_type>
+        <script><![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('06f05ff583b8c31027aba6d0deaad3ab');]]></script>
+        <sys_class_name>sys_flow_trigger_auto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>06f05ff583b8c31027aba6d0deaad3ac</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:35</sys_updated_on>
+        <time_zone/>
+        <trigger display_value="">06f05ff583b8c31027aba6d0deaad3ab</trigger>
+        <upgrade_safe>true</upgrade_safe>
+    </sys_flow_trigger_auto_script>
+    <sys_trigger_runner_mapping action="DELETE" query="identifier=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN95530b7d8338c31027aba6d0deaad384"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>51530b7d8338c31027aba6d0deaad383</id>
+        <name>Daily Instructor Enrollment List</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 20:42:11</sys_created_on>
+        <sys_id>95530b7d8338c31027aba6d0deaad384</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 20:42:11</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=95530b7d8338c31027aba6d0deaad384"/>
+    <sys_hub_flow_input action="DELETE" query="model=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_hub_flow_output action="DELETE" query="model=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN3cab8b7d8378c31027aba6d0deaad38a"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">51530b7d8338c31027aba6d0deaad383</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:18:28</sys_created_on>
+        <sys_id>3cab8b7d8378c31027aba6d0deaad38a</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:33</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21SXW/bMAz8K4OeM0NO0rXz24AhwB7WAm3Ql6IwaIlOBFAfk+W0XtH/XspWg62b4RceyePdQQ8vgqBDEo3YG4tiJYxLGB3QfgrI6IGMxjYtPQtOQ/JxEk2KI65EH73dow0EiYd7oIFBHzVG0dRSrsQJaMS7afihmYsZHNjMWvjmLpf110v5Wdb8f5JXzfaikZK76mhIR3SieXhciQCRd1NmfvnQMpl8A3qLWkm1WfMn5fpqW3dfNl291htAvGDCD07/1pL+4/dPJ/ic0GnUZ5v/hBER9I2j6Txx5CwX2xaeB/MbC1XEHlm8wqV5LlttBo5yWmB19EbhTUjGuwVJ0FHZUZ5G664XB1xr7GGkdF8CZWQcmA9D1pxVFEn93dE/3b4f3Bk3GyxN8groXEFK0XRjwiEnjoSWiVoLIRh3aEP0JzMvsxZbzbFVPfknPjqYg6tAZeEVRwTVjvHvM3wP0WQXP5mGl19n9+2vMd9dfBTF7WKaB0ooO4NUHtGgognpGx84vb+618c33qmuEMoCAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN34ab8b7d8378c31027aba6d0deaad393,b4ab8b7d8378c31027aba6d0deaad38d,cd1c0bbd8378c31027aba6d0deaad38d"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">51530b7d8338c31027aba6d0deaad383</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ff3b9668-3d35-4dc8-86ac-d45a84697632</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:18:28</sys_created_on>
+        <sys_id>34ab8b7d8378c31027aba6d0deaad393</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:33</sys_updated_on>
+        <ui_id>43be8053-4ea6-4cbf-9450-59f48c8d9053</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXTXPaMBD9K4zPwNjYmI9bJ2lmekgyk2RySVONLMmgqZBdWeYjDP+9K8s2BEhCKG2To1a72re778nyw9Lh1Bk6/ThwXex1+z3X9X3XDUOfYC+K/JBEbhRETtOReMLAU+NIMFhOscjNeo68gdvp9QNEklxlDLmISZUIMWFSgx/lWSrw4r50/7q5R8ZcUMWkM3x4bDopVpBCM+UMl1tbepEyJHDEBBxxZxA0rgyc5sHonwXvVmMSVEsk7dGJogaL23TYXDNJGaSKschY05lgSbFO1KK2KIbptRRrw5hDiUPHMc7zjD/B8X3X+MUMyiLM7tVLVPbJmsk44YRdp5on0losULuZiHwir2wBpsMsxrnQVYfBksMYKEsNZgOiRBTfjpPZTZXwgsuivHJTJASLeoW1VjzKNcvMLJhgZmBogtOUyxFKVTLlRTBgmbRHAhbtWCQzSJrxkWxjYoC3oUW4fQH288J8jxU3VVzCMRAMgLiAaSPb9AzYU3RliojIs2JDYZnZs5xV0Sv0KzcobdVlfci2CBwyoniqv0DAlJWlrJoHEbzrrilBEkm5yZltsJwyAYeqBYIZye85nEGXyzj2o0EY9ls+9butgJJ+qx9i0qJBF/eDcNAL/U6bazZZrX5kGmtmA/1dVZz6+OOEdbZZ+aFd2xu8r5WlxJ7ZSol5J5MYwP1PItMq/3gae0s1tuA3pEN6r5Kgu553liiNbOc2tLNL96MZesGZoM+u/gPAVcHXhmyNaPES3pKgscmx9Q3ofPpvwIekJwCiyPabS8Fl8QkGoKfhrfv65TXY4kEx/jVrCxvOyC57cUMnjafjb9lirhV/DwBZBd4CosadRbkHeHW/VseX1PVPRl2/8z7qAnEeljX6umt7Gly9tMzoKv8n44+3/YFdGwHe6rGm/tlxOb335uyYnFva9N8lzk1m2Z3zFwh24nfcC2Jr/k11jyG0zIesWNGM0xHT6+yVF030DIuf+/ZLdtUaKsr74zdh8Kr2Qm+tM9AAUiyDUW0+Cj14bOxeD17bmo+7Hb5JzUZF8w6FWEVe4nnjpsa4F3h5RfA6R8np4ITvr3/xeasav1c9Vf8/xU/QsRR+/A1nZLa4uQ8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=34ab8b7d8378c31027aba6d0deaad393"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">51530b7d8338c31027aba6d0deaad383</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:18:28</sys_created_on>
+        <sys_id>b4ab8b7d8378c31027aba6d0deaad38d</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:33</sys_updated_on>
+        <ui_id>c2121fa4-c4d6-4137-8171-08a07e34e8b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXS2/iMBD+KyjnCCWEUra3VatKe2iR2qqXqrIcxwFrjZ21HR5F/Pcdx06gQFtg2d326PE8vpn5ZuI8LQKWBRdBP+9GEY7P+udRlCRR1OslBMdpmvRIGqXdNAgDgccUNA1OOYXjBPPSnmco/hZ1zvtdRGSpNEURMgozwcQQaTKiWVmpZ0wXHM8fvdWDV2ndr1TIiPFMURFcPD2HQYEVBDRUBReLjSszLyjiOKXcerJ4WrcWXLh3Lq+Mt3OzAeojEs61VJnFEoUBnRkqMgqhcsw1DYMxFhk2Us0biaI4Gwi+EoyYMOAxsMozzV7AfT+yejmFtAh1d80R+XI5MRlJRuigMEwKJ3FA3aXk5VjcugRsoWmOS27qQoOkhKZktLCYLQiPKL8fyeldHfCaiSo9f8klwbw5YWMUS0tDte0F5XQMjtAYF4VtcqHkhFXGgGXcHnI4tHMupxBUs6FoY2KBt6FEuH0N8qtK/IgVs1ncgBswBkCMQ7eRK7oGLlVVmSDCS11dKCy08xUsq1qhX6VF6bL2+SFXIlDQRLHCfAeDCfWpLMO96H4WrShBpMiYjanXOA+pUE/3we1icYUZn6O4rUqBtMHKoErBsDFdLre5f6D1cWNxuY5735x3Gu8qhB+QVzI/IPHJBgTg/qcRMar8fBPyEeddwh8Qn5y/S4KzVb+1BCa6yq0xf5vNRzP0mlGevVrce4CrjQeWbK10/hZeT9DcxtjY4J0vv8E/JT0BUIZcvZngTFQfUAB6Gt5G7y+vbxs8qNq/Ym0lw5pssxe3jGy9HL9lq77W/N0DZG14D4haDw7lDuD1fq3de+omJ6Nu0jmMukCcp0WDvqnajgLX7yTbulr/xerjTX1g15pBvHxuqH95XMz40JgdG3NjNpODhnOdWe7m6g2CnfgV9sawhX9zukdg6uMhN6xoyrIhNavotVYmzRTzn7vuPbuaGarS++MXXffd2evFqzmDGUCKamjV+pMuhsfG9nqI20583Hb4IQwdVsXbF2JteYNnrbsG407gfkWwJobndPeE769/8XmrC79zeur6f4lfmGMp/PwbW20WP4UPAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=b4ab8b7d8378c31027aba6d0deaad38d"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">51530b7d8338c31027aba6d0deaad383</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>ff3b9668-3d35-4dc8-86ac-d45a84697632</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:20:24</sys_created_on>
+        <sys_id>cd1c0bbd8378c31027aba6d0deaad38d</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:33</sys_updated_on>
+        <ui_id>36b2c87e-51f7-4758-a943-f8788b92b8c7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y3W7TSBR+lbO+KiI1bpzf9oqlsIsEVKJd9oIga+wZJwPjGTMetw1VHgZxseJ6HyEvtmdsx44JDVUKiJUatUp8Zs6Z75zzfTO2X185nDqHTo+OvEEY98jQ87u+542643Hoj2NvNBx7BxF1Oo4kCcOZmkVK2+tzInJruLqKYz8cDwajfZ/6/f0ejUb7owGJ9mmvT0a9wXg48LsuNyxZLNCP8iwVZP6qckdLNOOCaiadw9dvOk5KNK5kmHYOr74YMvOUBYKETKDjsYryhEkDT48xxk2zWHmfET1lBl6usvkyO7sUXtNqkYBbIw5ZWF7HYZeGScpw0ZiIjHWchEhKjNLz2qIZoSdSNIYZlwZDPswyFXFiWAZmxoAlhAu44GYGBMrlXcfGu8z4B4Tgd22omGERIouIy4hTROSsmYOqpjj8tBmOZopH7CQ1XMmy0IaEYlVzJfJEviiztl1hMcmFWetKnmFclto0LW6jc8whPp2pi5erdZ9wWRSkSlCoiIj6ihijeZhjnkUjBSO6iRcUkGxMXIkJVtQ4IWnK5TRItTrnRWCEmbhTgRduLNQF+md8Kl0S2ZxcLDhxn6D9uDC/IprbBJ9jGHReFAUK3ucWU5lie3E7Nyj6jlOzSPPUPMTA56xKYdGpxHEw3kYr2mvosxazEchlcDD2usNRL4hUrrGqXmA04dKmmkUzRnPBNnVxVk2B02bKbkI5s6DgRQnqpgm1nK9JsNJIy1ZJ5OBWEjlDXZhSoKUiwFQwalmMvLYsrpHDd5dBBXRnHfwYrmNfs6CkcJVbsfg3NfAt5nuDQRgOwv7Qb4gyjmI6DOMBGUZ+Q4wL3NB0QvS7oNjQ1uh/sMntSvc70hmdHzwp0uvcGOXKGbdHkVMGf6/gbsug4neoFG5esiF391bkLpkIRgH2Tsxx169XtsbmTDAzYoBnkGG7XDhTwCvwax4dmKsckjwzOM3gSEs2rYOk91MUU7W2sh5/te//C0ndVjr97XssaYhHZoFRu91QuVxmWNQIiecWpFksYFNutw+4m1JPsUtyulLpDQpSS1xtVqcSY7aKWWnR367F8q5lQ4prx4h3d5C0DhLKBE940dxSr7cVAt3ad+a1Wh1Fa0L4jg8LbSreANLK8dGjTXzXULG327Fwx8Wfx8WDrQ+IbNDqdfhzyHgDTCvH379gY7iNjv07Ov7qdOxvb33UanaWh29ZZNYo+YzjbZ+K4dTkds1sk6JfmfFdjvJv464da9Rfy+Qa6g7uDvVf6VaWbG133G3vSYrOf8y2+efZ82crBt4AUr1ploA2EFbcm5lENMwb3nLTHPT7/uCOe+u7ZnpBu1SrNK1y23HnLEVf2izcVSPx57aJzl6cywLo3j24mkjAz4MH8IppHvP3OQOp8Mk5h5RwyQQI+2BNBJpAwcR5ptQ7+CuFx1IrIYq3zeUb42ziwPIzPm8zQ1ICfh34lEGsNA74HYwQLf+lfIpP+iHhlwpYZpYfAf01M+qw9DknGlgd/o+XMMk9z6cQ06CobOAHgUAYQZ4GzbygfMDP3Or7CMpoTUw0p+px8SKhijhxTsTyYwdzm+YsAZUBckniV6RkzHVCKP62YkTgRjNuFSONAspgpt6yw8lE2j/nqFkEnxgfljFWqC2zcEJdjxNIlp+NogokCgt7gKQoCoAlEng6ERtesyn+1BgGOauk0RZKGeIC9wMGe+sVcstIdTvtZwOIZcFRM45Ipqz1OgKhTDFXaRhYGiA+lTBAnEVRALuq2fIfbHAC5+yDHTidZ0+Pm5BrBb5fV3gf/+F+q6GuQmYzGoRzdxPCfZy/XtTFqnQ8hr3f6qxauSJ5ci3R8cXyk4IZMuq6PiLfWKuVto/u5mJVxCYjnLC4t3fvyFksFm/+A/6VUdAkGgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=cd1c0bbd8378c31027aba6d0deaad38d"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN78ab8b7d8378c31027aba6d0deaad391"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE">
+        <attributes/>
+        <block display_value="">bcab8b7d8378c31027aba6d0deaad38e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">51530b7d8338c31027aba6d0deaad383</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:18:28</sys_created_on>
+        <sys_id>78ab8b7d8378c31027aba6d0deaad391</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:33</sys_updated_on>
+        <ui_id>ff3b9668-3d35-4dc8-86ac-d45a84697632</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9LzonhmUb+boVGAr0sBXoil6GwqAlOhEmS5okJ/UM//dRsZMNPe5k85F8fE/kyGwfXR/Dq30IQR0NO/x4XzFlEkb/IzPQITswFbELbMXOoPsUj6MoeMFbqNaikpt1xcvtese3fJ3vIN9iWeGuKbIXFNbLME3UKlVwGoa3/2cQJ6Wlx0WkA0/aInp2GD+l4uCw1tCgpkELA/UrSSHfy3bP870oi01Z5Hmxq3izKRteyBJQbqju1vm0mP70BomdQn/npU9SUeQrhh8RjUQa1IIOuGIdGAnR+oEdou8J8Ajy2ejhXnFSJhIdS7UfQf0mbp7nqbBFciRwTt7DennIGRYnqwQ+u6ismZEIjV56hNV9Z77N8tMKsIVex9sKCOkD8aFLmpOKRVL7/WQvL7eBj8pc/S1JbQXoewQxetX0EUNaA2rsiKjuwDlljrXz9qyuzaSly46agqzV9kJD07llIJLwjJ4IskfCv1zhN/AqufhKNNQ8Xd3Xv/o0d/axKK5n01QQhFcuPhDdGRdx03u615kpzIchUahAA18T9nS78pQYaMlK/AtdrP+ZpP7Fpj8rN7WqLwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN19e05bf583b8c31027aba6d0deaad3f4"/>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>51530b7d8338c31027aba6d0deaad383</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{43be8053-4ea6-4cbf-9450-59f48c8d9053.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:27</sys_created_on>
+        <sys_id>19e05bf583b8c31027aba6d0deaad3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 21:41:27</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e192edb4-a467-4794-a141-c979608f8fd4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="DELETE" query="model=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_51530b7d8338c31027aba6d0deaad383"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_51530b7d8338c31027aba6d0deaad383"/>
+    <sys_hub_flow_snapshot action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>daily_instructor_enrollment_list</internal_name>
+        <label_cache>[{"name":"43be8053-4ea6-4cbf-9450-59f48c8d9053.Records","label":"3 - Look Up Records➛Enrollment Records","reference":"x_1902784_course_0_enrollment","reference_display":"Enrollment","type":"records","base_type":"records","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item.instructor.email","label":"2 - For Each➛Training Schedule Record➛Instructor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["ah_to"]}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item","label":"2 - For Each➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["record"],"43be8053-4ea6-4cbf-9450-59f48c8d9053":["conditions"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c2121fa4-c4d6-4137-8171-08a07e34e8b2.Records","label":"1 - Look Up Records➛Training Schedule Records","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"records","base_type":"records","usedInstances":{"ff3b9668-3d35-4dc8-86ac-d45a84697632":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Daily_1.run_start_date_time","label":"Trigger - Run Daily ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"c2121fa4-c4d6-4137-8171-08a07e34e8b2":["conditions"]},"attributes":{"test_input_hidden":"true"}}]</label_cache>
+        <master>true</master>
+        <name>Daily Instructor Enrollment List</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Daily Instructor Enrollment List">51530b7d8338c31027aba6d0deaad383</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f9f05ff583b8c31027aba6d0deaad372</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:34</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="DELETE" query="documentkey=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_variable_value action="DELETE" query="document_key=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT INf5f05ff583b8c31027aba6d0deaad374"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>f9f05ff583b8c31027aba6d0deaad372</id>
+        <name>Daily Instructor Enrollment List</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>f5f05ff583b8c31027aba6d0deaad374</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 21:41:45</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=f5f05ff583b8c31027aba6d0deaad374"/>
+    <sys_hub_flow_input action="DELETE" query="model=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_hub_flow_output action="DELETE" query="model=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT IN31f05ff583b8c31027aba6d0deaad387"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">f9f05ff583b8c31027aba6d0deaad372</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>31f05ff583b8c31027aba6d0deaad387</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:34</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21SXW/bMAz8K4OeM0NO0rXz24AhwB7WAm3Ql6IwaIlOBFAfk+W0XtH/XspWg62b4RceyePdQQ8vgqBDEo3YG4tiJYxLGB3QfgrI6IGMxjYtPQtOQ/JxEk2KI65EH73dow0EiYd7oIFBHzVG0dRSrsQJaMS7afihmYsZHNjMWvjmLpf110v5Wdb8f5JXzfaikZK76mhIR3SieXhciQCRd1NmfvnQMpl8A3qLWkm1WfMn5fpqW3dfNl291htAvGDCD07/1pL+4/dPJ/ic0GnUZ5v/hBER9I2j6Txx5CwX2xaeB/MbC1XEHlm8wqV5LlttBo5yWmB19EbhTUjGuwVJ0FHZUZ5G664XB1xr7GGkdF8CZWQcmA9D1pxVFEn93dE/3b4f3Bk3GyxN8groXEFK0XRjwiEnjoSWiVoLIRh3aEP0JzMvsxZbzbFVPfknPjqYg6tAZeEVRwTVjvHvM3wP0WQXP5mGl19n9+2vMd9dfBTF7WKaB0ooO4NUHtGgognpGx84vb+618c33qmuEMoCAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT IN3df05ff583b8c31027aba6d0deaad382,75f05ff583b8c31027aba6d0deaad385,f9f05ff583b8c31027aba6d0deaad381"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">f9f05ff583b8c31027aba6d0deaad372</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>ff3b9668-3d35-4dc8-86ac-d45a84697632</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>3df05ff583b8c31027aba6d0deaad382</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:41:43</sys_updated_on>
+        <ui_id>43be8053-4ea6-4cbf-9450-59f48c8d9053</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXXW/aMBT9KyjPFCUEAuVtaldpUj+ktupL11mO7YA142S2Q0sR/33XcRIiSDuQqNRqj74f9rn3nuM4jyuPU2/ijZOB7+NgOB75fhj6fhSFBAdxHEYk9uNB7HU9iecMIg2OBYPlAovcrl9QcOr3R+MBImmuNEM+YlKlQsyZNBBHuc4EXj6U4d+bPjLjgiomvcnjU9fLsIIjDFPeZLXl2hejwDETEHpfgtzCbJZZvUSFz9kum2mda+dIFbVQ/K7HXgyTlAGGBAvNut4cS4pNqpa1RTFMb6TYGGYcKpx4ng1+0fwVzh37Ni5hUBVhzlcvUdkmZ07OscF3RuXE5KoMJbOUE6ZdPyhLcC7MWdPmAm4yw1PpUlzZLjsV+Vxeu3Z49QbVVMCSw+goy2yhFnlZRnI3S59vK5QXXBY9KZ0iJVjUK2yM4nFuLJ6VxwSzQ0ZznGVcTlGm0gUvkgHLvDcVsOglIn2GQzWfyh4mFngP+op7F2A/L8wPWHFbxRVsA8kAiAtgCHIj1MC4opULRESuC4fCUru9vHXX00t9JrDWm8qh5ehPbnG7PpQVI9c0m0IUz8w32GLByuLW3b1kMvQ3lCOppNyi0A2tUCZgU7VEMGr5M4c96GqVJGF8GkXjk5CGw5MBJeOTcYTJCR0M8XgQnY6isN/jhs3X61/aYMNcYrirrWNvf0x5Fr2p5HnWbE5bw0qh7tgu2zYohRocTahQx1eSKhz++ZR6uPZcC/4hQDJ6l2TDDZ90qgxyvWwocFc0B/N8DwgVz28sMzvx8i1UJc0TzgRt+x5dWMfW96j/f36PPiXJARBFbnpcCi6LxwUA/Sj2++9fsadbPCvoteF+YcOa7GoAd0zaeT1YCXvAqZRwB2d37h2eFojVfV9QZvuur4ylAMKjCSDsH0cAq7rMupEtPa/ek3aaVfyrjcfb8UDBRkKwbhPYQWcGh57ZX+8KODxIwU2yOc/5G5w78sPzDUV2P/IKmEFqeR5y+kXPnE6Z2ZxeRdHUPGPxu81fMg5VgyrK+4BH7OBd2UbBRqKgFKSYhuE1X7EBPI9275Cg58yHXSF7YKnacYVfOrc1mFaE5TUCSmfTYjbNe+RHbS1JPjjig/HTfkmrYbVqsJrZl/j3O54Qnv4CcIU3SfYQAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=3df05ff583b8c31027aba6d0deaad382"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">f9f05ff583b8c31027aba6d0deaad372</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>ff3b9668-3d35-4dc8-86ac-d45a84697632</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>75f05ff583b8c31027aba6d0deaad385</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:34</sys_updated_on>
+        <ui_id>36b2c87e-51f7-4758-a943-f8788b92b8c7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Z3W7bNhR+lTNdpaijKpZ/k6suabcCaQPUWXfRFAIlUjZbitQoKokb+GGKXQy93iPkxXYoyZIdp67dZFiLxUhg65A85zvnfB8py2+vHE6dfadDB14vjDuk7/lt3/MG7eEw9IexN+gPvb2IOi1HkoThTM0ipe31ORG5NVxdxbEfDnu9wa5P/e5uh0aD3UGPRLu00yWDTm/Y7/ltlxuWzGa4jvIsFWT6plqOlmjCBdVMOvtv37WclGiMZJh29q9uDG0KVZCQCZx6SvSYGXg9h3wzBTNN7TVVUZ4waQI+Nx5XDo6qEXhxhCO4yKLyWg67NExShnBiIjLWchIiKTFKT2uLZoSeSNEYJlwadPk0y1TEiWEZmAkDlhAu4IKbCRAogbmO9XeZ8Y8Izm9bVzHDGkQWK5cRp4jIWTAHVUlx+EUzHB8RQ0ZG55HJdV1pxSOWldWkLCa5MIeLtnLCSWq4kuUSQ0IxX61EnshXZRGd2sFCJ/MMwbDU1sYmi8Ex8Xg0URev52Cfc1lUsaqKUBER9VU8YkRHk+ecCdtqmSchzm05xBjNw9xYmEgKgbOaOEEB1cbCmUywopUJSVMux0Gq1TkvAiL8xB0LvHBjoS5wfcbH0iWRzdXF7hH3OdqPCvMborlN/CW6wcWzlpNNs0NBsqxJH+sf/JFb9GUxluHY1UFBOLs40jw1TzHUOauSnbUq6e0N1/GZdhreLvhs5HcZ7A29dn/QCSKVa6y/FxhNuLTJZ9GE0VywVdWdVlNg1EzZToYbwG5kGBYBbkujkuCK7XhxLbwqByoB7m0pwJKGlf5OUXSm3BdKuYGp4NWaG3jLmvuC1r4PjdXK2Vhky2L6dwSDJMmCkvVVbkXwbxDS1+Tj9Xph2Au7fb/h4TCKaT+Me6Qf+Q3vLnDT1QnRH4Ji013Q0N6qQKrtZDtNbIBlrgncqEVOGfw+B7UOZyWSUCnc+eRNhSDSJ8+L6tYKad/piCqpCUYBNlNM8WCqIVljc2yZCTHAM8iwWy6cKuBVVgsrWjBVOSR5ZnCawZEl8S2ddZ3vV3cVHSrr0a1c+SGEef8C7K4/CEhDbDIJjPq2O0eXy6xot9Juwb3ZDFZFe3eH2+l9g9TrM1Ct1qGSNeLA/t5Q9WhurBTtr1d0ecStCHrhSPO+X3H9KNqxwAVPeEGIUvX3Lye6llPMW6JRFC3I6R6+W20QfE7ow8NVJNsQuvNtR9QDo384Ru+t/cLOeks8Cu+b0htEn1P65xucDrcmdfeB1P8TUnfX0ypaIlKWh+9ZZBaIfczxfljFMDK5jZmtEv2WGVvenHwd4Zz4oxrfbZi3EUDv4TblP+f//ZOdrKVS3F7eNRWd3u8WvkH4egsvg6+gqTg8MYm4weBfT18eN/zt33ED73W7fu+BwXfewdML2qZapWmV273t4uUOVNpsAnOK4Md1E52dOJcF9J1HcHUmAV9PnsAbpnnM/8gZSAUZyyElXDIBwj79IAJNoODMOVbqA/yWwjOplRDFDwrlbxLZmQPXn4EAMyQl4NeORwxipXHAb6GH6PpvyscKSEj4pQKWmetPgOs1M2q/XHNONLDa/S+v4Sz3PJ9CTIOi1oEfBAJhBHkaNPOC8ilM5lbvB1B6a3yiOVXPiqc9lccz50Rcf2phbuOcJaAyQHZJfIuUjLlOCMXPVtII3GjGrRalUUAZTNR7tn92Ju2fc9AEwe/jT0sfc9SWazihrscJJNefjaIKJOoTe4A0KQqAJRJ4UhLrXrMxftToBlmspNEWSuniAncVBjuLFXJLT3U77WsFiGXBQTOOSMZs6fEPQhljrtIwsDRAfCphgDiLogB2VbPrv7DBCZyzj3ZgNM1eHDUuFwr8uK7wLv7D46WGugqZzWgQTt1VCI9x/mJRZ/PS8Rh2fqqzWsoVyZNriQtfXf+pYIKM+lIfkW9sqZW2j+5qsMpjkxFOmD3aeXTgzGazd/8ALv/ZnmscAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=75f05ff583b8c31027aba6d0deaad385"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">f9f05ff583b8c31027aba6d0deaad372</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>f9f05ff583b8c31027aba6d0deaad381</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 21:41:45</sys_updated_on>
+        <ui_id>c2121fa4-c4d6-4137-8171-08a07e34e8b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX22rjMBD9leDnEOwkTdO+lYbCQttAU/pSipBlORGryF5JzqUh/74jS76QuN0YUmjZR41mNGdmzpHl153HIu/aG8dD38fBxfjS9wcD3x+NBgQHYTgYkdAPh6HX9QReUvDUOOQUlivMM7PeoODK71+Oh4gkmVQU+UhLzAQTc6TIgkZZ7h4xlXK8fXFRz86lM6tcyILxSFLhXb++db0US0ioqfSudwdbpyLmOKTcJHOQDyrQ27RconzP2u7rYZ1Hu5HIyEDxux7daCoiChhizBXtekssIqwTuS0tkuJoKnhlWDCh4UTPOG8Ue4e8Y9/4xRSqItTulUvkumXN8QRrPNMyIzqTzpUsEkaosv2IaIwzrm/rNuswTTVLhA2xZdvohGdL8Wjb4ZUHFMMBSwaDjGhqCjXIXRnxbJGsnwqUd0zkPXGbPCGYlyustWRhpg2enUc5XcJBaInT1BAjlcmK5cGAZdmbc1j0Yp6sIalic9HDxADvQV9x7w7sk9z8giUzVTzAMRAMgBgHhiA7QgX8y1u5QoRnKt+QWCh7lrfvemqrbjlWqqocWo7+ZAa37YOrGNmmmRAiWapv4IgVdcXtuyeJ5sKvKEcSETGDQtWUA8VRJ5rp4243wYxvUdCTmUBKY6lR7qDZku73xwpqGX1OceWVFeK6rZfWVK6T2ZHtvukAJ7PgbDKDOn6S0CD599NZe+XYFvxDPuTyU5JdVHxSCfDZ9rKmn2NNtOb5CRAKnk8NMzvh9iNUjuYxozxq+prcmY2Dr0n///yafEuSA6AI2ekxwZnInwYA9KvY739+xV4d8CynV8X93IYVOdYA7uik895aCSfAKZQwg9ydZ4unAWJx3+eUObzrC6MTwOBsAhj0zyOAXVlm2ciGnhevQTPNwv/d+ONDf6BgLSDYNwmsVc6gbc7+/ljAg1YKrpPN7kw+4NyZn40fKLL7lVfAAkJdPmT1i9YsmlNdZS+8okSvMf/dtO8Yh4pB5eV9wRN0+KlsR0ElUVAKklTB8Opv0ACeR8d3SNCz5nZXyAlYinY84E3nqQTTiNBdI6B0Os9nU79HfpVWR/LhGR+M3/ZLWgyrUYPFzH7En9v5hPD2F2CwK9DCEAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=f9f05ff583b8c31027aba6d0deaad381"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT INf1f05ff583b8c31027aba6d0deaad37f"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE">
+        <attributes/>
+        <block display_value="">bcab8b7d8378c31027aba6d0deaad38e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Daily Instructor Enrollment List">f9f05ff583b8c31027aba6d0deaad372</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>f1f05ff583b8c31027aba6d0deaad37f</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:34</sys_updated_on>
+        <ui_id>ff3b9668-3d35-4dc8-86ac-d45a84697632</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TTW+jMBD9Lz4TxJfydataVaq0u5XSqpdVFQ32kFhrbGqbpBTx33ccCK167AnmeebNew/TM9P6pvXu2dw4Jw+abf++RkzqgNF7zzTUyLZMeqwdi9gJVBvqvudZmqUVFAteiOWiSPPVYp2u0kWyhmSFeYHrMot3yI0VbhhoVEjXKOhefs7Aj1IJi5PIBixp82jZtv92JAUtSDei2qTJhufZMs+SJFsXabnMyzQTOaBYEqGCEhW1Pkzuvpn1XRNKO0qYgF/TzG5G6RFEZEnE8N2jFkjrK1AOI1aDFuCN7djW25YAiyAetermjqPUnuhY6H138oM2pkkSGiskQxzHw7ncTzmOcHUHHp6ImvvWTq38aCRHN0YhsIJW+duv2Njw2Hhp9DjioVTXaaPaWv8Zk2AzwfWzEdI6EoFNMBqkTz6qp6M5764q76W+hDIdKsNBzRV4b2XZ+qCnZ6iwJqJ9DU0j9WHfWHOSl2HSUscHRUVcKXOmpeGKxsCD8Jhyhfie8LsL/AJWBhe/iYaGh4i5zt0qcO7TC4W4f2uDktHZ5GE/xhBGuJWNv6EFJ5zkDq/h1o/cc6ZcOpLwHLCH678SDjq6QZJ/hc7G/gviP7HhP8siPW11AwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT INf1f05ff583b8c31027aba6d0deaad387"/>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>f9f05ff583b8c31027aba6d0deaad372</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{43be8053-4ea6-4cbf-9450-59f48c8d9053.Records}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_id>f1f05ff583b8c31027aba6d0deaad387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-12 21:41:45</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>e192edb4-a467-4794-a141-c979608f8fd4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="DELETE" query="model=f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_f9f05ff583b8c31027aba6d0deaad372"/>
+    <sys_hub_flow action="DELETE">
+        <sys_id>51530b7d8338c31027aba6d0deaad383</sys_id>
+        <latest_snapshot>f9f05ff583b8c31027aba6d0deaad372</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch11-12-16-2025_01-04-2026_2103.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN42f05ff583b8c31027aba6d0deaad3ca"/>
+    <sys_flow_trigger_plan action="DELETE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"42f05ff583b8c31027aba6d0deaad3ca","name":"plan","plan_signature":null}}</plan>
+        <plan_id>51530b7d8338c31027aba6d0deaad383</plan_id>
+        <snapshot>f9f05ff583b8c31027aba6d0deaad372</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-12 21:41:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>42f05ff583b8c31027aba6d0deaad3ca</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:35</sys_updated_on>
+        <trigger display_value="">06f05ff583b8c31027aba6d0deaad3ab</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=51530b7d8338c31027aba6d0deaad383"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_hub_flow_51530b7d8338c31027aba6d0deaad383</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_hub_flow"&gt;&lt;sys_hub_flow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=54142000,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;27800&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from&gt;9a41b6c2ff12101088e94ee9453bf1a4&lt;/copied_from&gt;&lt;copied_from_name&gt;FlowTemplate_Empty&lt;/copied_from_name&gt;&lt;description/&gt;&lt;display_name_after_preview/&gt;&lt;flow_priority/&gt;&lt;generation_source/&gt;&lt;internal_name&gt;daily_instructor_enrollment_list&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"43be8053-4ea6-4cbf-9450-59f48c8d9053.Records","label":"3 - Look Up Records➛Enrollment Records","reference":"x_1902784_course_0_enrollment","reference_display":"Enrollment","type":"records","base_type":"records","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item.instructor.email","label":"2 - For Each➛Training Schedule Record➛Instructor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["ah_to"]}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item","label":"2 - For Each➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["record"],"43be8053-4ea6-4cbf-9450-59f48c8d9053":["conditions"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c2121fa4-c4d6-4137-8171-08a07e34e8b2.Records","label":"1 - Look Up Records➛Training Schedule Records","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"records","base_type":"records","usedInstances":{"ff3b9668-3d35-4dc8-86ac-d45a84697632":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Daily_1.run_start_date_time","label":"Trigger - Run Daily ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"c2121fa4-c4d6-4137-8171-08a07e34e8b2":["conditions"]},"attributes":{"test_input_hidden":"true"}}]&lt;/label_cache&gt;&lt;master_snapshot&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/master_snapshot&gt;&lt;master_snapshot_digest/&gt;&lt;name&gt;Daily Instructor Enrollment List&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;pre_compiled&gt;false&lt;/pre_compiled&gt;&lt;remote_trigger_id&gt;06f05ff583b8c31027aba6d0deaad3ab&lt;/remote_trigger_id&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;show_draft_actions&gt;false&lt;/show_draft_actions&gt;&lt;show_triggered_flows&gt;false&lt;/show_triggered_flows&gt;&lt;status&gt;published&lt;/status&gt;&lt;substatus/&gt;&lt;sys_class_name&gt;sys_hub_flow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 20:42:11&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;51530b7d8338c31027aba6d0deaad383&lt;/sys_id&gt;&lt;sys_mod_count&gt;17&lt;/sys_mod_count&gt;&lt;sys_name&gt;Daily Instructor Enrollment List&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_hub_flow_51530b7d8338c31027aba6d0deaad383&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:35&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;updation_source/&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_flow_timer_trigger action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;day_of_month&gt;1&lt;/day_of_month&gt;&lt;day_of_week/&gt;&lt;name/&gt;&lt;published_version/&gt;&lt;run_period/&gt;&lt;run_start&gt;2026-05-12 21:41:45&lt;/run_start&gt;&lt;sys_class_name&gt;sys_flow_timer_trigger&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;06f05ff583b8c31027aba6d0deaad3ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:35&lt;/sys_updated_on&gt;&lt;time&gt;1970-01-01 11:45:00&lt;/time&gt;&lt;timer_type&gt;11&lt;/timer_type&gt;&lt;trigger_definition/&gt;&lt;/sys_flow_timer_trigger&gt;&lt;sys_flow_trigger_auto_script action="delete_multiple" query="name=Trigger:06f05ff583b8c31027aba6d0deaad3ab^sys_idNOT IN06f05ff583b8c31027aba6d0deaad3ac"/&gt;&lt;sys_flow_trigger_auto_script action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;business_calendar/&gt;&lt;condition/&gt;&lt;conditional&gt;false&lt;/conditional&gt;&lt;entered_time/&gt;&lt;max_drift/&gt;&lt;name&gt;Trigger:06f05ff583b8c31027aba6d0deaad3ab&lt;/name&gt;&lt;offset/&gt;&lt;offset_type&gt;0&lt;/offset_type&gt;&lt;run_as display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/run_as&gt;&lt;run_as_tz/&gt;&lt;run_dayofmonth&gt;1&lt;/run_dayofmonth&gt;&lt;run_dayofweek/&gt;&lt;run_period/&gt;&lt;run_start&gt;2026-05-12 21:41:45&lt;/run_start&gt;&lt;run_time&gt;1970-01-01 11:45:00&lt;/run_time&gt;&lt;run_type&gt;daily&lt;/run_type&gt;&lt;script&gt;&lt;![CDATA[sn_flow_trigger.FlowTriggerAPI.fireTimerTrigger('06f05ff583b8c31027aba6d0deaad3ab');]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_flow_trigger_auto_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;06f05ff583b8c31027aba6d0deaad3ac&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:35&lt;/sys_updated_on&gt;&lt;time_zone/&gt;&lt;trigger display_value=""&gt;06f05ff583b8c31027aba6d0deaad3ab&lt;/trigger&gt;&lt;upgrade_safe&gt;true&lt;/upgrade_safe&gt;&lt;/sys_flow_trigger_auto_script&gt;&lt;sys_trigger_runner_mapping action="delete_multiple" query="identifier=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN95530b7d8338c31027aba6d0deaad384"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;51530b7d8338c31027aba6d0deaad383&lt;/id&gt;&lt;name&gt;Daily Instructor Enrollment List&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 20:42:11&lt;/sys_created_on&gt;&lt;sys_id&gt;95530b7d8338c31027aba6d0deaad384&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-12 20:42:11&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=95530b7d8338c31027aba6d0deaad384"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN3cab8b7d8378c31027aba6d0deaad38a"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;51530b7d8338c31027aba6d0deaad383&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Daily&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:18:28&lt;/sys_created_on&gt;&lt;sys_id&gt;3cab8b7d8378c31027aba6d0deaad38a&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:33&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Daily"&gt;89142dc0c32222002841b63b12d3ae8a&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/21SXW/bMAz8K4OeM0NO0rXz24AhwB7WAm3Ql6IwaIlOBFAfk+W0XtH/XspWg62b4RceyePdQQ8vgqBDEo3YG4tiJYxLGB3QfgrI6IGMxjYtPQtOQ/JxEk2KI65EH73dow0EiYd7oIFBHzVG0dRSrsQJaMS7afihmYsZHNjMWvjmLpf110v5Wdb8f5JXzfaikZK76mhIR3SieXhciQCRd1NmfvnQMpl8A3qLWkm1WfMn5fpqW3dfNl291htAvGDCD07/1pL+4/dPJ/ic0GnUZ5v/hBER9I2j6Txx5CwX2xaeB/MbC1XEHlm8wqV5LlttBo5yWmB19EbhTUjGuwVJ0FHZUZ5G664XB1xr7GGkdF8CZWQcmA9D1pxVFEn93dE/3b4f3Bk3GyxN8groXEFK0XRjwiEnjoSWiVoLIRh3aEP0JzMvsxZbzbFVPfknPjqYg6tAZeEVRwTVjvHvM3wP0WQXP5mGl19n9+2vMd9dfBTF7WKaB0ooO4NUHtGgognpGx84vb+618c33qmuEMoCAAA=&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;daily&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN34ab8b7d8378c31027aba6d0deaad393,b4ab8b7d8378c31027aba6d0deaad38d,cd1c0bbd8378c31027aba6d0deaad38d"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Look Up Records"&gt;43400a1587003300663ca1bb36cb0b4b&lt;/action_type&gt;&lt;action_type_parent display_value="Look Up Records"&gt;d1c56ec50b30030085c083eb37673a50&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;43400a1587003300663ca1bb36cb0b4b&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;51530b7d8338c31027aba6d0deaad383&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;3&lt;/order&gt;&lt;parent_ui_id&gt;ff3b9668-3d35-4dc8-86ac-d45a84697632&lt;/parent_ui_id&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:18:28&lt;/sys_created_on&gt;&lt;sys_id&gt;34ab8b7d8378c31027aba6d0deaad393&lt;/sys_id&gt;&lt;sys_mod_count&gt;11&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:33&lt;/sys_updated_on&gt;&lt;ui_id&gt;43be8053-4ea6-4cbf-9450-59f48c8d9053&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/9VXTXPaMBD9K4zPwNjYmI9bJ2lmekgyk2RySVONLMmgqZBdWeYjDP+9K8s2BEhCKG2To1a72re778nyw9Lh1Bk6/ThwXex1+z3X9X3XDUOfYC+K/JBEbhRETtOReMLAU+NIMFhOscjNeo68gdvp9QNEklxlDLmISZUIMWFSgx/lWSrw4r50/7q5R8ZcUMWkM3x4bDopVpBCM+UMl1tbepEyJHDEBBxxZxA0rgyc5sHonwXvVmMSVEsk7dGJogaL23TYXDNJGaSKschY05lgSbFO1KK2KIbptRRrw5hDiUPHMc7zjD/B8X3X+MUMyiLM7tVLVPbJmsk44YRdp5on0losULuZiHwir2wBpsMsxrnQVYfBksMYKEsNZgOiRBTfjpPZTZXwgsuivHJTJASLeoW1VjzKNcvMLJhgZmBogtOUyxFKVTLlRTBgmbRHAhbtWCQzSJrxkWxjYoC3oUW4fQH288J8jxU3VVzCMRAMgLiAaSPb9AzYU3RliojIs2JDYZnZs5xV0Sv0KzcobdVlfci2CBwyoniqv0DAlJWlrJoHEbzrrilBEkm5yZltsJwyAYeqBYIZye85nEGXyzj2o0EY9ls+9butgJJ+qx9i0qJBF/eDcNAL/U6bazZZrX5kGmtmA/1dVZz6+OOEdbZZ+aFd2xu8r5WlxJ7ZSol5J5MYwP1PItMq/3gae0s1tuA3pEN6r5Kgu553liiNbOc2tLNL96MZesGZoM+u/gPAVcHXhmyNaPES3pKgscmx9Q3ofPpvwIekJwCiyPabS8Fl8QkGoKfhrfv65TXY4kEx/jVrCxvOyC57cUMnjafjb9lirhV/DwBZBd4CosadRbkHeHW/VseX1PVPRl2/8z7qAnEeljX6umt7Gly9tMzoKv8n44+3/YFdGwHe6rGm/tlxOb335uyYnFva9N8lzk1m2Z3zFwh24nfcC2Jr/k11jyG0zIesWNGM0xHT6+yVF030DIuf+/ZLdtUaKsr74zdh8Kr2Qm+tM9AAUiyDUW0+Cj14bOxeD17bmo+7Hb5JzUZF8w6FWEVe4nnjpsa4F3h5RfA6R8np4ITvr3/xeasav1c9Vf8/xU/QsRR+/A1nZLa4uQ8AAA==&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=34ab8b7d8378c31027aba6d0deaad393"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Look Up Records"&gt;43400a1587003300663ca1bb36cb0b4b&lt;/action_type&gt;&lt;action_type_parent display_value="Look Up Records"&gt;d1c56ec50b30030085c083eb37673a50&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;43400a1587003300663ca1bb36cb0b4b&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;51530b7d8338c31027aba6d0deaad383&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:18:28&lt;/sys_created_on&gt;&lt;sys_id&gt;b4ab8b7d8378c31027aba6d0deaad38d&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:33&lt;/sys_updated_on&gt;&lt;ui_id&gt;c2121fa4-c4d6-4137-8171-08a07e34e8b2&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/9VXS2/iMBD+KyjnCCWEUra3VatKe2iR2qqXqrIcxwFrjZ21HR5F/Pcdx06gQFtg2d326PE8vpn5ZuI8LQKWBRdBP+9GEY7P+udRlCRR1OslBMdpmvRIGqXdNAgDgccUNA1OOYXjBPPSnmco/hZ1zvtdRGSpNEURMgozwcQQaTKiWVmpZ0wXHM8fvdWDV2ndr1TIiPFMURFcPD2HQYEVBDRUBReLjSszLyjiOKXcerJ4WrcWXLh3Lq+Mt3OzAeojEs61VJnFEoUBnRkqMgqhcsw1DYMxFhk2Us0biaI4Gwi+EoyYMOAxsMozzV7AfT+yejmFtAh1d80R+XI5MRlJRuigMEwKJ3FA3aXk5VjcugRsoWmOS27qQoOkhKZktLCYLQiPKL8fyeldHfCaiSo9f8klwbw5YWMUS0tDte0F5XQMjtAYF4VtcqHkhFXGgGXcHnI4tHMupxBUs6FoY2KBt6FEuH0N8qtK/IgVs1ncgBswBkCMQ7eRK7oGLlVVmSDCS11dKCy08xUsq1qhX6VF6bL2+SFXIlDQRLHCfAeDCfWpLMO96H4WrShBpMiYjanXOA+pUE/3we1icYUZn6O4rUqBtMHKoErBsDFdLre5f6D1cWNxuY5735x3Gu8qhB+QVzI/IPHJBgTg/qcRMar8fBPyEeddwh8Qn5y/S4KzVb+1BCa6yq0xf5vNRzP0mlGevVrce4CrjQeWbK10/hZeT9DcxtjY4J0vv8E/JT0BUIZcvZngTFQfUAB6Gt5G7y+vbxs8qNq/Ym0lw5pssxe3jGy9HL9lq77W/N0DZG14D4haDw7lDuD1fq3de+omJ6Nu0jmMukCcp0WDvqnajgLX7yTbulr/xerjTX1g15pBvHxuqH95XMz40JgdG3NjNpODhnOdWe7m6g2CnfgV9sawhX9zukdg6uMhN6xoyrIhNavotVYmzRTzn7vuPbuaGarS++MXXffd2evFqzmDGUCKamjV+pMuhsfG9nqI20583Hb4IQwdVsXbF2JteYNnrbsG407gfkWwJobndPeE769/8XmrC79zeur6f4lfmGMp/PwbW20WP4UPAAA=&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=b4ab8b7d8378c31027aba6d0deaad38d"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Send Email"&gt;c1806bf4a70323008299b39f087901cb&lt;/action_type&gt;&lt;action_type_parent display_value="Send Email"&gt;98c181d20b100300d97d8bf637673ab5&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c1806bf4a70323008299b39f087901cb&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;51530b7d8338c31027aba6d0deaad383&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;4&lt;/order&gt;&lt;parent_ui_id&gt;ff3b9668-3d35-4dc8-86ac-d45a84697632&lt;/parent_ui_id&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:20:24&lt;/sys_created_on&gt;&lt;sys_id&gt;cd1c0bbd8378c31027aba6d0deaad38d&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:33&lt;/sys_updated_on&gt;&lt;ui_id&gt;36b2c87e-51f7-4758-a943-f8788b92b8c7&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1Y3W7TSBR+lbO+KiI1bpzf9oqlsIsEVKJd9oIga+wZJwPjGTMetw1VHgZxseJ6HyEvtmdsx44JDVUKiJUatUp8Zs6Z75zzfTO2X185nDqHTo+OvEEY98jQ87u+542643Hoj2NvNBx7BxF1Oo4kCcOZmkVK2+tzInJruLqKYz8cDwajfZ/6/f0ejUb7owGJ9mmvT0a9wXg48LsuNyxZLNCP8iwVZP6qckdLNOOCaiadw9dvOk5KNK5kmHYOr74YMvOUBYKETKDjsYryhEkDT48xxk2zWHmfET1lBl6usvkyO7sUXtNqkYBbIw5ZWF7HYZeGScpw0ZiIjHWchEhKjNLz2qIZoSdSNIYZlwZDPswyFXFiWAZmxoAlhAu44GYGBMrlXcfGu8z4B4Tgd22omGERIouIy4hTROSsmYOqpjj8tBmOZopH7CQ1XMmy0IaEYlVzJfJEviiztl1hMcmFWetKnmFclto0LW6jc8whPp2pi5erdZ9wWRSkSlCoiIj6ihijeZhjnkUjBSO6iRcUkGxMXIkJVtQ4IWnK5TRItTrnRWCEmbhTgRduLNQF+md8Kl0S2ZxcLDhxn6D9uDC/IprbBJ9jGHReFAUK3ucWU5lie3E7Nyj6jlOzSPPUPMTA56xKYdGpxHEw3kYr2mvosxazEchlcDD2usNRL4hUrrGqXmA04dKmmkUzRnPBNnVxVk2B02bKbkI5s6DgRQnqpgm1nK9JsNJIy1ZJ5OBWEjlDXZhSoKUiwFQwalmMvLYsrpHDd5dBBXRnHfwYrmNfs6CkcJVbsfg3NfAt5nuDQRgOwv7Qb4gyjmI6DOMBGUZ+Q4wL3NB0QvS7oNjQ1uh/sMntSvc70hmdHzwp0uvcGOXKGbdHkVMGf6/gbsug4neoFG5esiF391bkLpkIRgH2Tsxx169XtsbmTDAzYoBnkGG7XDhTwCvwax4dmKsckjwzOM3gSEs2rYOk91MUU7W2sh5/te//C0ndVjr97XssaYhHZoFRu91QuVxmWNQIiecWpFksYFNutw+4m1JPsUtyulLpDQpSS1xtVqcSY7aKWWnR367F8q5lQ4prx4h3d5C0DhLKBE940dxSr7cVAt3ad+a1Wh1Fa0L4jg8LbSreANLK8dGjTXzXULG327Fwx8Wfx8WDrQ+IbNDqdfhzyHgDTCvH379gY7iNjv07Ov7qdOxvb33UanaWh29ZZNYo+YzjbZ+K4dTkds1sk6JfmfFdjvJv464da9Rfy+Qa6g7uDvVf6VaWbG133G3vSYrOf8y2+efZ82crBt4AUr1ploA2EFbcm5lENMwb3nLTHPT7/uCOe+u7ZnpBu1SrNK1y23HnLEVf2izcVSPx57aJzl6cywLo3j24mkjAz4MH8IppHvP3OQOp8Mk5h5RwyQQI+2BNBJpAwcR5ptQ7+CuFx1IrIYq3zeUb42ziwPIzPm8zQ1ICfh34lEGsNA74HYwQLf+lfIpP+iHhlwpYZpYfAf01M+qw9DknGlgd/o+XMMk9z6cQ06CobOAHgUAYQZ4GzbygfMDP3Or7CMpoTUw0p+px8SKhijhxTsTyYwdzm+YsAZUBckniV6RkzHVCKP62YkTgRjNuFSONAspgpt6yw8lE2j/nqFkEnxgfljFWqC2zcEJdjxNIlp+NogokCgt7gKQoCoAlEng6ERtesyn+1BgGOauk0RZKGeIC9wMGe+sVcstIdTvtZwOIZcFRM45Ipqz1OgKhTDFXaRhYGiA+lTBAnEVRALuq2fIfbHAC5+yDHTidZ0+Pm5BrBb5fV3gf/+F+q6GuQmYzGoRzdxPCfZy/XtTFqnQ8hr3f6qxauSJ5ci3R8cXyk4IZMuq6PiLfWKuVto/u5mJVxCYjnLC4t3fvyFksFm/+A/6VUdAkGgAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=cd1c0bbd8378c31027aba6d0deaad38d"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN78ab8b7d8378c31027aba6d0deaad391"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;attributes/&gt;&lt;block display_value=""&gt;bcab8b7d8378c31027aba6d0deaad38e&lt;/block&gt;&lt;comment/&gt;&lt;connected_to/&gt;&lt;decision_table/&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;51530b7d8338c31027aba6d0deaad383&lt;/flow&gt;&lt;flow_variables_assigned/&gt;&lt;generation_source/&gt;&lt;logic_definition display_value="For Each"&gt;098e1dc5c3e232002841b63b12d3ae33&lt;/logic_definition&gt;&lt;order&gt;2&lt;/order&gt;&lt;outputs_assigned/&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_flow_logic_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:18:28&lt;/sys_created_on&gt;&lt;sys_id&gt;78ab8b7d8378c31027aba6d0deaad391&lt;/sys_id&gt;&lt;sys_mod_count&gt;10&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:33&lt;/sys_updated_on&gt;&lt;ui_id&gt;ff3b9668-3d35-4dc8-86ac-d45a84697632&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/51STW/bMAz9LzonhmUb+boVGAr0sBXoil6GwqAlOhEmS5okJ/UM//dRsZMNPe5k85F8fE/kyGwfXR/Dq30IQR0NO/x4XzFlEkb/IzPQITswFbELbMXOoPsUj6MoeMFbqNaikpt1xcvtese3fJ3vIN9iWeGuKbIXFNbLME3UKlVwGoa3/2cQJ6Wlx0WkA0/aInp2GD+l4uCw1tCgpkELA/UrSSHfy3bP870oi01Z5Hmxq3izKRteyBJQbqju1vm0mP70BomdQn/npU9SUeQrhh8RjUQa1IIOuGIdGAnR+oEdou8J8Ajy2ejhXnFSJhIdS7UfQf0mbp7nqbBFciRwTt7DennIGRYnqwQ+u6ismZEIjV56hNV9Z77N8tMKsIVex9sKCOkD8aFLmpOKRVL7/WQvL7eBj8pc/S1JbQXoewQxetX0EUNaA2rsiKjuwDlljrXz9qyuzaSly46agqzV9kJD07llIJLwjJ4IskfCv1zhN/AqufhKNNQ8Xd3Xv/o0d/axKK5n01QQhFcuPhDdGRdx03u615kpzIchUahAA18T9nS78pQYaMlK/AtdrP+ZpP7Fpj8rN7WqLwMAAA==&lt;/values&gt;&lt;workflow_reference/&gt;&lt;/sys_hub_flow_logic_instance_v2&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN19e05bf583b8c31027aba6d0deaad3f4"/&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;51530b7d8338c31027aba6d0deaad383&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{43be8053-4ea6-4cbf-9450-59f48c8d9053.Records}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:27&lt;/sys_created_on&gt;&lt;sys_id&gt;19e05bf583b8c31027aba6d0deaad3f4&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-12 21:41:27&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;e192edb4-a467-4794-a141-c979608f8fd4&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_51530b7d8338c31027aba6d0deaad383"/&gt;&lt;sys_hub_flow_snapshot action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;27800&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from&gt;9a41b6c2ff12101088e94ee9453bf1a4&lt;/copied_from&gt;&lt;copied_from_name/&gt;&lt;description/&gt;&lt;flow_priority/&gt;&lt;internal_name&gt;daily_instructor_enrollment_list&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"43be8053-4ea6-4cbf-9450-59f48c8d9053.Records","label":"3 - Look Up Records➛Enrollment Records","reference":"x_1902784_course_0_enrollment","reference_display":"Enrollment","type":"records","base_type":"records","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item.instructor.email","label":"2 - For Each➛Training Schedule Record➛Instructor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["ah_to"]}},{"name":"ff3b9668-3d35-4dc8-86ac-d45a84697632.item","label":"2 - For Each➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"36b2c87e-51f7-4758-a943-f8788b92b8c7":["record"],"43be8053-4ea6-4cbf-9450-59f48c8d9053":["conditions"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c2121fa4-c4d6-4137-8171-08a07e34e8b2.Records","label":"1 - Look Up Records➛Training Schedule Records","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"records","base_type":"records","usedInstances":{"ff3b9668-3d35-4dc8-86ac-d45a84697632":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Daily_1.run_start_date_time","label":"Trigger - Run Daily ➛Run Start Date/Time","type":"glide_date_time","base_type":"glide_date_time","usedInstances":{"c2121fa4-c4d6-4137-8171-08a07e34e8b2":["conditions"]},"attributes":{"test_input_hidden":"true"}}]&lt;/label_cache&gt;&lt;master&gt;true&lt;/master&gt;&lt;name&gt;Daily Instructor Enrollment List&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;parent_flow display_value="Daily Instructor Enrollment List"&gt;51530b7d8338c31027aba6d0deaad383&lt;/parent_flow&gt;&lt;remote_trigger_id/&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;status&gt;published&lt;/status&gt;&lt;sys_class_name&gt;sys_hub_flow_snapshot&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:34&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow_snapshot&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT INf5f05ff583b8c31027aba6d0deaad374"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/id&gt;&lt;name&gt;Daily Instructor Enrollment List&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;f5f05ff583b8c31027aba6d0deaad374&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-12 21:41:45&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=f5f05ff583b8c31027aba6d0deaad374"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT IN31f05ff583b8c31027aba6d0deaad387"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Daily&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;31f05ff583b8c31027aba6d0deaad387&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:34&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Daily"&gt;89142dc0c32222002841b63b12d3ae8a&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/21SXW/bMAz8K4OeM0NO0rXz24AhwB7WAm3Ql6IwaIlOBFAfk+W0XtH/XspWg62b4RceyePdQQ8vgqBDEo3YG4tiJYxLGB3QfgrI6IGMxjYtPQtOQ/JxEk2KI65EH73dow0EiYd7oIFBHzVG0dRSrsQJaMS7afihmYsZHNjMWvjmLpf110v5Wdb8f5JXzfaikZK76mhIR3SieXhciQCRd1NmfvnQMpl8A3qLWkm1WfMn5fpqW3dfNl291htAvGDCD07/1pL+4/dPJ/ic0GnUZ5v/hBER9I2j6Txx5CwX2xaeB/MbC1XEHlm8wqV5LlttBo5yWmB19EbhTUjGuwVJ0FHZUZ5G664XB1xr7GGkdF8CZWQcmA9D1pxVFEn93dE/3b4f3Bk3GyxN8groXEFK0XRjwiEnjoSWiVoLIRh3aEP0JzMvsxZbzbFVPfknPjqYg6tAZeEVRwTVjvHvM3wP0WQXP5mGl19n9+2vMd9dfBTF7WKaB0ooO4NUHtGgognpGx84vb+618c33qmuEMoCAAA=&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;daily&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT IN3df05ff583b8c31027aba6d0deaad382,75f05ff583b8c31027aba6d0deaad385,f9f05ff583b8c31027aba6d0deaad381"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Look Up Records"&gt;43400a1587003300663ca1bb36cb0b4b&lt;/action_type&gt;&lt;action_type_parent display_value="Look Up Records"&gt;d1c56ec50b30030085c083eb37673a50&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;43400a1587003300663ca1bb36cb0b4b&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;3&lt;/order&gt;&lt;parent_ui_id&gt;ff3b9668-3d35-4dc8-86ac-d45a84697632&lt;/parent_ui_id&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;3df05ff583b8c31027aba6d0deaad382&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:41:43&lt;/sys_updated_on&gt;&lt;ui_id&gt;43be8053-4ea6-4cbf-9450-59f48c8d9053&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+VXXW/aMBT9KyjPFCUEAuVtaldpUj+ktupL11mO7YA142S2Q0sR/33XcRIiSDuQqNRqj74f9rn3nuM4jyuPU2/ijZOB7+NgOB75fhj6fhSFBAdxHEYk9uNB7HU9iecMIg2OBYPlAovcrl9QcOr3R+MBImmuNEM+YlKlQsyZNBBHuc4EXj6U4d+bPjLjgiomvcnjU9fLsIIjDFPeZLXl2hejwDETEHpfgtzCbJZZvUSFz9kum2mda+dIFbVQ/K7HXgyTlAGGBAvNut4cS4pNqpa1RTFMb6TYGGYcKpx4ng1+0fwVzh37Ni5hUBVhzlcvUdkmZ07OscF3RuXE5KoMJbOUE6ZdPyhLcC7MWdPmAm4yw1PpUlzZLjsV+Vxeu3Z49QbVVMCSw+goy2yhFnlZRnI3S59vK5QXXBY9KZ0iJVjUK2yM4nFuLJ6VxwSzQ0ZznGVcTlGm0gUvkgHLvDcVsOglIn2GQzWfyh4mFngP+op7F2A/L8wPWHFbxRVsA8kAiAtgCHIj1MC4opULRESuC4fCUru9vHXX00t9JrDWm8qh5ehPbnG7PpQVI9c0m0IUz8w32GLByuLW3b1kMvQ3lCOppNyi0A2tUCZgU7VEMGr5M4c96GqVJGF8GkXjk5CGw5MBJeOTcYTJCR0M8XgQnY6isN/jhs3X61/aYMNcYrirrWNvf0x5Fr2p5HnWbE5bw0qh7tgu2zYohRocTahQx1eSKhz++ZR6uPZcC/4hQDJ6l2TDDZ90qgxyvWwocFc0B/N8DwgVz28sMzvx8i1UJc0TzgRt+x5dWMfW96j/f36PPiXJARBFbnpcCi6LxwUA/Sj2++9fsadbPCvoteF+YcOa7GoAd0zaeT1YCXvAqZRwB2d37h2eFojVfV9QZvuur4ylAMKjCSDsH0cAq7rMupEtPa/ek3aaVfyrjcfb8UDBRkKwbhPYQWcGh57ZX+8KODxIwU2yOc/5G5w78sPzDUV2P/IKmEFqeR5y+kXPnE6Z2ZxeRdHUPGPxu81fMg5VgyrK+4BH7OBd2UbBRqKgFKSYhuE1X7EBPI9275Cg58yHXSF7YKnacYVfOrc1mFaE5TUCSmfTYjbNe+RHbS1JPjjig/HTfkmrYbVqsJrZl/j3O54Qnv4CcIU3SfYQAAA=&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=3df05ff583b8c31027aba6d0deaad382"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Send Email"&gt;c1806bf4a70323008299b39f087901cb&lt;/action_type&gt;&lt;action_type_parent display_value="Send Email"&gt;98c181d20b100300d97d8bf637673ab5&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c1806bf4a70323008299b39f087901cb&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;4&lt;/order&gt;&lt;parent_ui_id&gt;ff3b9668-3d35-4dc8-86ac-d45a84697632&lt;/parent_ui_id&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;75f05ff583b8c31027aba6d0deaad385&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:34&lt;/sys_updated_on&gt;&lt;ui_id&gt;36b2c87e-51f7-4758-a943-f8788b92b8c7&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1Z3W7bNhR+lTNdpaijKpZ/k6suabcCaQPUWXfRFAIlUjZbitQoKokb+GGKXQy93iPkxXYoyZIdp67dZFiLxUhg65A85zvnfB8py2+vHE6dfadDB14vjDuk7/lt3/MG7eEw9IexN+gPvb2IOi1HkoThTM0ipe31ORG5NVxdxbEfDnu9wa5P/e5uh0aD3UGPRLu00yWDTm/Y7/ltlxuWzGa4jvIsFWT6plqOlmjCBdVMOvtv37WclGiMZJh29q9uDG0KVZCQCZx6SvSYGXg9h3wzBTNN7TVVUZ4waQI+Nx5XDo6qEXhxhCO4yKLyWg67NExShnBiIjLWchIiKTFKT2uLZoSeSNEYJlwadPk0y1TEiWEZmAkDlhAu4IKbCRAogbmO9XeZ8Y8Izm9bVzHDGkQWK5cRp4jIWTAHVUlx+EUzHB8RQ0ZG55HJdV1pxSOWldWkLCa5MIeLtnLCSWq4kuUSQ0IxX61EnshXZRGd2sFCJ/MMwbDU1sYmi8Ex8Xg0URev52Cfc1lUsaqKUBER9VU8YkRHk+ecCdtqmSchzm05xBjNw9xYmEgKgbOaOEEB1cbCmUywopUJSVMux0Gq1TkvAiL8xB0LvHBjoS5wfcbH0iWRzdXF7hH3OdqPCvMborlN/CW6wcWzlpNNs0NBsqxJH+sf/JFb9GUxluHY1UFBOLs40jw1TzHUOauSnbUq6e0N1/GZdhreLvhs5HcZ7A29dn/QCSKVa6y/FxhNuLTJZ9GE0VywVdWdVlNg1EzZToYbwG5kGBYBbkujkuCK7XhxLbwqByoB7m0pwJKGlf5OUXSm3BdKuYGp4NWaG3jLmvuC1r4PjdXK2Vhky2L6dwSDJMmCkvVVbkXwbxDS1+Tj9Xph2Au7fb/h4TCKaT+Me6Qf+Q3vLnDT1QnRH4Ji013Q0N6qQKrtZDtNbIBlrgncqEVOGfw+B7UOZyWSUCnc+eRNhSDSJ8+L6tYKad/piCqpCUYBNlNM8WCqIVljc2yZCTHAM8iwWy6cKuBVVgsrWjBVOSR5ZnCawZEl8S2ddZ3vV3cVHSrr0a1c+SGEef8C7K4/CEhDbDIJjPq2O0eXy6xot9Juwb3ZDFZFe3eH2+l9g9TrM1Ct1qGSNeLA/t5Q9WhurBTtr1d0ecStCHrhSPO+X3H9KNqxwAVPeEGIUvX3Lye6llPMW6JRFC3I6R6+W20QfE7ow8NVJNsQuvNtR9QDo384Ru+t/cLOeks8Cu+b0htEn1P65xucDrcmdfeB1P8TUnfX0ypaIlKWh+9ZZBaIfczxfljFMDK5jZmtEv2WGVvenHwd4Zz4oxrfbZi3EUDv4TblP+f//ZOdrKVS3F7eNRWd3u8WvkH4egsvg6+gqTg8MYm4weBfT18eN/zt33ED73W7fu+BwXfewdML2qZapWmV273t4uUOVNpsAnOK4Md1E52dOJcF9J1HcHUmAV9PnsAbpnnM/8gZSAUZyyElXDIBwj79IAJNoODMOVbqA/yWwjOplRDFDwrlbxLZmQPXn4EAMyQl4NeORwxipXHAb6GH6PpvyscKSEj4pQKWmetPgOs1M2q/XHNONLDa/S+v4Sz3PJ9CTIOi1oEfBAJhBHkaNPOC8ilM5lbvB1B6a3yiOVXPiqc9lccz50Rcf2phbuOcJaAyQHZJfIuUjLlOCMXPVtII3GjGrRalUUAZTNR7tn92Ju2fc9AEwe/jT0sfc9SWazihrscJJNefjaIKJOoTe4A0KQqAJRJ4UhLrXrMxftToBlmspNEWSuniAncVBjuLFXJLT3U77WsFiGXBQTOOSMZs6fEPQhljrtIwsDRAfCphgDiLogB2VbPrv7DBCZyzj3ZgNM1eHDUuFwr8uK7wLv7D46WGugqZzWgQTt1VCI9x/mJRZ/PS8Rh2fqqzWsoVyZNriQtfXf+pYIKM+lIfkW9sqZW2j+5qsMpjkxFOmD3aeXTgzGazd/8ALv/ZnmscAAA=&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=75f05ff583b8c31027aba6d0deaad385"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Look Up Records"&gt;43400a1587003300663ca1bb36cb0b4b&lt;/action_type&gt;&lt;action_type_parent display_value="Look Up Records"&gt;d1c56ec50b30030085c083eb37673a50&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;43400a1587003300663ca1bb36cb0b4b&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;f9f05ff583b8c31027aba6d0deaad381&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-12 21:41:45&lt;/sys_updated_on&gt;&lt;ui_id&gt;c2121fa4-c4d6-4137-8171-08a07e34e8b2&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+VX22rjMBD9leDnEOwkTdO+lYbCQttAU/pSipBlORGryF5JzqUh/74jS76QuN0YUmjZR41mNGdmzpHl153HIu/aG8dD38fBxfjS9wcD3x+NBgQHYTgYkdAPh6HX9QReUvDUOOQUlivMM7PeoODK71+Oh4gkmVQU+UhLzAQTc6TIgkZZ7h4xlXK8fXFRz86lM6tcyILxSFLhXb++db0US0ioqfSudwdbpyLmOKTcJHOQDyrQ27RconzP2u7rYZ1Hu5HIyEDxux7daCoiChhizBXtekssIqwTuS0tkuJoKnhlWDCh4UTPOG8Ue4e8Y9/4xRSqItTulUvkumXN8QRrPNMyIzqTzpUsEkaosv2IaIwzrm/rNuswTTVLhA2xZdvohGdL8Wjb4ZUHFMMBSwaDjGhqCjXIXRnxbJGsnwqUd0zkPXGbPCGYlyustWRhpg2enUc5XcJBaInT1BAjlcmK5cGAZdmbc1j0Yp6sIalic9HDxADvQV9x7w7sk9z8giUzVTzAMRAMgBgHhiA7QgX8y1u5QoRnKt+QWCh7lrfvemqrbjlWqqocWo7+ZAa37YOrGNmmmRAiWapv4IgVdcXtuyeJ5sKvKEcSETGDQtWUA8VRJ5rp4243wYxvUdCTmUBKY6lR7qDZku73xwpqGX1OceWVFeK6rZfWVK6T2ZHtvukAJ7PgbDKDOn6S0CD599NZe+XYFvxDPuTyU5JdVHxSCfDZ9rKmn2NNtOb5CRAKnk8NMzvh9iNUjuYxozxq+prcmY2Dr0n///yafEuSA6AI2ekxwZnInwYA9KvY739+xV4d8CynV8X93IYVOdYA7uik895aCSfAKZQwg9ydZ4unAWJx3+eUObzrC6MTwOBsAhj0zyOAXVlm2ciGnhevQTPNwv/d+ONDf6BgLSDYNwmsVc6gbc7+/ljAg1YKrpPN7kw+4NyZn40fKLL7lVfAAkJdPmT1i9YsmlNdZS+8okSvMf/dtO8Yh4pB5eV9wRN0+KlsR0ElUVAKklTB8Opv0ACeR8d3SNCz5nZXyAlYinY84E3nqQTTiNBdI6B0Os9nU79HfpVWR/LhGR+M3/ZLWgyrUYPFzH7En9v5hPD2F2CwK9DCEAAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=f9f05ff583b8c31027aba6d0deaad381"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT INf1f05ff583b8c31027aba6d0deaad37f"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;attributes/&gt;&lt;block display_value=""&gt;bcab8b7d8378c31027aba6d0deaad38e&lt;/block&gt;&lt;comment/&gt;&lt;connected_to/&gt;&lt;decision_table/&gt;&lt;display_text/&gt;&lt;flow display_value="Daily Instructor Enrollment List"&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/flow&gt;&lt;flow_variables_assigned/&gt;&lt;generation_source/&gt;&lt;logic_definition display_value="For Each"&gt;098e1dc5c3e232002841b63b12d3ae33&lt;/logic_definition&gt;&lt;order&gt;2&lt;/order&gt;&lt;outputs_assigned/&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_flow_logic_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;f1f05ff583b8c31027aba6d0deaad37f&lt;/sys_id&gt;&lt;sys_mod_count&gt;12&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:34&lt;/sys_updated_on&gt;&lt;ui_id&gt;ff3b9668-3d35-4dc8-86ac-d45a84697632&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/51TTW+jMBD9Lz4TxJfydataVaq0u5XSqpdVFQ32kFhrbGqbpBTx33ccCK167AnmeebNew/TM9P6pvXu2dw4Jw+abf++RkzqgNF7zzTUyLZMeqwdi9gJVBvqvudZmqUVFAteiOWiSPPVYp2u0kWyhmSFeYHrMot3yI0VbhhoVEjXKOhefs7Aj1IJi5PIBixp82jZtv92JAUtSDei2qTJhufZMs+SJFsXabnMyzQTOaBYEqGCEhW1Pkzuvpn1XRNKO0qYgF/TzG5G6RFEZEnE8N2jFkjrK1AOI1aDFuCN7djW25YAiyAetermjqPUnuhY6H138oM2pkkSGiskQxzHw7ncTzmOcHUHHp6ImvvWTq38aCRHN0YhsIJW+duv2Njw2Hhp9DjioVTXaaPaWv8Zk2AzwfWzEdI6EoFNMBqkTz6qp6M5764q76W+hDIdKsNBzRV4b2XZ+qCnZ6iwJqJ9DU0j9WHfWHOSl2HSUscHRUVcKXOmpeGKxsCD8Jhyhfie8LsL/AJWBhe/iYaGh4i5zt0qcO7TC4W4f2uDktHZ5GE/xhBGuJWNv6EFJ5zkDq/h1o/cc6ZcOpLwHLCH678SDjq6QZJ/hc7G/gviP7HhP8siPW11AwAA&lt;/values&gt;&lt;workflow_reference/&gt;&lt;/sys_hub_flow_logic_instance_v2&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=f9f05ff583b8c31027aba6d0deaad372^sys_idNOT INf1f05ff583b8c31027aba6d0deaad387"/&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{43be8053-4ea6-4cbf-9450-59f48c8d9053.Records}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_id&gt;f1f05ff583b8c31027aba6d0deaad387&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-12 21:41:45&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;e192edb4-a467-4794-a141-c979608f8fd4&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_f9f05ff583b8c31027aba6d0deaad372"/&gt;&lt;sys_hub_flow action="UPDATE"&gt;&lt;sys_id&gt;51530b7d8338c31027aba6d0deaad383&lt;/sys_id&gt;&lt;latest_snapshot&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/latest_snapshot&gt;&lt;compiler_build&gt;glide-yokohama-12-18-2024__patch11-12-16-2025_01-04-2026_2103.zip&lt;/compiler_build&gt;&lt;/sys_hub_flow&gt;&lt;sys_flow_trigger_plan action="delete_multiple" query="plan_id=51530b7d8338c31027aba6d0deaad383^sys_idNOT IN42f05ff583b8c31027aba6d0deaad3ca"/&gt;&lt;sys_flow_trigger_plan action="INSERT_OR_UPDATE"&gt;&lt;binding_strategy&gt;com.snc.process_flow.engine.binding.RunAlways&lt;/binding_strategy&gt;&lt;plan&gt;{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"42f05ff583b8c31027aba6d0deaad3ca","name":"plan","plan_signature":null}}&lt;/plan&gt;&lt;plan_id&gt;51530b7d8338c31027aba6d0deaad383&lt;/plan_id&gt;&lt;snapshot&gt;f9f05ff583b8c31027aba6d0deaad372&lt;/snapshot&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-12 21:41:45&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;42f05ff583b8c31027aba6d0deaad3ca&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-13 11:44:35&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;06f05ff583b8c31027aba6d0deaad3ab&lt;/trigger&gt;&lt;/sys_flow_trigger_plan&gt;&lt;sys_flow_subflow_plan action="delete_multiple" query="plan_id=51530b7d8338c31027aba6d0deaad383"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>732724108</payload_hash>
+        <record_name>Daily Instructor Enrollment List</record_name>
+        <reverted_from/>
+        <source>6029edb1837c831027aba6d0deaad388</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 11:44:35</sys_created_on>
+        <sys_id>d4e1928e8330031027aba6d0deaad364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e21272b990000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 11:44:35</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>54e1928e9a30031064b6fa290975ef63</update_guid>
+        <update_guid_history>54e1928e9a30031064b6fa290975ef63:732724108,33d1528e33300310e04a2d9b46c0004e:-1239791478,26311e0e9130031096a4964e66c4d206:-1314345869,7d31da0e4c30031021897a482e29af19:-1699735189,57215a0ee93003100394afcfc877314a:1384802632,f10257b985b8c310680c2f3ef12d1c35:-2051780260,590217b9c7b8c310683e4f44ea5e2713:1957269700,dba19779b0b8c3101344d1701cc539c2:-1186603793,cba15779adb8c310c49fe217ce370dab:1569712976,1ca1d37903b8c3105c956d17347c3c8e:-2028162040,fb91937905b8c31054e40c4e3b631a86:1403785806,06f05ff5e9b8c3100e3bd524512a0dec:-1410470175,f9f05ff527b8c310e2b77b4865c6fd42:1523874639,a9e09bf5cbb8c31086214e54ab6d750f:-100979744,951c0bbd5c78c310f2d30292862c86aa:-1703698907,78ab8b7d1b78c310f47758809be54bb2:-1535887705,e9530b7d7838c310c4c1a34fe49dc68a:-424002371</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 12:40:29</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>65de3076dc3247988ff05da98579b6e1</sys_id>
+        <sys_metadata>51530b7d8338c31027aba6d0deaad383</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Daily Instructor Enrollment List</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_51530b7d8338c31027aba6d0deaad383</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_51530b7d8338c31027aba6d0deaad383">d4e1928e8330031027aba6d0deaad364</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 12:40:29</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

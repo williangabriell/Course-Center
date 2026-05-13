@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="ebc12c218374031027aba6d0deaad320" sys_domain="global" table="x_1902784_course_0_enrollment" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>course_name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>d73a22ce83f0031027aba6d0deaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>date_course</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>573a22ce83f0031027aba6d0deaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>d33a22ce83f0031027aba6d0deaad3b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>533a22ce83f0031027aba6d0deaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>instructor</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>df3a22ce83f0031027aba6d0deaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>5f3a22ce83f0031027aba6d0deaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>process_flow.xml</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+            <sys_id>db3a22ce83f0031027aba6d0deaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Process Flow">c7482e0683f0031027aba6d0deaad375</sys_ui_formatter>
+            <sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1902784_course_0_enrollment</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-11 14:17:59</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ebc12c218374031027aba6d0deaad320</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1902784_course_0_enrollment</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+            <sys_update_name>sys_ui_section_ebc12c218374031027aba6d0deaad320</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-11 14:17:59</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_ui_section_ebc12c218374031027aba6d0deaad320</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="ebc12c218374031027aba6d0deaad320" sys_domain="global" table="x_1902784_course_0_enrollment" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>course_name</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>d73a22ce83f0031027aba6d0deaad3b6</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>date_course</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>573a22ce83f0031027aba6d0deaad3b7</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>d33a22ce83f0031027aba6d0deaad3b8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>state</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>533a22ce83f0031027aba6d0deaad3b9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>instructor</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>df3a22ce83f0031027aba6d0deaad3b9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.end_split</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>5f3a22ce83f0031027aba6d0deaad3ba</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type>.end_split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>process_flow.xml</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 13:31:01</sys_created_on><sys_id>db3a22ce83f0031027aba6d0deaad3bb</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter display_value="Process Flow">c7482e0683f0031027aba6d0deaad375</sys_ui_formatter><sys_ui_section caption="NULL" display_value="" name="x_1902784_course_0_enrollment" sys_domain="global" view="Default view">ebc12c218374031027aba6d0deaad320</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 13:31:01</sys_updated_on><sys_user/><type>formatter</type></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1902784_course_0_enrollment</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-11 14:17:59</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ebc12c218374031027aba6d0deaad320</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1902784_course_0_enrollment</sys_name><sys_overrides/><sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package><sys_policy/><sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope><sys_update_name>sys_ui_section_ebc12c218374031027aba6d0deaad320</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-11 14:17:59</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-865080493</payload_hash>
+        <record_name>Enrollment</record_name>
+        <reverted_from/>
+        <source>6029edb1837c831027aba6d0deaad388</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 13:31:01</sys_created_on>
+        <sys_id>533a22ce83f0031027aba6d0deaad3cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e21889c090000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 13:31:01</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>db3a22cebdf003105b31bf1678dc5ebf</update_guid>
+        <update_guid_history>db3a22cebdf003105b31bf1678dc5ebf:-865080493,941a2a8e7af00310c384438e1a9f5abc:1746063967,5629e60e07f00310e97cd5d044d1ea25:662894948,595692c65b700310a4a5ff78d1f5dad8:1237136467,8b68f6759bf4c3108ef09b94ef1292ba:-218327450,57d5b6fd42b4c310d9b2f581579cbad9:1237136467,f4a5bebd0bb4c3102a5cc86f09365014:-218327450,5b51b6757ab4c310871fd5e2a5f82c86:1237136467,5c51f2758db4c3108104be62a0a543c4:-218327450,fc5de63da274c310e714e64feab558b5:1035035643,f33d263d3974c310f7264c35cb7d807a:846201177,e50d2ef93174c3101759bae770540c43:459998332,e4cceeb9ee74c310319ae363ff1e996f:1035035643,93daaab56a74c3100c85befaf88cf8b7:-1029527289,fa38a2710274c310c48a6bca157f9f58:-508109689,693682e99a704310d706955db0311a4a:-1760803253,1d164ea9bc704310a7e60521605982e0:432367163,63528961a2780310eb7bbca417092ea8:-948965932,d2b4ac291574031039548dc97e6b1ba7:-471197436,9f642429c3740310474052ee47fdbf04:-1771393646,8364e029df740310c440d0bfe90592e1:-784610221</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 13:31:38</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>b0a7c407b1dc4f9d8cb5dab5cb99fe01</sys_id>
+        <sys_metadata>ebc12c218374031027aba6d0deaad320</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1902784_course_0_enrollment</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent display_value="Enrollment">97c1aca18374031027aba6d0deaad319</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_ui_section_ebc12c218374031027aba6d0deaad320</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_ebc12c218374031027aba6d0deaad320">533a22ce83f0031027aba6d0deaad3cd</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 13:31:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
