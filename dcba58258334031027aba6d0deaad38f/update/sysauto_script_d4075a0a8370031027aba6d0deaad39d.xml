@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_time>1970-01-01 08:00:00</entered_time>
+        <max_drift/>
+        <name>Send Daily Training Enrollment List</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_period/>
+        <run_start>2026-05-13 12:07:00</run_start>
+        <run_time>1970-01-01 11:00:00</run_time>
+        <run_type>daily</run_type>
+        <script><![CDATA[var today = new GlideDate();
+today = today.getValue();
+
+var grSchedule = new GlideRecord('x_1902784_course_0_training_schedule');
+grSchedule.addQuery('date_course', today);
+grSchedule.query();
+
+while (grSchedule.next()) {
+    var instructorEmail = grSchedule.instructor.email.toString();
+    var instructorName  = grSchedule.instructor.name.toString();
+    var courseName      = grSchedule.course.getDisplayValue();
+    var scheduleDate    = grSchedule.getValue('date_course');
+    var scheduleSysId   = grSchedule.getValue('sys_id');
+
+    if (!instructorEmail) continue;
+
+    var enrollList = '';
+    var grEnroll = new GlideRecord('x_1902784_course_0_enrollment');
+    grEnroll.addQuery('date_course', scheduleSysId);
+    grEnroll.addActiveQuery();
+    grEnroll.query();
+
+    while (grEnroll.next()) {
+        enrollList += '- ' + grEnroll.opened_by.name.toString() + ' (' + grEnroll.opened_by.email.toString() + ')\n';
+    }
+
+    if (!enrollList) enrollList = 'No enrollments for this training.';
+
+    var body = 'Hello, ' + instructorName + '!\n\n' +
+               'Here is the list of students enrolled in your training today:\n\n' +
+               'Course: ' + courseName + '\n' +
+               'Date: ' + scheduleDate + '\n\n' +
+               'Enrolled Students:\n' + enrollList + '\n\n' +
+               'This is an automated message from Course Center.';
+
+    var email = new GlideRecord('sys_email');
+    email.setValue('type', 'send');
+    email.setValue('recipients', instructorEmail);
+    email.setValue('subject', 'Enrolled Students - ' + courseName + ' | ' + scheduleDate);
+    email.setValue('body', body);
+    email.insert();
+
+    gs.info('Email queued for: ' + instructorEmail);
+}]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 12:07:53</sys_created_on>
+        <sys_id>d4075a0a8370031027aba6d0deaad39d</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Send Daily Training Enrollment List</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sysauto_script_d4075a0a8370031027aba6d0deaad39d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 12:25:30</sys_updated_on>
+        <time_zone>Brazil/East</time_zone>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

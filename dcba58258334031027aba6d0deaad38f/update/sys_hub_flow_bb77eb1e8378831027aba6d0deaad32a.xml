@@ -1,0 +1,2369 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=15068000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>rapid_api_integration</internal_name>
+        <label_cache>[{"name":"flow_variable.retry_count","label":"Flow Variables➛Retry Count","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"1be64612-4e3f-42bc-b1f2-f134c39a1d41":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"b0668d16-2db5-4cda-a320-b1d7cb554b20"}},{"name":"flow_variable.current_try","label":"Flow Variables➛Current try","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"1be64612-4e3f-42bc-b1f2-f134c39a1d41":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"4e693f2a-a79b-4433-aa00-31018657b30d"}},{"name":"flow_variable.integration_succes","label":"Flow Variables➛Integration Succes","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"1be64612-4e3f-42bc-b1f2-f134c39a1d41":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"fbdb687d-878a-40a7-a9b5-206b73ff221e"}},{"name":"Created or Updated_1.current.description_pt_br","label":"Trigger - Record Created or Updated➛Course Registration Record➛Description PT-BR","reference":"","reference_display":"Description PT-BR","type":"string","base_type":"string","parent_table_name":"x_1902784_course_0_course_registration","column_name":"description_pt_br","usedInstances":{"9799043b-76c4-4116-8b3b-3ffa923172a3":["description_pt_br"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Course Registration Record","reference":"x_1902784_course_0_course_registration","reference_display":"Course Registration","type":"reference","base_type":"reference","usedInstances":{"b6320756-9446-4ad2-9a08-caf482d51c5a":["record"]},"attributes":{}},{"name":"9799043b-76c4-4116-8b3b-3ffa923172a3.translated_description","label":"3 - Translate Course Description➛Translated Description","reference_display":"Translated Description","type":"string","base_type":"string","usedInstances":{"b6320756-9446-4ad2-9a08-caf482d51c5a":["description_en"],"88adee21-3763-450d-94de-a70ee8c55f06":["condition"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"bfec4262-5525-43db-adc3-f70858194407"}},{"name":"flow_variable.active","label":"Flow Variables➛Active","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","choices":[],"usedInstances":{"68a4db60-45c0-461e-9a0c-8e25c6c724fd":["condition"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"98470fcf-1e26-4003-8528-e320af36eda0"}}]</label_cache>
+        <master_snapshot>12986f9e8378831027aba6d0deaad363</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Rapid API Integration</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>2e98af9e8378831027aba6d0deaad313</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:37:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bb77eb1e8378831027aba6d0deaad32a</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name>Rapid API Integration</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_hub_flow_bb77eb1e8378831027aba6d0deaad32a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:21</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_variable_value action="delete_multiple" query="document_key=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1902784_course_0_course_registration">description_pt_brISNOTEMPTY<item endquery="false" field="description_pt_br" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>true</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2e98af9e8378831027aba6d0deaad313</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:58</sys_updated_on>
+        <table>x_1902784_course_0_course_registration</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>bb77eb1e8378831027aba6d0deaad32a</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 16:48:21</sys_created_on>
+        <sys_id>e7f0e0ae8330c31027aba6d0deaad303</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:21</sys_updated_on>
+        <trigger display_value="">2e98af9e8378831027aba6d0deaad313</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT INe7f0e0ae8330c31027aba6d0deaad303"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN3377eb1e8378831027aba6d0deaad32f"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>bb77eb1e8378831027aba6d0deaad32a</id>
+        <name>Rapid API Integration</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:37:08</sys_created_on>
+        <sys_id>3377eb1e8378831027aba6d0deaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:37:08</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=3377eb1e8378831027aba6d0deaad32f"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN0a982f9e8378831027aba6d0deaad3c4,3d982f9e8378831027aba6d0deaad3be,bd982f9e8378831027aba6d0deaad3b7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>0a982f9e8378831027aba6d0deaad3c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0a982f9e8378831027aba6d0deaad3c4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>3d982f9e8378831027aba6d0deaad3be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:56</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3d982f9e8378831027aba6d0deaad3be"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:55</sys_created_on>
+        <sys_id>bd982f9e8378831027aba6d0deaad3b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=bd982f9e8378831027aba6d0deaad3b7"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN0e982f9e8378831027aba6d0deaad3e8"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>0e982f9e8378831027aba6d0deaad3e8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 14:03:03</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9Vaa2/bNhT9K4I+bYA36GFbcfYpc5w1QBoPttthKAKBIimbmEy5EqXEK/Lfd6mHLevh+KF0bj+kNknxHh6eey4Z5cs31UMO9dRrdYYcj6odlXFBA4682XpFoVnIZpujpexbIk6Q8IO1ei2CiHZUN/CXM7pceUjAYBd5ITT6AaGBeq131Bh5EZ2uw3sCM8HzyTTZnGrWDd9fbH2gGdZV18Z+FITU1vIPAZ2zUARIMJ/DA4SFEGr9OXtumAxSJruD8IJ5JKBcvf7y1FFXKICgQgL6VupiEhV2daoPrjRsGvBP04yrru70TUc3iIko0mDCMkOlVYgaorYU0BdBOaFkw06Fw4AiMubeujDiJWT/wpxXmux1KSDGNGVw89XOuEib8cJnmI5XCQVJS4ou7fS9aMkfU9SSReqiyBM5i9ASAdWEriRQLjY43OnCf57kAe8YT9aUdXo+Rt7mGxIiYE4kaChpdpkHhNspIyFsUoJ+MhqOJ7f2Xzez4YfRxJ6MprPJ/XA2ulVfk3XZXyM5Y4oww2Kny3ndbP0do16ybak+MrpDHLCVuMGCxbkMXztbaQ99TlimjpK8cd4V7so7p2CfvjWtUeG4EDFXOaEpTGi1V8J2gvvp43g2+vjn7O+jVWtpFiF6k2qxU1BtcfE16EQND8UF7tNv1tIs4K6m/U8SzuzpVAUvfUK92+10KnTO56BpxleRkBzlvNj+igaSD3hO/XzzMPxw8/jHaPpb9v/dZPwx/zwbw3PPiIvQFr6NCLELrMsQsJa3UiHlpJoPbydBEHGYwt7sZzUVkg3Y7MQDeCooDrI5ZzmZEvrdh2zKScQVHzYefig4CoBkoeSu6N4v0TzbG3dKPYpFQUTup7D47SMLQ8bnBdSboAkrlZibcCBGJV9SGjs8M/hTmz5QJT0ukVkqaUc7gY67hmY6fc2SPqDDR1fXLK2HXGJqmnNVcIIqmEaUoiSJFh3hOD8IEwl6BwiuTGwGWSvmwEHiiXeVly9dCiOznWE70PSWoBkSWsk+zaP8cyPGtPl2V5P7ltbyyQGRGMET5FA7lAMO8D3X85/Buk/wPAfhf+aBH3FSNiE5p8K4sh2h/JTx93OL/uf6cAbeC2B3xCU535b2XLiIr1vwPMPUqdXv9jWwOlO6XG8wcDAyXNfqW1TXS563hVGL7YK97g2NxXUibfK9WrnEdSo7wvHOAFhxv6MBnu97mRxrXS/t+zH87XlBuQ1QA9uTDlaxubnHCM372s3xSuh4m9Xn5jl2BqTXsyxswQ0H8tztUgfpXaOHBlbfpG4pzytQ9sEUNcy8470nXIdJ+AYP+JR2XdY1/j3FGlIhZOk5viJzOKkmz6A0SKEqys1QEivxA+XR57/cb8cpUwrFLrnytlWaD0EhN1Z5XxiOLxaVswGE/h3ad0LLM2UDKxd3aSqJJN5d67nGggwDDXSzwVisfp2xbME0w7zQo8SBeRE3ZljdmeJQmce12dJ4CDhBuCVxFE8He44vbZGit06K8X6kmGcfmfIMbLwpngL2BypcyRninOolY1Lbd4uWfesr0KFAEIW5Sva7Rrj4O2tFLChQ6sHZGAIqMvq5Xl2sHVUoGwV/XyDpabtSw6BZyY5Nl1eeSlJo945LiYkHpKlEda3Gs29znSp1X2ixOjoX4rrU2luxjpu3PGdtzSoIdVcHB1ajVlddX5LOW3VtUXpr1eeXm3039BoUl19IJOhZug0nlA+f49JdA7f5siXi7GtEbbxAfJ6+SMkD3QHPFOGFkg5R0iFtFgDvGa1DtVyJQLQyL7JfO0MDZAhP/autyDSmwbqyVtmoRCsii8N3Lj7GnuKTv4dM/t6Bztc7GYvbeKFkOANIt56GTV03K6+We8VXy7tabkbYUGmMUyvNgiXvZAvhs/0SbEkTX9u8WFWWSOAFDTsKbGryEiOxPRaEIhn9q9riLQvT6nbUFaLGZIqb8rDR2PfkR1zOrDonr9F6XMqLopfvvU/tWb7eyvKNNpZvnrb87tmlLM/P2lqWsddu/Tq1XD39B6ZHwtgXJgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN42982f9e8378831027aba6d0deaad3ef,4e982f9e8378831027aba6d0deaad3eb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>88adee21-3763-450d-94de-a70ee8c55f06</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>42982f9e8378831027aba6d0deaad3ef</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:53</sys_updated_on>
+        <ui_id>b6320756-9446-4ad2-9a08-caf482d51c5a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVW0/bMBj9K5WfS5QbbdO3qRXSJAYSbLwAihzbKZYcJ7MdoIv63/fZcdoMEAOJPaDlKf5uPufEJ77uEKdoiVJGwyiLZiSJkiQOw3iRRsUsKaKYJpixCE2RxBWDSsVIrSis77FobaDrVophw+ikVpMfDbWveRSQVikmzW4HpZTrRuDtle+ACLnjgkIeLa9vp6jBCoYbptCye5J6KzqBCyag9GKA9xSu2TZ2TWvSVoAr50Pw1HeufWbydQ0ZaLJwonCK2KNhkjIAUmKh2RRVWALLWm3R0qgWAsCfnkux3VfccWl6ohV+1PwX7JyGtq5kwIx4EfbL3AvUh8s1NvgSJhPTqr1eNSdM95pQVuJWmNU41hecN4bXsm8xuBBDdy3aSp71iqD9gNH3aDWAYI3laZH3tMrLu/rhYgB5wqWTxFMUNcFiv8LGKF60xsLpEBPMaVzhpuFykzeqvueuGaBUwUbAIihF/QB7ar6RASYWdwCq4uAE4msXvsKKWxLfYAw076ZIb/VKYK0PVEDD/GdrkfTEPIXcqeAkyN1JsM1E8cZ8ga3umQe+m/rzXxy/dsJIdjhQo5kHDzzmURbG80Wak7pVoGU4vCi24doo7L7LMyesXNHk4s+i95njDdAHc3x3R+JlKt4fz2Kn497JWZ/w7jj+MHcsPpM7PI1Pb4+/mSKMX/3tjk6S84EeGQKAu8EAO2fypg3DhHZdNs+yME2Ko/mMpEdpFM2OFgUsk7LEWZxE8xgnAfhAauFukdGUl+6Rf7PJ+9z3Bo0G951wJqh+QbTBeqxqLKS8F/GJ/XxycuWT+wvqwzwYzUL3fCIn/jf31O1vcyW296kJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=42982f9e8378831027aba6d0deaad3ef"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Translate Course Description">c827afda8378831027aba6d0deaad3b3</action_type>
+        <action_type_parent display_value="Translate Course Description">9db2d81e8330431027aba6d0deaad393</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c827afda8378831027aba6d0deaad3b3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>4e982f9e8378831027aba6d0deaad3eb</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:53</sys_updated_on>
+        <ui_id>9799043b-76c4-4116-8b3b-3ffa923172a3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6VS22rbQBT8FbPPkpAjx1b91toECm1TcnsJQRztHtkLq5WyFyeq8L/3rCQ7JYFS6JvOzLnMzOqxZ1KwNUsXFyuoBOTZKs+zeUpVCUuRCgQQWVmyiGmokToFWm5k62Sji9YVpSHqAMoHru83BsGhmDVmdt+K8FnME+6NQe2SD6PHIw0LaVsF3cP/7OB7qQTxbP34FLEWDGl1aNi6f0f9q1kFJSpq3b6dm/28i7/c/D0I17WBss5IvZvqb9Oq2xPYGBGkzSOGrw61QNJUgbIYsRo0GW5Mx9bOeAIoCnGtVXfu2EvtaBkLva9W/qJzeZqmobNCsslxZM9lMeU7wtUWHJASz503UyvfN5KjHQMSWIFXbvMnNjZcD1bHEQelOk03ytf6x5gJOy84PSch3pIIbIPToH0yUt3um5ebk8orqYdQJlI1HNS5AkfRld4FPT3z8u5dyiPyIWdUWNPFooa2JaRoTXOQwxUSXSc7RUVSqeaF1Fm50wnw4DChF4DkivDtAD+AkcHud1qDZjh3r+Wzx6/hX1ply0+X2UUeY8aX8YKLZVzybBFnPE2ryzRbzCvOjhGznd0osPYtKHqh4tkHm2NsU0DFmHEYGX6vzyTqgFMWx6ffMFVZ47EDAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4e982f9e8378831027aba6d0deaad3eb"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN1949c46283bc831027aba6d0deaad3e9,2149c46283bc831027aba6d0deaad3ed,2549c46283bc831027aba6d0deaad3f4,6549c46283bc831027aba6d0deaad3f0,9e2b3b96833c831027aba6d0deaad3d8,a949c46283bc831027aba6d0deaad3f1,ed49c46283bc831027aba6d0deaad3f2"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5d49c46283bc831027aba6d0deaad3e8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:42</sys_created_on>
+        <sys_id>1949c46283bc831027aba6d0deaad3e9</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWvbQBD9K0VnIWSrjoNvISVQaGtIQi5tKla7I3vpalfdDzuu0H/vjD5s48Q0lEAv9Un7Zmfmvdl5uIlM8HXw7t5cOSdXOlp8fYwjqQnD7ybSrIJoEXGjhfTS6LwD4mjDVKAAfgrpasV2DweEr6USFoZqNbOY48FGi+Yk5Hc15IoVoDDxzlupV5guBZ4Kwaa8SN/PszSbZGl6MZny6Twr8XfB5rMU742J1yO5d586JD7Lmvoh7sZOxgqiNUnTOIInD1oA9i6ZchBHFdOCeWN3e8QCE0utDsBaat9LrtiTk7+w+HQ2o4sloEg+zGN/zIdZjWMyksOyJoY94lmhxhkaFSr9pRdCU4aSBeWPphwc1oOaSBOLgVJ5tzbb27HhjdSdwiGoDGdqf2Ie51AED45eBhRUWCivWF3jdPLamo3skpFLlawUHpJSmS02pVVJGCfiCc6IJTeIf+jgB2YlqfiMZTC57dTnPwP17XUMjPNeNF5w3MraX2G5DQzk2vj56h1tXdN0RDZDrwSfAVaWdU/tAufg2vZbSNNMeBvg+/L2NIEHa4mDt7vhJpxesYDBnJugfds+X/N/QeEtfCXmk+yyPOerS/6Sr15w1HkzTf9kJprHK72UUq3/ZhrNhE/o8t4tg7au+V+b7JEc1Xdw/eII4NIhkXvCPo5/AxTY4QZIfgxtjf1BEg5Y+xtBKGuKUAYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5549c46283bc831027aba6d0deaad3ec</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:42</sys_created_on>
+        <sys_id>2149c46283bc831027aba6d0deaad3ed</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>88adee21-3763-450d-94de-a70ee8c55f06</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U22rbQBD9FaNnW+jiS+SXEpoGAk1cGhMoJYjRamQvXe2quys7rvG/d1YXxzQODSWPffOcmZ0zZzTHe0/VtqqtWapLY/hKevPvj0OPS4fR770noURv7jElc265kmkDDL0NiNolrtAwzSuXGnAzkMoOsKzs7gPV5NxUAnYPbyhlay5yjR1/BZpYLGpvvv8jZXcVpgIyFNTx3mouV/Sc5xQVARRhwkIWR9M4CoLoYhxm0zgLozwGhJjq+ocfezmDzw0yfFWn4yPc9ExK526sMBh6+GRR5kjUBQiDQ68EmYNVendENEK+kOIZWHNpqZ3nip8M/0W9o8nEFRZIGhm2yWOYdjtsYbZWnOGiWWGLWMhE94YpUZfyrtXhto8F1ML22yekNtQPKze0m6Ibqbhfq+3XnvCay0ZglxSKgThGYGkNWW3RuA+DAktqlJZQVbSctNJqw5vHNEvprwQFfiHUlkjdbfnA3OA+7Qj8a8KvGvgBNHcqbqkNPW7HzMBwljZ3SO2sJgmHZi3pz9oN1ArspKTtNqigPbBL4tlgN/Vh+PKIT+53v09mSRKM42w0m7LxaByG09FFRmFcFJBEcTiLIPatBmkEWMydmP6MD4eb+7vF8tPtl+W3l/f+nq3fwx8JTIpJGEzO+2M8PeePM8543RTRX0zhPuMbPREEwX9TnJqCm7S9jU5bQ/7Pnnh0BmgZTHs3OTJuaJClw276/3+X2NEBcHYKbZX+4SQ8Y4ff3tWuwUkGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6949c46283bc831027aba6d0deaad3f3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>80e62e4c-da1b-4d82-8301-3ce50b5d01b2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:43</sys_created_on>
+        <sys_id>2549c46283bc831027aba6d0deaad3f4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>83f9371a-e373-4ebc-b625-b3252873def9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y3W/bOAz/Vww/ZznJju0kb8O6AXvY7bAGfTkMhizRiTDF9slyu6zo/z7Jlh03cdI2zW6fSIBUJM0P8Uea7K2bV6qoVLnIX5YlX2bu/N+PI5dnhqb/vnUzsgZ37rJKEsXzLFabAtyRe01EZejwuRCcchW3AprHeFkIsrmyIq+tiNMToSsumARrriBSW1Eg3fntDsuYiwVJQGhNr1Y5p8Y6Z/o0mUV+MMWTyEc+9hFKQgxhOInCJA1JNA20XPvghbXsLBrvDwRV/8y1B9ZMLpnxCSM00oEqyBhowykRJYzcNckYUbncdBQJhL3PxJaw4pnS+lwj/LnkX7TyCTJyKegAKTS87hjbi2vIjRdNEto4hq7yWCZsAOhutNXxAYRmX8OQDml5AzpwX8c/IClkiiwHtRQdd0CPd6ezyiAllVCvzhciPkOI3plC9E2ITfreFzVr7voGXiQRNuc0F9U6+7uBodtdyNWxqmpELh4urqrUXkFh4GrwZ8GYXq7ymw8t1t7wrPbVMkVOiehORCnJk0qZ1Ny6IGCtFcVrUhQ8W8aFzK95/bAOYz1eCn0YpyK/0UZNCxkTahwZ6+og4zeaflGTr4jk5gLeaTX64bsa+PF/lbHbXIH1OK4vzAiUVPJCvaQmX9Y5kyJbvb0cKL4GGdddK9ZmwZx72drvSSe3oAut/a9Fo77uQkmKWYhDnER+6Oku5E9oSCGcAWBMZh7qdaEepGqHndphxzjsWI8fHZptVfXl1/TYMr5Bz6p1PaVpdah/Euh/FuTqxJdxA00bW238DIhucr1N/reB8NtMwbKJwwB4inzfRzMa+FEHYMYA0jRKsAd4EMBbqA74bLHJOzt/MPmzY3LgFYhnEXqBsP46CM31F6N9kGLkXALNM1ae3nG3pmu8QoonAT009iUwMPbtorUXzf0+uj8SfMfR7w9in4PYvTkvzrVZk7Uehkmqald2UNuSz7GlMEomGAUH4OqFPbgu6qFA7g6vTs/xx4d4YJfxf5hdpr3k3VwM7SwJpLnsvw47Qjf+H98qHjCGn2TMe/Z83+FucKZvuTt1rGT1I5Zx6yHdxMd2rJ6YheYWdA/V/P09/eQG8D9vBjj1Anaw8iP/SOXvbwSPiOmhlWDyC7zLnlkDw6+c0W9XGyVdAatEvxLQNKUMTX1E9CfxQoRQNEuDMMGEJTMC+5UyfRE4NwCfGNmcPt11WWyrJk2CQA94B6om9O6PdzpZjlqBk+ZCZ8GceqEdCtneseyZtiUSnLFEfO9+idB11ndiqFwut+zfYQQ8ddT7aFDbaCobSDGgvNQGF4b2tv3ntWFsNAg47ZNucvnJuLql3X0FxmLZewYXAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a949c46283bc831027aba6d0deaad3ef</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned>integration_succes</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>88adee21-3763-450d-94de-a70ee8c55f06</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:42</sys_created_on>
+        <sys_id>6549c46283bc831027aba6d0deaad3f0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>54878c6d-64fc-4f67-b852-92a81bee989d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V247aMBD9lcrPQANsub2ttEJCartSl+5LtYom9gSsOnbWF1iK+PfOkATaVdV+QPcp9pnbmTNj5ShcinWKYe1uQ9AbKxbfnnpCW8bofBQWKhQLQiJuPETtbB6SlBhET+zAJDYO6ax0qA0cHlsoevr0hNxqozy2aWvwlC2iF4vjK1M81JgbKNBQ8JqC3y/BBE6hFSGTOaqiVDAbj+VsPMxGUyhgojKFAGo8mZNfF7y6Mn330DH9WxdcmmyFcwbBEuC8YopZT+BLRKuQGJTMpicqsAqi84cL4hHUvTVXYEtFKJ1g55egf1Dum4z9SqRuJTa2yzVvhWtguXVa4n3NDBskQmHaGOlMquznphWWHEtIJnaSl61gLXz3+0A6awpUEmtui3m2pMuHrdt/6TgttT0r0BqNk2AuN4jR6yJF0o6mmPT6tXwN9PFPs0SDFZXNK6hrbTd57d1On0tRc9VgY+gyKI3bE0XexgFIVmJAmsNgSfjdGX4Er1mWT5SGgrnkV6ufE654V8pCFZPZVPVn0xn0bzKY9mFefOiPskkxHZflaDREcTqPIH9O3FkjZqtJ3ihPDkF6XcdborDDtv3TE299U715H+f1/MeGvb2Tt3fy/70ThVIHYrVmCqvuj8KGA62Zlr9Ce+e/cz9X7PQT8SdjB5sGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d22b3b96833c831027aba6d0deaad3cb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned>active,retry_count,retry_timeout,current_try</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:03:04</sys_created_on>
+        <sys_id>9e2b3b96833c831027aba6d0deaad3d8</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>842e1c14-58ab-4cf0-be1f-5f4348106131</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2Z30/bMBDH/5UqT5vUdM7PpuwJgZCQtjFtHS8DRY59aa2lcXAcoEP933dO0h8rhQdU0GB5S8723ffO91F0yp0lK11UuhzLw7IUk9w6+HnZt0RubPh8Z+V0BtaBRZkW12D1rWuaVcZA8JmLssjo/Lw1pTQrzRY2FRlX0PoqqEIXGpR1cLe1pOcFxBlNIMPTY1XBh5PWheBo8YGydBjQyPNY5DnEHdKEhpxwoJR74OK+5eHDpbxtuSYEvidSZkBzNEjFjRTSt+BWQ84BI9XC+9aM5pxqqeYriwLKz/JsbZiKXKM7y2y+LcVv9O0Tsy8FzIpBs7Z6jdsKNWY2lYLBWaGFzBuLpknWnmEyq2b5l0a+qS2ktMr0dm1b8/HuylclhoTCpGV0tqLT71N5822p6UTkdQXaxUwymq3eqNZKJJWG0txWJcbb5WtMn3bdGWQww7DxjBaFyCdxoeS1qENhcrPBJMOXQZrJG5RoWm1gLknmA6w5HZyg/bg2n1MlTFk+oxs8bEL+yMVVBaemJ0aRPyQpS20H3ND2CfHsKHAjGzyX0NQLgVNiLeoriK8qk1lTzLYmcVN53FAyJQrd9s2BxkSWNpN52z/49Ng+jKIrlfcm5WAC+quSKFjP311Yt7EzwnaN/JjJSuGlkAE2DkwUNRnHjfcLq9+ry/7+o7VYLPor1tCrmpuTeIdr4O7z9mTUTo2WurY1Z4AQJCl/gLPA3+Dsm5HWO2ql7dTbEidWMV4pcc+I07o2f+O0vpcXYSkhYRhxJ7RdngS2zzi1KWJkJw4fsiQI/MTdB0ub7fFMQG2EMFR5u4nSYgb4uXsRpsLgMabC+0yNV+Ie0Nxx9Vq48kepw7wA7CD0HOTKDZAr4tgBY6HrsCHnfrA3rpYN8qxktUFqtgjZpotVShnduHODLec+XM6+6HIfpSsabtB11IjrNeJ2Ku7IejVkQTjyUhe/U8NRYvu+59mUEmJjCzhRGAwTj/AnkFXnvrg0vdtEb0afutV2zBTdCNSNQN0I9Dwj0BZz3Sj0L5D39j8s/8EotJOsbiTq+OpGoj2ORFuUdaNRR9jbGI04MFGiqrGRcLr8P2QW5tg5gm2abqT6ZfJZ2xZ/AJonMbBpGgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ed49c46283bc831027aba6d0deaad3f0</block>
+        <comment/>
+        <connected_to>88adee21-3763-450d-94de-a70ee8c55f06</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:43</sys_created_on>
+        <sys_id>a949c46283bc831027aba6d0deaad3f1</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>80e62e4c-da1b-4d82-8301-3ce50b5d01b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2549c46283bc831027aba6d0deaad3f2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</flow>
+        <flow_variables_assigned>current_try</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>80e62e4c-da1b-4d82-8301-3ce50b5d01b2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:43</sys_created_on>
+        <sys_id>ed49c46283bc831027aba6d0deaad3f2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:16</sys_updated_on>
+        <ui_id>46ae7f7f-b253-43d7-b4de-0ec425b28daf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VUW/aMBD+K8hPqwZRIBQoe6o2VULaVmljfZmq6BJfwJpjp44NZYj/3nOcAOq27g/wlvt8vvu+z3fKnmlnK2frpb6ta7FSbP7zsc+E8hh975mCEtmc5c4YVDa1Zsf6bAPSeZQ+uagrCbuHE5KvheSUHEpVYKiCRcPm+1dHdldhKiFDSRcXyuKKsqg5p3B0jTwrOMySJJ8lw3g0hQwmPOYIwJPZlPK6mx8DtV6g9le+vhOB4thDG+4ZxX2GzxYVR+pZgKyxz0pQHKymex1iEPi9kidgTYWC1hKea/Gbao9jn1cgNc1bH45h2nrU2aNFjveVFVoFxEImO++0dKX6GjR4d7EAJ+2Zu66melh5zp5Ey6j4vtbbb13DO6Eaee2h1DnIYwTWGpE5i7V/ESeWr70J0Oc/3gUllt7SEqpKqFVaGb0RTR+iXUYrSUFUSL0lfn6UIsi9xojchOiO8E8N/ABGeMFfqEzb74cSTw4X/t3HOLlJihEMYHqTDcbjJBkAxPGARmA4m1xPsyTm7NCYmz45LyvY1BqSBk8poc6NqOwtUdiQPGscdlgziGfjQeFbydTKOqN6NMg1khvvCp42khqpGzDRWbGr3vve8AM7HA6PfkuC0rBIzVj/a0AvC3VZqMtC/W+hOOaiJgeWXu6i+0f5gx1NqcjPoa02v3zBE3Z4AUyRbm7tBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN25edbfda833c831027aba6d0deaad387,4eacf75a833c831027aba6d0deaad3e2,51edbfda833c831027aba6d0deaad33f,65edbfda833c831027aba6d0deaad364,69edbfda833c831027aba6d0deaad369,ededbfda833c831027aba6d0deaad354"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=4e693f2a-a79b-4433-aa00-31018657b30d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current_try</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Current try</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:15:01</sys_created_on>
+        <sys_id>25edbfda833c831027aba6d0deaad387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 14:15:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=98470fcf-1e26-4003-8528-e320af36eda0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>active</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Active</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:09:35</sys_created_on>
+        <sys_id>4eacf75a833c831027aba6d0deaad3e2</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8d422549-9210-414f-b3d5-92337187132e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>integration_error_message</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Integration error message</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:15:00</sys_created_on>
+        <sys_id>51edbfda833c831027aba6d0deaad33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 14:15:00</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=49f1c35e-5631-4c25-a301-5cc621c7dd45</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>retry_timeout</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Retry Timeout</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:15:01</sys_created_on>
+        <sys_id>65edbfda833c831027aba6d0deaad364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 14:15:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=fbdb687d-878a-40a7-a9b5-206b73ff221e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>integration_succes</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Integration Succes</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:15:01</sys_created_on>
+        <sys_id>69edbfda833c831027aba6d0deaad369</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:15</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=b0668d16-2db5-4cda-a320-b1d7cb554b20</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>retry_count</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Retry Count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</model>
+        <model_id>bb77eb1e8378831027aba6d0deaad32a</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_bb77eb1e8378831027aba6d0deaad32a</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 14:15:01</sys_created_on>
+        <sys_id>ededbfda833c831027aba6d0deaad354</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 14:15:01</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>42982f9e8378831027aba6d0deaad3c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>75982f9e8378831027aba6d0deaad3bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:56</sys_created_on>
+        <sys_id>c2982f9e8378831027aba6d0deaad3c8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:56</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_bb77eb1e8378831027aba6d0deaad32a"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>rapid_api_integration</internal_name>
+        <label_cache>[{"name":"flow_variable.retry_count","label":"Flow Variables➛Retry Count","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"1be64612-4e3f-42bc-b1f2-f134c39a1d41":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"b0668d16-2db5-4cda-a320-b1d7cb554b20"}},{"name":"flow_variable.current_try","label":"Flow Variables➛Current try","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"1be64612-4e3f-42bc-b1f2-f134c39a1d41":["condition"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"4e693f2a-a79b-4433-aa00-31018657b30d"}},{"name":"flow_variable.integration_succes","label":"Flow Variables➛Integration Succes","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","usedInstances":{"1be64612-4e3f-42bc-b1f2-f134c39a1d41":["condition"]},"attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"fbdb687d-878a-40a7-a9b5-206b73ff221e"}},{"name":"Created or Updated_1.current.description_pt_br","label":"Trigger - Record Created or Updated➛Course Registration Record➛Description PT-BR","reference":"","reference_display":"Description PT-BR","type":"string","base_type":"string","parent_table_name":"x_1902784_course_0_course_registration","column_name":"description_pt_br","usedInstances":{"9799043b-76c4-4116-8b3b-3ffa923172a3":["description_pt_br"]}},{"name":"Created or Updated_1.current","label":"Trigger - Record Created or Updated➛Course Registration Record","reference":"x_1902784_course_0_course_registration","reference_display":"Course Registration","type":"reference","base_type":"reference","usedInstances":{"b6320756-9446-4ad2-9a08-caf482d51c5a":["record"]},"attributes":{}},{"name":"9799043b-76c4-4116-8b3b-3ffa923172a3.translated_description","label":"3 - Translate Course Description➛Translated Description","reference_display":"Translated Description","type":"string","base_type":"string","usedInstances":{"b6320756-9446-4ad2-9a08-caf482d51c5a":["description_en"],"88adee21-3763-450d-94de-a70ee8c55f06":["condition"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"bfec4262-5525-43db-adc3-f70858194407"}},{"name":"flow_variable.active","label":"Flow Variables➛Active","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","choices":[],"usedInstances":{"68a4db60-45c0-461e-9a0c-8e25c6c724fd":["condition"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"98470fcf-1e26-4003-8528-e320af36eda0"}}]</label_cache>
+        <master>true</master>
+        <name>Rapid API Integration</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Rapid API Integration">bb77eb1e8378831027aba6d0deaad32a</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>12986f9e8378831027aba6d0deaad363</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=12986f9e8378831027aba6d0deaad363"/>
+    <sys_variable_value action="delete_multiple" query="document_key=12986f9e8378831027aba6d0deaad363"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=12986f9e8378831027aba6d0deaad363"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=12986f9e8378831027aba6d0deaad363^sys_idNOT IN9e986f9e8378831027aba6d0deaad364"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>12986f9e8378831027aba6d0deaad363</id>
+        <name>Rapid API Integration</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>9e986f9e8378831027aba6d0deaad364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:57</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=9e986f9e8378831027aba6d0deaad364"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=12986f9e8378831027aba6d0deaad363^sys_idNOT IN12986f9e8378831027aba6d0deaad367,1e986f9e8378831027aba6d0deaad39e,52986f9e8378831027aba6d0deaad387"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>12986f9e8378831027aba6d0deaad367</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=12986f9e8378831027aba6d0deaad367"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>1e986f9e8378831027aba6d0deaad39e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1e986f9e8378831027aba6d0deaad39e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>child_label=FDChangeDetails,child_name=FDChangeDetails,child_type=object,child_type_label=Object,co_type_name=FDCollection,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,pwd2droppable=true,uiType=array.object,uiTypeLabel=Array.Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>changed_fields</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Changed Fields</label>
+        <mandatory>false</mandatory>
+        <max_length>4000</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>52986f9e8378831027aba6d0deaad387</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=52986f9e8378831027aba6d0deaad387"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=12986f9e8378831027aba6d0deaad363"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=12986f9e8378831027aba6d0deaad363"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=12986f9e8378831027aba6d0deaad363^sys_idNOT INa6986f9e8378831027aba6d0deaad3c2"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <generation_source/>
+        <name>Created or Updated</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:58</sys_created_on>
+        <sys_id>a6986f9e8378831027aba6d0deaad3c2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:45</sys_updated_on>
+        <trigger_definition display_value="Created or Updated">a45d9180c32222002841b63b12d3aea7</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9Vaa2/bNhT9K4I+bYA36GFbcfYpc5w1QBoPttthKAKBIimbmEy5EqXEK/Lfd6mHLevh+KF0bj+kNknxHh6eey4Z5cs31UMO9dRrdYYcj6odlXFBA4682XpFoVnIZpujpexbIk6Q8IO1ei2CiHZUN/CXM7pceUjAYBd5ITT6AaGBeq131Bh5EZ2uw3sCM8HzyTTZnGrWDd9fbH2gGdZV18Z+FITU1vIPAZ2zUARIMJ/DA4SFEGr9OXtumAxSJruD8IJ5JKBcvf7y1FFXKICgQgL6VupiEhV2daoPrjRsGvBP04yrru70TUc3iIko0mDCMkOlVYgaorYU0BdBOaFkw06Fw4AiMubeujDiJWT/wpxXmux1KSDGNGVw89XOuEib8cJnmI5XCQVJS4ou7fS9aMkfU9SSReqiyBM5i9ASAdWEriRQLjY43OnCf57kAe8YT9aUdXo+Rt7mGxIiYE4kaChpdpkHhNspIyFsUoJ+MhqOJ7f2Xzez4YfRxJ6MprPJ/XA2ulVfk3XZXyM5Y4oww2Kny3ndbP0do16ybak+MrpDHLCVuMGCxbkMXztbaQ99TlimjpK8cd4V7so7p2CfvjWtUeG4EDFXOaEpTGi1V8J2gvvp43g2+vjn7O+jVWtpFiF6k2qxU1BtcfE16EQND8UF7tNv1tIs4K6m/U8SzuzpVAUvfUK92+10KnTO56BpxleRkBzlvNj+igaSD3hO/XzzMPxw8/jHaPpb9v/dZPwx/zwbw3PPiIvQFr6NCLELrMsQsJa3UiHlpJoPbydBEHGYwt7sZzUVkg3Y7MQDeCooDrI5ZzmZEvrdh2zKScQVHzYefig4CoBkoeSu6N4v0TzbG3dKPYpFQUTup7D47SMLQ8bnBdSboAkrlZibcCBGJV9SGjs8M/hTmz5QJT0ukVkqaUc7gY67hmY6fc2SPqDDR1fXLK2HXGJqmnNVcIIqmEaUoiSJFh3hOD8IEwl6BwiuTGwGWSvmwEHiiXeVly9dCiOznWE70PSWoBkSWsk+zaP8cyPGtPl2V5P7ltbyyQGRGMET5FA7lAMO8D3X85/Buk/wPAfhf+aBH3FSNiE5p8K4sh2h/JTx93OL/uf6cAbeC2B3xCU535b2XLiIr1vwPMPUqdXv9jWwOlO6XG8wcDAyXNfqW1TXS563hVGL7YK97g2NxXUibfK9WrnEdSo7wvHOAFhxv6MBnu97mRxrXS/t+zH87XlBuQ1QA9uTDlaxubnHCM372s3xSuh4m9Xn5jl2BqTXsyxswQ0H8tztUgfpXaOHBlbfpG4pzytQ9sEUNcy8470nXIdJ+AYP+JR2XdY1/j3FGlIhZOk5viJzOKkmz6A0SKEqys1QEivxA+XR57/cb8cpUwrFLrnytlWaD0EhN1Z5XxiOLxaVswGE/h3ad0LLM2UDKxd3aSqJJN5d67nGggwDDXSzwVisfp2xbME0w7zQo8SBeRE3ZljdmeJQmce12dJ4CDhBuCVxFE8He44vbZGit06K8X6kmGcfmfIMbLwpngL2BypcyRninOolY1Lbd4uWfesr0KFAEIW5Sva7Rrj4O2tFLChQ6sHZGAIqMvq5Xl2sHVUoGwV/XyDpabtSw6BZyY5Nl1eeSlJo945LiYkHpKlEda3Gs29znSp1X2ixOjoX4rrU2luxjpu3PGdtzSoIdVcHB1ajVlddX5LOW3VtUXpr1eeXm3039BoUl19IJOhZug0nlA+f49JdA7f5siXi7GtEbbxAfJ6+SMkD3QHPFOGFkg5R0iFtFgDvGa1DtVyJQLQyL7JfO0MDZAhP/autyDSmwbqyVtmoRCsii8N3Lj7GnuKTv4dM/t6Bztc7GYvbeKFkOANIt56GTV03K6+We8VXy7tabkbYUGmMUyvNgiXvZAvhs/0SbEkTX9u8WFWWSOAFDTsKbGryEiOxPRaEIhn9q9riLQvT6nbUFaLGZIqb8rDR2PfkR1zOrDonr9F6XMqLopfvvU/tWb7eyvKNNpZvnrb87tmlLM/P2lqWsddu/Tq1XD39B6ZHwtgXJgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create_or_update</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=12986f9e8378831027aba6d0deaad363^sys_idNOT IN56986f9e8378831027aba6d0deaad3b1,92986f9e8378831027aba6d0deaad3b3"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Translate Course Description">c827afda8378831027aba6d0deaad3b3</action_type>
+        <action_type_parent display_value="Translate Course Description">9db2d81e8330431027aba6d0deaad393</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c827afda8378831027aba6d0deaad3b3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:58</sys_created_on>
+        <sys_id>56986f9e8378831027aba6d0deaad3b1</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:46</sys_updated_on>
+        <ui_id>9799043b-76c4-4116-8b3b-3ffa923172a3</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6VS22rbQBT8FbPPkpAjx1b91toECm1TcnsJQRztHtkLq5WyFyeq8L/3rCQ7JYFS6JvOzLnMzOqxZ1KwNUsXFyuoBOTZKs+zeUpVCUuRCgQQWVmyiGmokToFWm5k62Sji9YVpSHqAMoHru83BsGhmDVmdt+K8FnME+6NQe2SD6PHIw0LaVsF3cP/7OB7qQTxbP34FLEWDGl1aNi6f0f9q1kFJSpq3b6dm/28i7/c/D0I17WBss5IvZvqb9Oq2xPYGBGkzSOGrw61QNJUgbIYsRo0GW5Mx9bOeAIoCnGtVXfu2EvtaBkLva9W/qJzeZqmobNCsslxZM9lMeU7wtUWHJASz503UyvfN5KjHQMSWIFXbvMnNjZcD1bHEQelOk03ytf6x5gJOy84PSch3pIIbIPToH0yUt3um5ebk8orqYdQJlI1HNS5AkfRld4FPT3z8u5dyiPyIWdUWNPFooa2JaRoTXOQwxUSXSc7RUVSqeaF1Fm50wnw4DChF4DkivDtAD+AkcHud1qDZjh3r+Wzx6/hX1ply0+X2UUeY8aX8YKLZVzybBFnPE2ryzRbzCvOjhGznd0osPYtKHqh4tkHm2NsU0DFmHEYGX6vzyTqgFMWx6ffMFVZ47EDAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=56986f9e8378831027aba6d0deaad3b1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>88adee21-3763-450d-94de-a70ee8c55f06</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:58</sys_created_on>
+        <sys_id>92986f9e8378831027aba6d0deaad3b3</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:46</sys_updated_on>
+        <ui_id>b6320756-9446-4ad2-9a08-caf482d51c5a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVW0/bMBj9K5WfS5QbbdO3qRXSJAYSbLwAihzbKZYcJ7MdoIv63/fZcdoMEAOJPaDlKf5uPufEJ77uEKdoiVJGwyiLZiSJkiQOw3iRRsUsKaKYJpixCE2RxBWDSsVIrSis77FobaDrVophw+ikVpMfDbWveRSQVikmzW4HpZTrRuDtle+ACLnjgkIeLa9vp6jBCoYbptCye5J6KzqBCyag9GKA9xSu2TZ2TWvSVoAr50Pw1HeufWbydQ0ZaLJwonCK2KNhkjIAUmKh2RRVWALLWm3R0qgWAsCfnkux3VfccWl6ohV+1PwX7JyGtq5kwIx4EfbL3AvUh8s1NvgSJhPTqr1eNSdM95pQVuJWmNU41hecN4bXsm8xuBBDdy3aSp71iqD9gNH3aDWAYI3laZH3tMrLu/rhYgB5wqWTxFMUNcFiv8LGKF60xsLpEBPMaVzhpuFykzeqvueuGaBUwUbAIihF/QB7ar6RASYWdwCq4uAE4msXvsKKWxLfYAw076ZIb/VKYK0PVEDD/GdrkfTEPIXcqeAkyN1JsM1E8cZ8ga3umQe+m/rzXxy/dsJIdjhQo5kHDzzmURbG80Wak7pVoGU4vCi24doo7L7LMyesXNHk4s+i95njDdAHc3x3R+JlKt4fz2Kn497JWZ/w7jj+MHcsPpM7PI1Pb4+/mSKMX/3tjk6S84EeGQKAu8EAO2fypg3DhHZdNs+yME2Ko/mMpEdpFM2OFgUsk7LEWZxE8xgnAfhAauFukdGUl+6Rf7PJ+9z3Bo0G951wJqh+QbTBeqxqLKS8F/GJ/XxycuWT+wvqwzwYzUL3fCIn/jf31O1vcyW296kJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=92986f9e8378831027aba6d0deaad3b3"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=12986f9e8378831027aba6d0deaad363"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=12986f9e8378831027aba6d0deaad363^sys_idNOT IN0e49086283bc831027aba6d0deaad3ff,0e49486283bc831027aba6d0deaad306,4249486283bc831027aba6d0deaad302,4e49486283bc831027aba6d0deaad30b,8249486283bc831027aba6d0deaad30a,c649486283bc831027aba6d0deaad304,c649486283bc831027aba6d0deaad308"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d22b3b96833c831027aba6d0deaad3cb</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned>active,retry_count,retry_timeout,current_try</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>0e49086283bc831027aba6d0deaad3ff</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>842e1c14-58ab-4cf0-be1f-5f4348106131</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2ZW2vbMBTHv0rR0wZxJl/jdE+lpVDYjS3byzbCsSSnYorlyXLbrOS778h2LusNCk1ZW79JR7f/ufwwB18SXduyttVEH1SVnBVk//vPAZGFs+H4kkhO9gkZkALmAkfArDwTOD8DVTsDxTGXValg8a0z5aAqt4WdSsWN6O4sweAVVhiyf3llqXkjEsDyUQxpGLI09GkwggwSTrkA4KEI8EIFmVC49WAl4qoouyjdPNNaCSg6w7vu1MTU4s1xp00b7pTQAREXVhRcoIRG94DMoeBgtVmsLUYA/1iojeFUFrYNyxwuKvkHH42o25cLdIqJdm09nXYBas35EVj4Yk3NbG26rexUSyaqNhxc5FAre7htazd8LK3URXvEQqZWp7Wq58WHNhhkfcHVfHTmo5uzVVeoU5QuFs65ztP8y6k+/7xy5FgWTdi6RaUZqPUMrDUyq62TfElqObmajNZ0YzqEEnN8djqHspTFbFoafSabp9C5+XCmcDLMlT5Hia5Mhy7luhhiomB4jPajxvwNjHRheY/X4GH35NdC/q7FiauwcRqNaM5yzxdB4kWUhl4aB6knwoBCHiaCAyXLAakW1aGCqtoEFDM5/V07X9vwdlGatrlwR5iRpe3qch9zK1Y2F4uuPnF01z58BQui2JtVw5mwn4xGF+zi1Q9yMfXHiEMaTZmuDaaJDrH+xMyAi8G0vf0HGew1iXj9liyXy8E1cvF2s3A3YHY3+F6n997gCoQny/kt4MbRFrifnYa9w07DjcI6hBsHmxRuI3yytr4kfncI5ybM/8K5CfSjkJnRJEm5n3gBz2IvYhw8QCi9zOcjlsVxlAW7IXO79naE59YTjtHwbj6tnAv8JD8soUl8F6HJdUInaxW3iOspfYGURuPcZ2EsvDgJfaQ0iJFS6nsxY0ngsxHnUbxDSlfVt1NOu0caUim9jVVWG+P044ktUv3rqPr3ZjW4k9V0tMXqYatir1Vxo7Se05fIqUjGYR7gN3Q0zrwoCkMPgFIPq8lPk3iUhZQ/CKdNNJY/HQGtnr5lfCaQ9C1j3zL2LePT5ff5f+T6lrFvGXtK/3dK+5axbxl7Tp8Ap4/eMnLBZIU6J07Uyep/o1tYYFlKtm061+aX83BjW/4F+qsePbkcAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a949c46283bc831027aba6d0deaad3ef</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned>integration_succes</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>88adee21-3763-450d-94de-a70ee8c55f06</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>0e49486283bc831027aba6d0deaad306</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>54878c6d-64fc-4f67-b852-92a81bee989d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTY/aMBD9K5XPgQbY8nVbLUJCartSoXupVtHEnoBVx876A5Yi/nvHxMB2VfXWG6fYb+yZ9954lAMzwTfBu5W5d06uNZv+eM6Y1BGj9YFJwaaMZUxDjbSS2uPagpdGFy5wjo5iW1AhBnu0FtI1CvZPCfKWPhnjG6mExZS+AUvZPFo2PbwLncoNJyjKSsB4MODjQS/vj6CEocgFAojBcEIJFZSo6OjiyufD8sznX1z9vomx0hiFoBPwOWVbEduPc1AucjZWRIZ5xvDVoxZI1KoYy1gNWoA3dn9BLIJ41OoKbKh661wNr07+oqJ3eTxXIYnl2MYu2yL51sLVDDwsyTvug01H+cbIKOFkk8AKgvIPb7H2wGMT9bZXPJTqfNuoUOuvrTHskuDcpippTvDszyaeo8ERT2yiF1FcUlotN2b37SxkLvXJthRUhoO67MB7K8vgI+UDC3L1vhkt9Nd2oMKayhY1NI3U66KxZitPpUhc3V0r2nQrZXZEMb7kLvDoRJcaBd054bMT/ARWRlu+UBq6HEt+1/Il4CK+vKoU5XA8Ep3xaAyduxxGHZiUnzr9fFiOBlXV7/eQHTPm9u5BgXNXQ6mTxUuIWlt7k0tF24t4hVvZ+HsitcVkyPE5zk7L5zZtt2m7Tdv/njaBXDriuYqkFue/XAzs6RlL/hbaGfszKrxix9896lMkLwcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5d49c46283bc831027aba6d0deaad3e8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following until">eaeb040687210300e6c2c88fc0e3ec89</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>4249486283bc831027aba6d0deaad302</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V32vbMBD+V4aejXHipSl9KymFQbdAW/qydeYiyYmYLHn6kdQz/t93shUnpC1b2WAvy5P1ne7uu0/3kZZo72rv7L2+tFasFbn4/JgQoQKG3y1RUHFyQahWTDihVdEDCdmC9CGAn0zYWkLzcEDoRkhmeKxWg8Ecxw25aE9CgmHCisGUrrL38zzLJ3mWnU2mdDrPS/ydwXyWYUEJKy7x6mJP491NjySv8nNNHXDrjFDreL6JVe72oDYssJpkWUL4k+OKcSRUgrQ8IRUoBk6bZkQMB7ZU8gBshHLDxBU8WfEDO05ns3Cx5DgjjXKMxyJKNcDlFThALp46b0bltKDcDuowXoKXbnGMDReWdZh1SHGwkvtsLX2lPg2SkLHA0ct4iyR4HSYN1OMc5d1G7273LK+F6mWJQakpyPEEDsVbeRf4tIRLXmGhooK6RkmL2uit6JORS5WuJR7SUuodNg3rlQINxFMUFtJrxK96+AGMCFN8xDKY3CXENnYhwdrDLChi8d0HJsNkcYZikCGkUCNqd4kNtjzS7ZLnC3y0u23bU9vG7im+Jl8b6NfIeoqad90Xn2U5w0fiX5e3pwnUGxM4ONPEm/z0iuEYLKj2ynXdc7P8CwpvcyebT/Lz8jV3ntOX3PmCL99oyemvLBnk+E1HZqHWf0v+kSVxGWwxOCzO1jf/i1Z9DL4ceo5aU2GR2n3APuz/kkKgwe0S9BjaafMtDHXAup9wS9AX3AYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6949c46283bc831027aba6d0deaad3f3</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Wait for a duration of time">fdb2541473031300b61e66476bf6a70e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>80e62e4c-da1b-4d82-8301-3ce50b5d01b2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>4e49486283bc831027aba6d0deaad30b</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>83f9371a-e373-4ebc-b625-b3252873def9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Z227bOBD9FUHPrpeULMn2W5FsgALd7SIO8lIUAkWNbKK0pKWopN4g/76kRF1sy27cOoULBDGQcEgNz8ycMyKdJzsrZV7K4i57XxRsmdrzz19GNku1Tf39ZKdkDfbcjktBJMvSUG5ysEf2A+GltsO3nDPKZNgsUHMxK3JONvdmyZ9midVbQleMxwLMdjkRahcJwp4/7UyxWHmYzALXm+JJ4CIXuwhFPgbfnwR+lPgkmHrKIScRcLX02uxh3dU4D8Cvfs3VXhmjzfijcXHVGDMRa0gYoZGKU0Iag0KTEF7AyF6TNCYyE5vWIoDEn1LeGVYslcqfrRd/K9h/ascJ0usSUPFRqOfaYWjyVpuTayLJQoqSylKYpTXcui5NwEPZPVYcExR6HnU+boGr6QcY8iHM3IAP3PfxDwgKqSTLQS95Ozvgx3lWhY4hISWXV+cLEZ8hROdMIbo6xLp8n/Jqam67mnck4k1xM16u079rvtptQu6PCa1ecv19vZWFQgW5prDmpCFoslhlj7cN/25YWmE1kzyjhLcjIqVgUSl1aZ5s4LBWjsI1yXOWLsNcZA+seliFsR4vuRqME549qk11VxkTqoGMlWLI+EbZryvzPRFMJ+Av5UY9/Dyyi01xxUlRdGlQ8gj/LTWSOikmhrBKYfUIFSyX76muoIGri2aE36uKZGsQYdXaQgUE9LhXv/3GdXKfihIc+9jHUeD6jupT7oT6FPwZAMZk5qBen+pxqcJlVbgsjcsywF4cgWlmVdYre9ibaLqaaifwx11tf4XGVvk6R2cbagX72jlJOr8L/xWLirCms4mt2vxVdFFTqePWeYUwRa7rohn13KAVQhwDJEkQYQfwoBA6yg+AMxxXxINllao+tz+01jdmvzG7Is/ACxrPAvQOYfWxEJqrD0b7VMfIWgDN0rg4mfSQ4IlHD51SIxg4pe5Svod6u6lv2z/uu2nOKxd4Vn3j/S/k/d5ZNswUEF38nhJIIitwO9xvzKfRPqZkgpF3gPaO36P9XXXSEbtHcasH8eXBnHKFcy9QFt29osn7bnmGrmoRJJnov61bQ3vrOX6Z+s5m+KTNnJ++1rRUHLzKNLM7YlcpvUStNwjpJjx2tewtMxzuiHh6Y9j+ZuOHu8TrXIhw4njxwd4QuEd6w/5F6AXQf/QmNLnA/vBLXps/qaTht9voTWEqLSuIS97XE5omNEZTFxH1Ezk+QiiYJZ4fYRJHMwL7epu+86xHgK8x2Zx+HE0iz1MH0gPa853t46iqkiVXYCUZV+nXo14EhyIzye3Yvi20257dCM07o9BcZ1todJ32wQ2JbtFNX4D4Tj+zJgsggq5uGHBd4qouv9t3c1+0ImrfbaYpKxSEO2370PzrQU9sVISM9k2PmfiqwXe25/8Be/d1/sQYAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2549c46283bc831027aba6d0deaad3f2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned>current_try</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>80e62e4c-da1b-4d82-8301-3ce50b5d01b2</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>8249486283bc831027aba6d0deaad30a</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>46ae7f7f-b253-43d7-b4de-0ec425b28daf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS2/aQBD+K2hPrQqWwSQQeoqIIiG1jdTQXKoIjb1jWHW96+wDQhH/PbNe81Ba9dwDN+83r2++mZF3THtXe2fn+tZasVRs8vO5y4QKGH3vmOBswliXKaiQvgpvDCq3cGZL4Bqkx2jnwtYStk8npFgJyck5pqzBUAaHhk1270xNicEV8rzkMM6yYpz108EIcrjmKUcAno1HlFBCjpJcp5FDJ3L4KzG3rQMolMMllYzAlzZ+dkS14YFQ2mX46lBxJCYlSItdVoHi4DRlOyAGgT8oeQJWlD62WsGrFb+p4jANfiUSlaKV4fhctBJFuLwDB4/O+MJ5c1RMiwJtVIVjCV666TkWHR5qJ7SKIQ5yeYjW0lfqW5SDHROcTcRbIoF1aDQwb9soH1d68/3A8l6oRpPWKHUB8vgC54zIvQt8dsyL+XuZI/Sn0CixCtOpoK6FWi5qo9eiqUO0q2Qp6ZGUUm+IX1jDBIrQY0IjgOSe8LsGfgIjQsNfKU1b74cSLx5nYYWGeH2TlQPowegm7w2HWdYDSNMebVN/fH01yrOUs32X2a2dSrD2JBXNaPHiQ6NRuFaiRVQ5hBRG1O6WSK0phKaGB6xZ57Pdo+e/nKkUzVt16Bwskj4fSr5ommyaX4NJzpJ97Hzq9D+z/X7/HG4t9n45y8tZXs7yvzlLjoWwpMk8CDA7/DeDYUsnIIpzaKPNr5DwhO3fACn6Jz6BBwAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">5549c46283bc831027aba6d0deaad3ec</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>c649486283bc831027aba6d0deaad304</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>88adee21-3763-450d-94de-a70ee8c55f06</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V224aMRD9FeTnBe2FS+CliqCRIiWhKihSVUWrWa8XrHrtre2FUMS/Z7wXQA1VEzWPfcNnxjPnnPURe6JKW5TWLNW1MXwlyeT7k0e4dBj+3hMJOSMTQpVMueVKxhXgkQ2I0hVmzFDNC1fqcNORynZYXtjdJ+xJuSkE7B7f0ErXXKSaNfsL0LjFMk0m+99KPMVJmQ9ZMKYBjcJhFPp+eNUPkmGUBGEaAYMIBwpImMDWaUu8c1ch3h8V2V3hcGM1l6vmfNdMWbSg0qljFfgeYc+WyZQhnwyEYR7JQaZgld4dEc0gnUtxAtZcWhxHXPOz4b9wYTgYuMaMoUTK6uLxGDcW1nA2AwtIpaS21E0rXStOmanNSVkGpbDTc6xumFe211csJKK9rUSZy4faEXIc0H4xREqDJFjhlDrqjY5ssVbbry3LGy4rV5qiUBTE8QQWvUtK6/jsCRMsx0FxDkWBjsaFVhteXUYueW8l8NDLhNriUvcee0Ad8R4aC70bxGcV/AiaOxX3OAYv1zQTMJzG1dvFcWgTIwePmJ2ZCjDmJBLdjX+WjmItuREX1/64K9UzvcbNG9boOHivo3CWgv1+PBqP/X6UdEdD2u/2g2DYvUrwGGUZjMMoGIUQ9awGaQRYljp5bRgOh9vFw3z5+f7L8tvr1Hzk6PelbAyDbBD4g8sp6w8vpexCvt4ZrfAv0XLf9Y3J8n3/f7T+OVrcxPV7arRVyz8wWU8uRvXOo9eUG6S2dNht+1/kCjt8XJyeQ1ulfzhRJ+zwAmgheVPVBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ed49c46283bc831027aba6d0deaad3f0</block>
+        <comment/>
+        <connected_to>88adee21-3763-450d-94de-a70ee8c55f06</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>1be64612-4e3f-42bc-b1f2-f134c39a1d41</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>c649486283bc831027aba6d0deaad308</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:19</sys_updated_on>
+        <ui_id>80e62e4c-da1b-4d82-8301-3ce50b5d01b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=12986f9e8378831027aba6d0deaad363"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=12986f9e8378831027aba6d0deaad363^sys_idNOT IN4649086283bc831027aba6d0deaad3b4,4649086283bc831027aba6d0deaad3f0,7149086283bc831027aba6d0deaad3a4,7149086283bc831027aba6d0deaad3aa,c249086283bc831027aba6d0deaad3af,c249086283bc831027aba6d0deaad3eb"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=49f1c35e-5631-4c25-a301-5cc621c7dd45</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>retry_timeout</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Retry Timeout</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>4649086283bc831027aba6d0deaad3b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=b0668d16-2db5-4cda-a320-b1d7cb554b20</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>retry_count</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Retry Count</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>4649086283bc831027aba6d0deaad3f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=4e693f2a-a79b-4433-aa00-31018657b30d</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current_try</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Current try</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:44</sys_created_on>
+        <sys_id>7149086283bc831027aba6d0deaad3a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=98470fcf-1e26-4003-8528-e320af36eda0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>active</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Active</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:44</sys_created_on>
+        <sys_id>7149086283bc831027aba6d0deaad3aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=8d422549-9210-414f-b3d5-92337187132e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>integration_error_message</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Integration error message</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>c249086283bc831027aba6d0deaad3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=fbdb687d-878a-40a7-a9b5-206b73ff221e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>integration_succes</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Integration Succes</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Rapid API Integration">12986f9e8378831027aba6d0deaad363</model>
+        <model_id>12986f9e8378831027aba6d0deaad363</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_12986f9e8378831027aba6d0deaad363</name>
+        <next_element/>
+        <order>0</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 15:04:45</sys_created_on>
+        <sys_id>c249086283bc831027aba6d0deaad3eb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 15:04:45</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>changed_fields</element>
+        <help/>
+        <hint/>
+        <label>Changed Fields</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>1a986f9e8378831027aba6d0deaad38e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:57</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>5e986f9e8378831027aba6d0deaad376</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:57</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:57</sys_created_on>
+        <sys_id>5e986f9e8378831027aba6d0deaad3a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 12:41:57</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_12986f9e8378831027aba6d0deaad363"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_12986f9e8378831027aba6d0deaad363"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>bb77eb1e8378831027aba6d0deaad32a</sys_id>
+        <latest_snapshot>12986f9e8378831027aba6d0deaad363</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch11-12-16-2025_01-04-2026_2103.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=bb77eb1e8378831027aba6d0deaad32a^sys_idNOT IN6a98af9e8378831027aba6d0deaad317"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"6a98af9e8378831027aba6d0deaad317","name":"plan","plan_signature":null}}</plan>
+        <plan_id>bb77eb1e8378831027aba6d0deaad32a</plan_id>
+        <snapshot>5311e8ae8330c31027aba6d0deaad39d</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-14 12:41:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6a98af9e8378831027aba6d0deaad317</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-14 16:48:21</sys_updated_on>
+        <trigger display_value="">2e98af9e8378831027aba6d0deaad313</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=bb77eb1e8378831027aba6d0deaad32a"/>
+</record_update>

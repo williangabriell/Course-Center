@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties_category_m2m">
     <sys_properties_category_m2m action="INSERT_OR_UPDATE">
         <category display_value="Course Center">0019905a8370431027aba6d0deaad3df</category>
-        <order>100</order>
-        <property display_value="x_1902784_course_0.integration_base_currency" name="x_1902784_course_0.integration_base_currency">be2a1c9a8370431027aba6d0deaad341</property>
+        <order>700</order>
+        <property display_value="x_1902784_course_0.integration_content_type_json" name="x_1902784_course_0.integration_content_type_json">3241eb9a8338831027aba6d0deaad361</property>
         <sys_class_name>sys_properties_category_m2m</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-05-13 21:52:37</sys_created_on>
-        <sys_id>cb0d50da8370431027aba6d0deaad378</sys_id>
+        <sys_created_on>2026-05-14 13:47:05</sys_created_on>
+        <sys_id>e887b39e83f8831027aba6d0deaad3f9</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_1902784_course_0.integration_base_currency.Course Center</sys_name>
+        <sys_name>x_1902784_course_0.integration_content_type_json.Course Center</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
-        <sys_update_name>sys_properties_category_m2m_cb0d50da8370431027aba6d0deaad378</sys_update_name>
+        <sys_update_name>sys_properties_category_m2m_e887b39e83f8831027aba6d0deaad3f9</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-13 21:52:37</sys_updated_on>
+        <sys_updated_on>2026-05-14 13:47:05</sys_updated_on>
     </sys_properties_category_m2m>
 </record_update>

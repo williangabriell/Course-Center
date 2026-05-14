@@ -74,38 +74,98 @@
         <sc_ic_item_staging/>
         <sc_ic_version/>
         <sc_template/>
-        <script><![CDATA[var userSysID = gs.getUserID();
-var courseScheduleID = producer.date_course;
+        <script><![CDATA[/**
+ * Script de Validação para Matrícula de Cursos
+ * Requisitos:
+ * 1. Impedir que o instrutor se matricule no seu próprio curso (Story 10).
+ * 2. Impedir matrícula com menos de 24h de antecedência (Story 11).
+ * 3. Impedir duplicidade na mesma agenda.
+ * 4. Impedir matrícula se a lotação (capacity) for atingida, contando aprovados e pendentes (Story 14).
+ * 5. Impedir a 4ª matrícula do usuário (limite de 3 cursos).
+ */
 
-// 1) Verifica duplicidade na mesma agenda
-var grCheckSchedule = new GlideRecord('x_1902784_course_0_enrollment');
-grCheckSchedule.addActiveQuery();
-grCheckSchedule.addQuery('opened_by', userSysID);
-grCheckSchedule.addQuery('date_course', courseScheduleID);
-grCheckSchedule.query();
+var userSysID = gs.getUserID();
+var courseScheduleID = producer.date_course; 
 
-if (grCheckSchedule.next()) {
-    gs.addErrorMessage('You already have an enrollment for this training schedule.');
-    current.setAbortAction(true);
-} else {
-    // 2) Verifica limite de 3 matrículas no curso
-    var grSchedule = new GlideRecord('x_1902784_course_0_training_schedule');
-    grSchedule.get(courseScheduleID);
+// 1) Busca os detalhes do registro de agenda selecionado
+var grSchedule = new GlideRecord('x_1902784_course_0_training_schedule');
+if (grSchedule.get(courseScheduleID)) {
     var courseID = grSchedule.getValue('course');
+    var capacity = parseInt(grSchedule.getValue('capacity')) || 0;
+    var instructorID = grSchedule.getValue('instructor');
+    var startDateStr = grSchedule.getValue('date_course'); // Campo confirmado na image_76f062.png
 
-    var grCheckCourse = new GlideRecord('x_1902784_course_0_enrollment');
-    grCheckCourse.addQuery('opened_by', userSysID);
-    grCheckCourse.addQuery('date_course.course', courseID);
-    grCheckCourse.query();
+    var canProceed = true;
 
-    var count = 0;
-    while (grCheckCourse.next()) {
-        count++;
+    // 2) VALIDAÇÃO: Prazo de 24h de antecedência (Story 11)
+    if (startDateStr) {
+        var gdtStart = new GlideDateTime(startDateStr);
+        var gdtNow = new GlideDateTime();
+        gdtNow.addDaysLocalTime(1); 
+
+        if (gdtNow.after(gdtStart)) {
+            gs.addErrorMessage('Enrollment is only allowed up to 24 hours before the training starts.');
+            current.setAbortAction(true);
+            canProceed = false;
+        }
     }
 
-    if (count >= 3) {
-        gs.addErrorMessage('You have reached the maximum number of enrollments (3) for this course.');
-        current.setAbortAction(true);
+    // Só continua se passou na validação de data
+    if (canProceed) {
+        // 3) VALIDAÇÃO: Restrição de Instrutor (Story 10)
+        if (instructorID && instructorID == userSysID) {
+            gs.addErrorMessage('You are the instructor for this course and cannot enroll as a student.');
+            current.setAbortAction(true);
+        } else {
+
+            // 4) VALIDAÇÃO: Duplicidade na mesma agenda
+            var grDup = new GlideRecord('x_1902784_course_0_enrollment');
+            grDup.addQuery('opened_by', userSysID);
+            grDup.addQuery('date_course', courseScheduleID);
+            grDup.addQuery('state', 'NOT IN', 'rejected,cancelled'); 
+            grDup.query();
+            
+            if (grDup.hasNext()) {
+                gs.addErrorMessage('You are already enrolled in this specific training schedule.');
+                current.setAbortAction(true);
+            } else {
+                
+                // 5) VALIDAÇÃO: Lotação Máxima considerando Pendentes e Aprovados (Story 14)
+                var gaCapacity = new GlideAggregate('x_1902784_course_0_enrollment');
+                gaCapacity.addQuery('date_course', courseScheduleID);
+                gaCapacity.addQuery('state', 'NOT IN', 'rejected,cancelled'); 
+                gaCapacity.addAggregate('COUNT');
+                gaCapacity.query();
+
+                var currentEnrolled = 0;
+                if (gaCapacity.next()) {
+                    currentEnrolled = gaCapacity.getAggregate('COUNT');
+                }
+
+                if (currentEnrolled >= capacity) {
+                    gs.addErrorMessage('This training schedule is full (including pending approvals). Capacity: ' + capacity);
+                    current.setAbortAction(true);
+                } else {
+                    
+                    // 6) VALIDAÇÃO: Limite global de 3 matrículas ativas por usuário
+                    var gaEnroll = new GlideAggregate('x_1902784_course_0_enrollment');
+                    gaEnroll.addQuery('opened_by', userSysID);
+                    gaEnroll.addQuery('state', 'NOT IN', 'rejected,cancelled');
+                    gaEnroll.addAggregate('COUNT');
+                    gaEnroll.query();
+
+                    var totalEnrollments = 0;
+                    if (gaEnroll.next()) {
+                        totalEnrollments = gaEnroll.getAggregate('COUNT');
+                    }
+
+                    if (totalEnrollments >= 3) {
+                        gs.addErrorMessage('You have reached the maximum limit of 3 active enrollments.');
+                        current.setAbortAction(true);
+                    }
+                }
+            }
+        }
     }
 }]]></script>
         <short_description>Select this service to register for existing courses.</short_description>
@@ -116,14 +176,14 @@ if (grCheckSchedule.next()) {
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-11 22:24:25</sys_created_on>
         <sys_id>abe0de6183f0431027aba6d0deaad3bc</sys_id>
-        <sys_mod_count>79</sys_mod_count>
+        <sys_mod_count>97</sys_mod_count>
         <sys_name>Course Center</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>sc_cat_item_producer_abe0de6183f0431027aba6d0deaad3bc</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-13 12:03:34</sys_updated_on>
+        <sys_updated_on>2026-05-14 19:37:59</sys_updated_on>
         <table_name>x_1902784_course_0_enrollment</table_name>
         <taxonomy_topic/>
         <template/>
@@ -131,7 +191,7 @@ if (grCheckSchedule.next()) {
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>79</version>
+        <version>97</version>
         <view/>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>

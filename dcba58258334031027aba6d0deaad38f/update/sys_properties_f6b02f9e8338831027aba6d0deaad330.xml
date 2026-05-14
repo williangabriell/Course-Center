@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
     <sys_properties action="INSERT_OR_UPDATE">
         <choices/>
-        <description>Translate texts</description>
+        <description>Hosting the OpenL translation API via RapidAPI.</description>
         <ignore_cache>true</ignore_cache>
         <is_private>false</is_private>
-        <name>x_1902784_course_0.integration_base_currency</name>
+        <name>x_1902784_course_0.integration_translate_host</name>
         <read_roles/>
-        <suffix>integration_base_currency</suffix>
+        <suffix>integration_translate_host</suffix>
         <sys_class_name>sys_properties</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-05-13 21:52:26</sys_created_on>
-        <sys_id>be2a1c9a8370431027aba6d0deaad341</sys_id>
+        <sys_created_on>2026-05-14 12:09:44</sys_created_on>
+        <sys_id>f6b02f9e8338831027aba6d0deaad330</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name>x_1902784_course_0.integration_base_currency</sys_name>
+        <sys_name>x_1902784_course_0.integration_translate_host</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
-        <sys_update_name>sys_properties_be2a1c9a8370431027aba6d0deaad341</sys_update_name>
+        <sys_update_name>sys_properties_f6b02f9e8338831027aba6d0deaad330</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-13 21:52:26</sys_updated_on>
+        <sys_updated_on>2026-05-14 12:09:44</sys_updated_on>
         <type>string</type>
-        <value>pt-BR</value>
+        <value>openl-translate.p.rapidapi.com</value>
         <write_roles/>
     </sys_properties>
-    <sys_translated_text action="delete_multiple" query="documentkey=be2a1c9a8370431027aba6d0deaad341"/>
+    <sys_translated_text action="delete_multiple" query="documentkey=f6b02f9e8338831027aba6d0deaad330"/>
 </record_update>
