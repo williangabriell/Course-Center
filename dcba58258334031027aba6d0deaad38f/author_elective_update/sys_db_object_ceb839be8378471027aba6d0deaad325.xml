@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="DELETE">
+        <access/>
+        <actions_access>true</actions_access>
+        <alter_access>true</alter_access>
+        <caller_access/>
+        <client_scripts_access>true</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>x_1902784_course_m2m_Enrollments_Users</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_1902784_course_0_x_1902784_course_m2m_user</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 17:50:07</sys_created_on>
+        <sys_id>ceb839be8378471027aba6d0deaad325</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Course 0 X 1902784 Course M2m User</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_db_object_ceb839be8378471027aba6d0deaad325</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 17:50:07</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_db_object_ceb839be8378471027aba6d0deaad325</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access/><actions_access>true</actions_access><alter_access>true</alter_access><caller_access/><client_scripts_access>true</client_scripts_access><configuration_access>false</configuration_access><create_access>true</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>x_1902784_course_m2m_Enrollments_Users</label><live_feed_enabled>false</live_feed_enabled><name>x_1902784_course_0_x_1902784_course_m2m_user</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class/><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-15 17:50:07</sys_created_on><sys_id>ceb839be8378471027aba6d0deaad325</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Course 0 X 1902784 Course M2m User</sys_name><sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package><sys_policy/><sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope><sys_update_name>sys_db_object_ceb839be8378471027aba6d0deaad325</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-15 17:50:07</sys_updated_on><update_access>true</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+        <payload_hash>-883797942</payload_hash>
+        <record_name>x_1902784_course_m2m_Enrollments_Users</record_name>
+        <reverted_from/>
+        <source>300e9c1283b0431027aba6d0deaad378</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 17:50:07</sys_created_on>
+        <sys_id>5eb8b9fe8378471027aba6d0deaad3bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e2cc28c3c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 17:50:07</sys_updated_on>
+        <type>Table</type>
+        <update_guid>dab8b9fe507847109c1e7042ff6d6abc</update_guid>
+        <update_guid_history>dab8b9fe507847109c1e7042ff6d6abc:-883797942</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 22:18:52</sys_created_on>
+        <sys_db_object display_value="" name="sys_db_object">sys_db_object</sys_db_object>
+        <sys_id>2bf39f4a309d4c16bcf5bd97f0b311f9</sys_id>
+        <sys_metadata>ceb839be8378471027aba6d0deaad325</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Course 0 X 1902784 Course M2m User</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_db_object_ceb839be8378471027aba6d0deaad325</sys_update_name>
+        <sys_update_version display_value="sys_db_object_ceb839be8378471027aba6d0deaad325">5eb8b9fe8378471027aba6d0deaad3bd</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 22:18:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

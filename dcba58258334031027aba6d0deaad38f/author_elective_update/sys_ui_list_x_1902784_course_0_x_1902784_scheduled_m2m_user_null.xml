@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list action="DELETE" parent="" relationship="" sys_domain="global" table="x_1902784_course_0_x_1902784_scheduled_m2m_user" version="2" view="">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>x_1902784_course_0_training_schedule</element>
+            <list_id display_value="x_1902784_course_0_x_1902784_scheduled_m2m_user" element="NULL" name="x_1902784_course_0_x_1902784_scheduled_m2m_user" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b7393d3283b8471027aba6d0deaad3f9</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 17:52:24</sys_created_on>
+            <sys_id>3b393d3283b8471027aba6d0deaad3fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 17:52:24</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1902784_course_0_x_1902784_scheduled_m2m_user</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-05-15 17:52:24</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b7393d3283b8471027aba6d0deaad3f9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1902784_course_0_x_1902784_scheduled_m2m_user</sys_name>
+            <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+            <sys_update_name>sys_ui_list_x_1902784_course_0_x_1902784_scheduled_m2m_user_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-05-15 17:52:24</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_ui_list_x_1902784_course_0_x_1902784_scheduled_m2m_user_null</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_1902784_course_0_x_1902784_scheduled_m2m_user" version="2" view=""><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>x_1902784_course_0_training_schedule</element><list_id display_value="x_1902784_course_0_x_1902784_scheduled_m2m_user" element="NULL" name="x_1902784_course_0_x_1902784_scheduled_m2m_user" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b7393d3283b8471027aba6d0deaad3f9</list_id><max_value>false</max_value><min_value>false</min_value><position>0</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-15 17:52:24</sys_created_on><sys_id>3b393d3283b8471027aba6d0deaad3fa</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-15 17:52:24</sys_updated_on></sys_ui_list_element><sys_ui_list action="INSERT_OR_UPDATE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_1902784_course_0_x_1902784_scheduled_m2m_user</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-15 17:52:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b7393d3283b8471027aba6d0deaad3f9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1902784_course_0_x_1902784_scheduled_m2m_user</sys_name><sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package><sys_policy/><sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope><sys_update_name>sys_ui_list_x_1902784_course_0_x_1902784_scheduled_m2m_user_null</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-15 17:52:24</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+        <payload_hash>1974265984</payload_hash>
+        <record_name>x_1902784_scheduled_m2m_Training Schedules_Users</record_name>
+        <reverted_from/>
+        <source>300e9c1283b0431027aba6d0deaad378</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 17:52:24</sys_created_on>
+        <sys_id>f3393d3283b8471027aba6d0deaad3fe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e2cc4a3360000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 17:52:24</sys_updated_on>
+        <type>List Layout</type>
+        <update_guid>b3393d3260b847100b877253189f89fe</update_guid>
+        <update_guid_history>b3393d3260b847100b877253189f89fe:1974265984</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-15 22:19:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_list">sys_ui_list</sys_db_object>
+        <sys_id>064584e653dd45c1a25bacce6982ed39</sys_id>
+        <sys_metadata>b7393d3283b8471027aba6d0deaad3f9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1902784_course_0_x_1902784_scheduled_m2m_user</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent display_value="">9a95353a8378471027aba6d0deaad3f5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_ui_list_x_1902784_course_0_x_1902784_scheduled_m2m_user_null</sys_update_name>
+        <sys_update_version display_value="sys_ui_list_x_1902784_course_0_x_1902784_scheduled_m2m_user_null">f3393d3283b8471027aba6d0deaad3fe</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-15 22:19:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
