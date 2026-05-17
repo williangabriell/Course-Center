@@ -1,0 +1,900 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=720000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>prevent_duplicate_training_schedule</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"d8a96066-5409-4171-b01b-87bab2ea7538":["record"]},"attributes":{}},{"name":"871eb496-e96d-4cc0-9911-edc9b57eb2a2.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.course","label":"Trigger - Record Created➛Training Schedule Record➛Course Name","reference":"x_1902784_course_0_course_registration","reference_display":"Course Registration","type":"reference","base_type":"reference","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"course","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Training Schedule Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"sys_id","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}}]</label_cache>
+        <master_snapshot>1e5a859783704b1027aba6d0deaad39f</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Prevent Duplicate Training Schedule</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>d25a859783704b1027aba6d0deaad3d6</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:38:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>66e805d383704b1027aba6d0deaad302</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Prevent Duplicate Training Schedule</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_hub_flow_66e805d383704b1027aba6d0deaad302</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:57:34</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=66e805d383704b1027aba6d0deaad302"/>
+    <sys_variable_value action="DELETE" query="document_key=66e805d383704b1027aba6d0deaad302"/>
+    <sys_flow_record_trigger action="DELETE">
+        <active>true</active>
+        <condition table="x_1902784_course_0_training_schedule">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d25a859783704b1027aba6d0deaad3d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:29</sys_updated_on>
+        <table>x_1902784_course_0_training_schedule</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="DELETE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>66e805d383704b1027aba6d0deaad302</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:50:15</sys_created_on>
+        <sys_id>baab095b83704b1027aba6d0deaad3bd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:15</sys_updated_on>
+        <trigger display_value="">d25a859783704b1027aba6d0deaad3d6</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="DELETE" query="identifier=66e805d383704b1027aba6d0deaad302^sys_idNOT INbaab095b83704b1027aba6d0deaad3bd"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=66e805d383704b1027aba6d0deaad302"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=66e805d383704b1027aba6d0deaad302^sys_idNOT IN6ae805d383704b1027aba6d0deaad306"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>66e805d383704b1027aba6d0deaad302</id>
+        <name>Prevent Duplicate Training Schedule</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:38:13</sys_created_on>
+        <sys_id>6ae805d383704b1027aba6d0deaad306</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:38:13</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=6ae805d383704b1027aba6d0deaad306"/>
+    <sys_hub_flow_input action="DELETE" query="model=66e805d383704b1027aba6d0deaad302^sys_idNOT IN865a859783704b1027aba6d0deaad32b,8a5a0d1783704b1027aba6d0deaad3e7"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</model>
+        <model_id>66e805d383704b1027aba6d0deaad302</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:27</sys_created_on>
+        <sys_id>865a859783704b1027aba6d0deaad32b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=865a859783704b1027aba6d0deaad32b"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</model>
+        <model_id>66e805d383704b1027aba6d0deaad302</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:27</sys_created_on>
+        <sys_id>8a5a0d1783704b1027aba6d0deaad3e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:27</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=8a5a0d1783704b1027aba6d0deaad3e7"/>
+    <sys_hub_flow_output action="DELETE" query="model=66e805d383704b1027aba6d0deaad302"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=66e805d383704b1027aba6d0deaad302"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=66e805d383704b1027aba6d0deaad302^sys_idNOT IN465a859783704b1027aba6d0deaad371"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:27</sys_created_on>
+        <sys_id>465a859783704b1027aba6d0deaad371</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:48:54</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VZ227jNhD9FUFPLZACutixnbdtkkUDbDeo7W0fglSgxKEtlKZciVLWu8i/d6ibZV0cO1a2zksAkRTn8OjMmaHz8F3nxAWuX+lz4nLQL3RfSAgF4fPNGnBYqmFHkJWaWxFBiQzCjX4lwxgudBYGqzms1pxIXMwIj3AwCCmE+pV5oSeExzDbRHcUd8L3023yPfV8Gp+/OubEsEbjgeMFcRiBYzgyJL7wxcKJvCXQOF1O/QgDbf7M35rnS7TZdom39DkNQehXD48X+pqEGFAqMN9rU75C5DGPTCwwPNu0LcswrPHAdC9t17SoTcAwcMM6O7UTyBaStseHrxIEBVoy0+AvBELvBd+UK5ZIf8bVinyN/G+4+9hQ6xggdg+yufLRyTnJhr1l4Htwv5Z+ILKRDGc2GfB4JT5n+BWbwEjMZcEmjsTIPIW1gqxA5IjYbBk8TYuAH32Rni6f5IFHePlEpAx9N5YQKcKZz5F6J+Mmwg+bop/eXt9Pb5y/Psyvf7udOtPb2Xx6dz2/vdGf03M5/8ZqxwxhjsXJjvNcSuCjD1x9QCQTcs3g+sgL/bX84Ek/KcT4fLEV+HUgqJ9S0xC5V0xFuyIvKNincsPo1LlXiVho/e/bP5pSzgaPE+/lJSEUSId4XVYRb/XkLdBkCwnV0+2TcT5yiI4HhvE/KTn3qtcKeRVQ4Dfb7XScXCxQ2r5Yx1Kx9USEjBwZOIRSp8KjWoqYXlJ2drbnFxUcxgJfcMrv0dRxSlvJ3yc/QrgPmIoFN+mWOM8+5VtOY6EF+OHwj+bFIVIjtcLc2N2KLHJG2Qw4eLIiAvYlqj797kcRmnEFdRk05aARswyHYtKKI2WxoxODP/aZxE3SkxqZtWQ+OpNNkzEXmGWMVB6bhu0y0xgZQ8KobRieVcnkJphOlLImiTfJ6OPyOUrFyA+QXp3iHLxRzYaDZJTsarAgQUkkt43rfqCZPUGzFLSa/dlH+V8py2z4Zled+47WcwNAaELwDXqoDR7ogIwHT2i9r3A/l3j/LMIgFrRuR2pPzRfadoX2U87fzz06IQtC2A9gd8U5eeCW9kK4RGx6cD+bme4EBmCg6dnod+5wMnE9YjE2uhyBZdbcbwujFdu7cL0X1Ja0ybXLAVuFk7Tp7QjvOwFgwwePBni6A+bCbPW/bO59ON3TEoSDUEOHKy9rGN6C+xSKuX6zvRE62eb3qRnPxhNvaI5G3ghvLZjxbAAuMQfWkExGl/Z4WMv4BpR9MGULMz/kLhNtohRIhxt8yabO64b+lrKNQEpVjo6v0gL72PQdkgWpVEr1WbTUVIJQ+xyIX+6267QZYAFML7R9letDUKgPq70tDDeQy0a/gKF/xfGd0KrP7GDl7K5UNZEku2c9+UoFg/Fwwux2i2GTNovZgumGefbtxYEZknTmWlufcajgk9a86WwMXiHhmkyqHcOelqYvUszeSbHejhT75DaqyMXOe+RrwL6jEpb2FafUMRUTnIBVzfsm0HBCwyCaz7T8l0SgmrvR5BKQUo79svqvhop+qmtXq0gTSqngHwsk68Ab1QyHtbyBOr9CVZNCvzdgoCMyHNod/fCkfgNuA/QC3rMvW0dnRdKWZHtr13H71vdsrV4Vye4q4sC61Oup24vTaaduLU8vnfr0wrPv/t6C4kxLyuN/d+Nnhl0fAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=66e805d383704b1027aba6d0deaad302^sys_idNOT IN535bc91b83704b1027aba6d0deaad37f,ca5a859783704b1027aba6d0deaad374"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Delete Record">c3e09916c31332002841b63b12d3aedf</action_type>
+        <action_type_parent display_value="Delete Record">a8f274c8c3c232002841b63b12d3aee9</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c3e09916c31332002841b63b12d3aedf</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:48:54</sys_created_on>
+        <sys_id>535bc91b83704b1027aba6d0deaad37f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>celia.slavin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:37</sys_updated_on>
+        <ui_id>d8a96066-5409-4171-b01b-87bab2ea7538</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/42SW0vEMBCF/4rkuZR2K6L7JrsIghdQ8EWkTJPpbiBNYi6rtex/d9J2q/jk45y55DunfR2YFGzNigaLq6vygldlVa2KYnV5XjYXVVOuRAWIJcuYhg5p0iE3TlB9ABWTMAwbhxBQ1GXOo3Oow/FIfSG9VdC/zGOk8L1Ugvps/fqWMQuOLgZ0bD38af0XSUGDikafTkx/GUNvUy0Mjx1x1fIk3s2b27lzdrulDi0lnCJj+BlQCySOFpTHjHWgBQTjerYOLpJAnsWjVv0ysZc6TD47+PTyix4+L9Jci2SMzxksZT3nM8ntFgI802UeolviMpKjnyIR2EJUYfNbmwYebZBGTysBGnXaNip2+mEKhC0Hfn2O6AkCbfKZyCdb7fPefDydIG+kHhOZLSrDQS0VhOBkE0PCGRgqHCPuwFqpd7V15iDHZULp8p2iIm+V+aA3vdzpHHjizilVyG9I347yCziZTNzTGVo+Zsz3fqPA+x8rlGH9HhPJZGy2UI8pjBHU44+QlrmTNlzTUwecwY9v3/htygL1AgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=535bc91b83704b1027aba6d0deaad37f"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_id>ca5a859783704b1027aba6d0deaad374</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>celia.slavin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:37</sys_updated_on>
+        <ui_id>871eb496-e96d-4cc0-9911-edc9b57eb2a2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXW2/aMBT+KyzPKEqAUtanVXSVJvUilaovXWs5tgPWTJLZDpSi/Pcdx06IuHQgUa3VHn0uPt85/j7HeVx6nHpn3iDuBQEOTwanQdDtBkG/3yU4jKJun0RB1Iu8tpfgKYNIjSPBYDnDIjfrFxR+DTqngx4iaS4VQwHSEvOEJ2OkyITRvAynXGUCLx5c1r0LaY1WIWTCBZUs8c4en9pehiUU1Ex6Z8s1176IBY6YMMUc5LUO9CKrl6j0WdtVM611Yx2ppAZK0PbYi2YJZYAhxkKxtjfFCcU6lYvaIhmmt4lYGSY80bCjZ4JfFH+FuoPAxMUMuiLM+uolctOy5vgCazzSMic6ly6UTFJOmLLzoCzGudDDps0G3Gaap4lNsW3b7FTk0+TGjsOrN6gOByw5HCRlmWnUIHdtxKNJOr+rUF7ypJyJc4qUYFGvsNaSR7k2eJYeE2wKG6EpzjJDjEymM14mA5apPxaw8GORzqGo4uPEx8QA92Gu2L8E+0VpfsCSmy6uYRtIBkBcAEOQPUIF/CtHOUNE5Kp0SJwou5dXtD21UEOBlVp1DiNHv3OD287BdYzs0EwKkTzT57DFjLnmivZeojkJVpQjaUK5QaEayrF6+ZlDMl0uh0AazSgKfZJLmK/2rb8onmEKzKlrdH79/XzUMHyjePEMfSFOv+zeygYUxaYQ/w2IY0q9nHMl9WFz0NuG70S/YbvatoETfXg00UMfn0n2UPzjqf5wHdsR/EXM5PRNkp2s+KRSqZGdZUPNm9I6mOd7QKh4fmuY2YoWu1A5msecCbrt23ZpHGvfts7/+W37kCQHQBTZ0+OJ4En5UAGg78X+4O0r9usaz0p6rbhf2rAimxrALZ22Xg9Wwh5wKiWMoHbr3uLZArG670vKrN/1ldEJoHs0AXQ7xxHAsm6zHuSWmVdvU3OaVfyricfr8UDBRkJYbBPYQTXDQ2t2ik0Bdw9ScJNs1nOxg3NHfsTuUGT7Pa+ACaS6esjqF805HTO9ql5F0VTPsfi1ze8Yh6qDKtt7hwdx703Z9sOVREEpSDIFh9d8EYebF0h48N2xB4hqDtf4pXVXo9gKzd0fIHE2Lg+leYH8qK2O3b0jvhQ/7Cc0hEfsTvGFvvV+ih/I4yng6Q/q2PNjSREAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=ca5a859783704b1027aba6d0deaad374"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=66e805d383704b1027aba6d0deaad302"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=66e805d383704b1027aba6d0deaad302^sys_idNOT IN9f5bc91b83704b1027aba6d0deaad37b"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE">
+        <attributes/>
+        <block display_value="">1b5bc91b83704b1027aba6d0deaad37a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:48:54</sys_created_on>
+        <sys_id>9f5bc91b83704b1027aba6d0deaad37b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:13</sys_updated_on>
+        <ui_id>cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUJnWdDDciLfghQBCrQN0AS5tIGwIlc2UYpUScqJa/jfu9TDNhoHLYIeexNnubszw4F2ge5c2zl7r6+sFSsVLL8+hoFQHqPvXaCgwWAZMK24cEKrsgfCYAOy8wX65MK2ErYPR4StheQGx2ktGOpxaILl7reS27ZYSqhQUuOdM0KtqF1wOtUx1EnBEpaliyyN4/RynlSLrEpSngFCRvemxuuJ3LuPPRK+ytrvI9xOm7ThnlYShwE+O1QcaXUN0mIYNKA4OG22B8Qg8Fslj8BaKDcobuDZip80O81zf7FG0shGOw7HcrRqckkLhretJzggDio5Wahl16jPgw5vMtbQSXdicmdpHraetGcxUqrv1vrpy7TwRqhe4FiUmoE8nMCRDVXn0PqHQYkNDSobaFsyp2yN3oi+mbg00UrSIaqlfqKlPikRME88Io8guiH8fQ8/gBFexScaQ80DzQqsYGWfKhrnDEnY97aUPzpPaBA4SikHN+iCZUa07or2bHBkvQ9fRvIkjbvd5UWC1bxYzLBY8NmcsXhWFEkyQ86KKr/AKoU0utadcvv9ty6OM4xfRvitY/5F7gvI6zyJ8/O5ny/O5f5M4l8Pe/qHsPvn+cusx3H8P+ynYRe2HEI7auuXvznrjz7YwwY75IYjE5aI3Hvsw/SX9oUtBUCwU+hJm+9ewhHb/wJTwAo27wUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=66e805d383704b1027aba6d0deaad302"/>
+    <sys_hub_flow_variable action="DELETE" query="model=66e805d383704b1027aba6d0deaad302"/>
+    <sys_documentation action="DELETE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:27</sys_created_on>
+        <sys_id>425a859783704b1027aba6d0deaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:27</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:27</sys_created_on>
+        <sys_id>c25a859783704b1027aba6d0deaad329</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:27</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_66e805d383704b1027aba6d0deaad302"/>
+    <sys_hub_flow_snapshot action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>27800</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>prevent_duplicate_training_schedule</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"d8a96066-5409-4171-b01b-87bab2ea7538":["record"]},"attributes":{}},{"name":"871eb496-e96d-4cc0-9911-edc9b57eb2a2.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.course","label":"Trigger - Record Created➛Training Schedule Record➛Course Name","reference":"x_1902784_course_0_course_registration","reference_display":"Course Registration","type":"reference","base_type":"reference","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"course","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Training Schedule Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"sys_id","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}}]</label_cache>
+        <master>true</master>
+        <name>Prevent Duplicate Training Schedule</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Prevent Duplicate Training Schedule">66e805d383704b1027aba6d0deaad302</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1e5a859783704b1027aba6d0deaad39f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:14</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="DELETE" query="documentkey=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_variable_value action="DELETE" query="document_key=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=1e5a859783704b1027aba6d0deaad39f^sys_idNOT IN9e5a859783704b1027aba6d0deaad3a1"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>1e5a859783704b1027aba6d0deaad39f</id>
+        <name>Prevent Duplicate Training Schedule</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_id>9e5a859783704b1027aba6d0deaad3a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:28</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=9e5a859783704b1027aba6d0deaad3a1"/>
+    <sys_hub_flow_input action="DELETE" query="model=1e5a859783704b1027aba6d0deaad39f^sys_idNOT IN125a859783704b1027aba6d0deaad3b4,9e5a859783704b1027aba6d0deaad3a3"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Prevent Duplicate Training Schedule">1e5a859783704b1027aba6d0deaad39f</model>
+        <model_id>1e5a859783704b1027aba6d0deaad39f</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_id>125a859783704b1027aba6d0deaad3b4</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=125a859783704b1027aba6d0deaad3b4"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Prevent Duplicate Training Schedule">1e5a859783704b1027aba6d0deaad39f</model>
+        <model_id>1e5a859783704b1027aba6d0deaad39f</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_id>9e5a859783704b1027aba6d0deaad3a3</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=9e5a859783704b1027aba6d0deaad3a3"/>
+    <sys_hub_flow_output action="DELETE" query="model=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=1e5a859783704b1027aba6d0deaad39f^sys_idNOT INd25a859783704b1027aba6d0deaad3c9"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">1e5a859783704b1027aba6d0deaad39f</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:29</sys_created_on>
+        <sys_id>d25a859783704b1027aba6d0deaad3c9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:48:55</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VZ227jNhD9FUFPLZACutixnbdtkkUDbDeo7W0fglSgxKEtlKZciVLWu8i/d6ibZV0cO1a2zksAkRTn8OjMmaHz8F3nxAWuX+lz4nLQL3RfSAgF4fPNGnBYqmFHkJWaWxFBiQzCjX4lwxgudBYGqzms1pxIXMwIj3AwCCmE+pV5oSeExzDbRHcUd8L3023yPfV8Gp+/OubEsEbjgeMFcRiBYzgyJL7wxcKJvCXQOF1O/QgDbf7M35rnS7TZdom39DkNQehXD48X+pqEGFAqMN9rU75C5DGPTCwwPNu0LcswrPHAdC9t17SoTcAwcMM6O7UTyBaStseHrxIEBVoy0+AvBELvBd+UK5ZIf8bVinyN/G+4+9hQ6xggdg+yufLRyTnJhr1l4Htwv5Z+ILKRDGc2GfB4JT5n+BWbwEjMZcEmjsTIPIW1gqxA5IjYbBk8TYuAH32Rni6f5IFHePlEpAx9N5YQKcKZz5F6J+Mmwg+bop/eXt9Pb5y/Psyvf7udOtPb2Xx6dz2/vdGf03M5/8ZqxwxhjsXJjvNcSuCjD1x9QCQTcs3g+sgL/bX84Ek/KcT4fLEV+HUgqJ9S0xC5V0xFuyIvKNincsPo1LlXiVho/e/bP5pSzgaPE+/lJSEUSId4XVYRb/XkLdBkCwnV0+2TcT5yiI4HhvE/KTn3qtcKeRVQ4Dfb7XScXCxQ2r5Yx1Kx9USEjBwZOIRSp8KjWoqYXlJ2drbnFxUcxgJfcMrv0dRxSlvJ3yc/QrgPmIoFN+mWOM8+5VtOY6EF+OHwj+bFIVIjtcLc2N2KLHJG2Qw4eLIiAvYlqj797kcRmnEFdRk05aARswyHYtKKI2WxoxODP/aZxE3SkxqZtWQ+OpNNkzEXmGWMVB6bhu0y0xgZQ8KobRieVcnkJphOlLImiTfJ6OPyOUrFyA+QXp3iHLxRzYaDZJTsarAgQUkkt43rfqCZPUGzFLSa/dlH+V8py2z4Zled+47WcwNAaELwDXqoDR7ogIwHT2i9r3A/l3j/LMIgFrRuR2pPzRfadoX2U87fzz06IQtC2A9gd8U5eeCW9kK4RGx6cD+bme4EBmCg6dnod+5wMnE9YjE2uhyBZdbcbwujFdu7cL0X1Ja0ybXLAVuFk7Tp7QjvOwFgwwePBni6A+bCbPW/bO59ON3TEoSDUEOHKy9rGN6C+xSKuX6zvRE62eb3qRnPxhNvaI5G3ghvLZjxbAAuMQfWkExGl/Z4WMv4BpR9MGULMz/kLhNtohRIhxt8yabO64b+lrKNQEpVjo6v0gL72PQdkgWpVEr1WbTUVIJQ+xyIX+6267QZYAFML7R9letDUKgPq70tDDeQy0a/gKF/xfGd0KrP7GDl7K5UNZEku2c9+UoFg/Fwwux2i2GTNovZgumGefbtxYEZknTmWlufcajgk9a86WwMXiHhmkyqHcOelqYvUszeSbHejhT75DaqyMXOe+RrwL6jEpb2FafUMRUTnIBVzfsm0HBCwyCaz7T8l0SgmrvR5BKQUo79svqvhop+qmtXq0gTSqngHwsk68Ab1QyHtbyBOr9CVZNCvzdgoCMyHNod/fCkfgNuA/QC3rMvW0dnRdKWZHtr13H71vdsrV4Vye4q4sC61Oup24vTaaduLU8vnfr0wrPv/t6C4kxLyuN/d+Nnhl0fAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=1e5a859783704b1027aba6d0deaad39f^sys_idNOT INd65a859783704b1027aba6d0deaad3c6,ef5bc91b83704b1027aba6d0deaad3dc"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">1e5a859783704b1027aba6d0deaad39f</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:29</sys_created_on>
+        <sys_id>d65a859783704b1027aba6d0deaad3c6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:14</sys_updated_on>
+        <ui_id>871eb496-e96d-4cc0-9911-edc9b57eb2a2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VXW2/aMBT+KyzPKEqAUtanVXSVJvUilaovXWs5tgPWTJLZDpSi/Pcdx06IuHQgUa3VHn0uPt85/j7HeVx6nHpn3iDuBQEOTwanQdDtBkG/3yU4jKJun0RB1Iu8tpfgKYNIjSPBYDnDIjfrFxR+DTqngx4iaS4VQwHSEvOEJ2OkyITRvAynXGUCLx5c1r0LaY1WIWTCBZUs8c4en9pehiUU1Ex6Z8s1176IBY6YMMUc5LUO9CKrl6j0WdtVM611Yx2ppAZK0PbYi2YJZYAhxkKxtjfFCcU6lYvaIhmmt4lYGSY80bCjZ4JfFH+FuoPAxMUMuiLM+uolctOy5vgCazzSMic6ly6UTFJOmLLzoCzGudDDps0G3Gaap4lNsW3b7FTk0+TGjsOrN6gOByw5HCRlmWnUIHdtxKNJOr+rUF7ypJyJc4qUYFGvsNaSR7k2eJYeE2wKG6EpzjJDjEymM14mA5apPxaw8GORzqGo4uPEx8QA92Gu2L8E+0VpfsCSmy6uYRtIBkBcAEOQPUIF/CtHOUNE5Kp0SJwou5dXtD21UEOBlVp1DiNHv3OD287BdYzs0EwKkTzT57DFjLnmivZeojkJVpQjaUK5QaEayrF6+ZlDMl0uh0AazSgKfZJLmK/2rb8onmEKzKlrdH79/XzUMHyjePEMfSFOv+zeygYUxaYQ/w2IY0q9nHMl9WFz0NuG70S/YbvatoETfXg00UMfn0n2UPzjqf5wHdsR/EXM5PRNkp2s+KRSqZGdZUPNm9I6mOd7QKh4fmuY2YoWu1A5msecCbrt23ZpHGvfts7/+W37kCQHQBTZ0+OJ4En5UAGg78X+4O0r9usaz0p6rbhf2rAimxrALZ22Xg9Wwh5wKiWMoHbr3uLZArG670vKrN/1ldEJoHs0AXQ7xxHAsm6zHuSWmVdvU3OaVfyricfr8UDBRkJYbBPYQTXDQ2t2ik0Bdw9ScJNs1nOxg3NHfsTuUGT7Pa+ACaS6esjqF805HTO9ql5F0VTPsfi1ze8Yh6qDKtt7hwdx703Z9sOVREEpSDIFh9d8EYebF0h48N2xB4hqDtf4pXVXo9gKzd0fIHE2Lg+leYH8qK2O3b0jvhQ/7Cc0hEfsTvGFvvV+ih/I4yng6Q/q2PNjSREAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=d65a859783704b1027aba6d0deaad3c6"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Delete Record">c3e09916c31332002841b63b12d3aedf</action_type>
+        <action_type_parent display_value="Delete Record">a8f274c8c3c232002841b63b12d3aee9</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c3e09916c31332002841b63b12d3aedf</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">1e5a859783704b1027aba6d0deaad39f</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:48:55</sys_created_on>
+        <sys_id>ef5bc91b83704b1027aba6d0deaad3dc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:48:55</sys_updated_on>
+        <ui_id>d8a96066-5409-4171-b01b-87bab2ea7538</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/42SW0vEMBCF/4rkuZR2K6L7JrsIghdQ8EWkTJPpbiBNYi6rtex/d9J2q/jk45y55DunfR2YFGzNigaLq6vygldlVa2KYnV5XjYXVVOuRAWIJcuYhg5p0iE3TlB9ABWTMAwbhxBQ1GXOo3Oow/FIfSG9VdC/zGOk8L1Ugvps/fqWMQuOLgZ0bD38af0XSUGDikafTkx/GUNvUy0Mjx1x1fIk3s2b27lzdrulDi0lnCJj+BlQCySOFpTHjHWgBQTjerYOLpJAnsWjVv0ysZc6TD47+PTyix4+L9Jci2SMzxksZT3nM8ntFgI802UeolviMpKjnyIR2EJUYfNbmwYebZBGTysBGnXaNip2+mEKhC0Hfn2O6AkCbfKZyCdb7fPefDydIG+kHhOZLSrDQS0VhOBkE0PCGRgqHCPuwFqpd7V15iDHZULp8p2iIm+V+aA3vdzpHHjizilVyG9I347yCziZTNzTGVo+Zsz3fqPA+x8rlGH9HhPJZGy2UI8pjBHU44+QlrmTNlzTUwecwY9v3/htygL1AgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=ef5bc91b83704b1027aba6d0deaad3dc"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=1e5a859783704b1027aba6d0deaad39f^sys_idNOT INab5bc91b83704b1027aba6d0deaad3df"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE">
+        <attributes/>
+        <block display_value="">1b5bc91b83704b1027aba6d0deaad37a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Prevent Duplicate Training Schedule">1e5a859783704b1027aba6d0deaad39f</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:48:55</sys_created_on>
+        <sys_id>ab5bc91b83704b1027aba6d0deaad3df</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:14</sys_updated_on>
+        <ui_id>cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0W6bMBT9lcnPBBkIaclblarSpG6V1qovW4UutkmsGZthkzSL8u+7BkKiNtPWbY97w8e+1+cc3yN2xLSubp19MFfWyqUm889PAZHaY/i9IxoqQeaEGc2lk0bnHRCQNajWb+Anl7ZWsH08ImwlFW/E0K2GBmucaMh892JLciwoKZRRxiKWxLMkpjS+nEbFLCmimCcgIMGGCgqh8OjiQOPdbYcEP+XntrXHrWukXg7r26HL/QE0DfesIhoQ8eyE5gL5lKCsCEgFmoMzzXZEGgH8TqsjsJLa9YIreLbyO14Yp6k/WAqUyAY3xmU+ONXD5TU4QCotc20zGmckE7Y3h4sSWuUWp1h/4K72UvsSB4U6VBvVVvpj7wgZG5w8TGuRhKi9Uk990FHer8zm04HljdSdK8OmMgzUuAKH3hWt83x2RChRYaO8grpGR/O6MWvZFSOXKlwqXISlMhu81E9XCMwTD9FYCG8Qv+7gR2ikV/EB22BxT7MAK1neTSK2Q5sE2QfEbu1CgbVHkehu/q31FHvJg7i898eXsEbW7gpvXotBxz54PdgnM73bXV5Eophms4nIZnwyZYxOsiyKJoKzrEgvRBFDHC5Mq91+/6WlNBH0dRD+tM3b0pNBWqYRTc+nZzo7l54zuXljZOJfRMa/128mhlL6PzJ/HRlp837QB23d5f8wMU8+Hv2do9dMWqT24LH3hz+G39jicEl2Cm1M89WLOmL7H3X1bDd7BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_hub_flow_variable action="DELETE" query="model=1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_documentation action="DELETE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_id>d25a859783704b1027aba6d0deaad3b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:28</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:28</sys_created_on>
+        <sys_id>de5a859783704b1027aba6d0deaad3ba</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:44:28</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_1e5a859783704b1027aba6d0deaad39f"/>
+    <sys_hub_flow action="DELETE">
+        <sys_id>66e805d383704b1027aba6d0deaad302</sys_id>
+        <latest_snapshot>1e5a859783704b1027aba6d0deaad39f</latest_snapshot>
+        <compiler_build>glide-yokohama-12-18-2024__patch11-12-16-2025_01-04-2026_2103.zip</compiler_build>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=66e805d383704b1027aba6d0deaad302^sys_idNOT IN9e5a859783704b1027aba6d0deaad3d9"/>
+    <sys_flow_trigger_plan action="DELETE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"9e5a859783704b1027aba6d0deaad3d9","name":"plan","plan_signature":null}}</plan>
+        <plan_id>66e805d383704b1027aba6d0deaad302</plan_id>
+        <snapshot>dccb4d5b83704b1027aba6d0deaad315</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:44:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9e5a859783704b1027aba6d0deaad3d9</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:50:15</sys_updated_on>
+        <trigger display_value="">d25a859783704b1027aba6d0deaad3d6</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=66e805d383704b1027aba6d0deaad302"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_hub_flow_66e805d383704b1027aba6d0deaad302</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_hub_flow"&gt;&lt;sys_hub_flow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;false&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=720000,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;27800&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from/&gt;&lt;copied_from_name/&gt;&lt;description/&gt;&lt;display_name_after_preview/&gt;&lt;flow_priority&gt;MEDIUM&lt;/flow_priority&gt;&lt;generation_source/&gt;&lt;internal_name&gt;prevent_duplicate_training_schedule&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.current","label":"Trigger - Record Created➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"d8a96066-5409-4171-b01b-87bab2ea7538":["record"]},"attributes":{}},{"name":"871eb496-e96d-4cc0-9911-edc9b57eb2a2.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.course","label":"Trigger - Record Created➛Training Schedule Record➛Course Name","reference":"x_1902784_course_0_course_registration","reference_display":"Course Registration","type":"reference","base_type":"reference","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"course","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Training Schedule Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"sys_id","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}}]&lt;/label_cache&gt;&lt;master_snapshot&gt;1e5a859783704b1027aba6d0deaad39f&lt;/master_snapshot&gt;&lt;master_snapshot_digest/&gt;&lt;name&gt;Prevent Duplicate Training Schedule&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;pre_compiled&gt;false&lt;/pre_compiled&gt;&lt;remote_trigger_id&gt;d25a859783704b1027aba6d0deaad3d6&lt;/remote_trigger_id&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;show_draft_actions&gt;false&lt;/show_draft_actions&gt;&lt;show_triggered_flows&gt;false&lt;/show_triggered_flows&gt;&lt;status&gt;published&lt;/status&gt;&lt;substatus/&gt;&lt;sys_class_name&gt;sys_hub_flow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:38:13&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;66e805d383704b1027aba6d0deaad302&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name&gt;Prevent Duplicate Training Schedule&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_hub_flow_66e805d383704b1027aba6d0deaad302&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:57:34&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;updation_source/&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_flow_record_trigger action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition table="x_1902784_course_0_training_schedule"&gt;^EQ&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;name/&gt;&lt;on_delete&gt;false&lt;/on_delete&gt;&lt;on_insert&gt;true&lt;/on_insert&gt;&lt;on_update&gt;false&lt;/on_update&gt;&lt;published_version/&gt;&lt;run_flow_in&gt;background&lt;/run_flow_in&gt;&lt;run_on_extended&gt;false&lt;/run_on_extended&gt;&lt;run_when_setting&gt;both&lt;/run_when_setting&gt;&lt;run_when_user_list/&gt;&lt;run_when_user_setting&gt;any&lt;/run_when_user_setting&gt;&lt;sys_class_name&gt;sys_flow_record_trigger&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:29&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;d25a859783704b1027aba6d0deaad3d6&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:29&lt;/sys_updated_on&gt;&lt;table&gt;x_1902784_course_0_training_schedule&lt;/table&gt;&lt;trigger_definition/&gt;&lt;/sys_flow_record_trigger&gt;&lt;sys_trigger_runner_mapping action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;data&gt;{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}&lt;/data&gt;&lt;identifier&gt;66e805d383704b1027aba6d0deaad302&lt;/identifier&gt;&lt;runner&gt;FDTriggerRunner&lt;/runner&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:50:15&lt;/sys_created_on&gt;&lt;sys_id&gt;baab095b83704b1027aba6d0deaad3bd&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:15&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;d25a859783704b1027aba6d0deaad3d6&lt;/trigger&gt;&lt;/sys_trigger_runner_mapping&gt;&lt;sys_trigger_runner_mapping action="delete_multiple" query="identifier=66e805d383704b1027aba6d0deaad302^sys_idNOT INbaab095b83704b1027aba6d0deaad3bd"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=66e805d383704b1027aba6d0deaad302^sys_idNOT IN6ae805d383704b1027aba6d0deaad306"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;66e805d383704b1027aba6d0deaad302&lt;/id&gt;&lt;name&gt;Prevent Duplicate Training Schedule&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:38:13&lt;/sys_created_on&gt;&lt;sys_id&gt;6ae805d383704b1027aba6d0deaad306&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:38:13&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=6ae805d383704b1027aba6d0deaad306"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=66e805d383704b1027aba6d0deaad302^sys_idNOT IN865a859783704b1027aba6d0deaad32b,8a5a0d1783704b1027aba6d0deaad3e7"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/model&gt;&lt;model_id&gt;66e805d383704b1027aba6d0deaad302&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:27&lt;/sys_created_on&gt;&lt;sys_id&gt;865a859783704b1027aba6d0deaad32b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:27&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=865a859783704b1027aba6d0deaad32b"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/model&gt;&lt;model_id&gt;66e805d383704b1027aba6d0deaad302&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:27&lt;/sys_created_on&gt;&lt;sys_id&gt;8a5a0d1783704b1027aba6d0deaad3e7&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:27&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8a5a0d1783704b1027aba6d0deaad3e7"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=66e805d383704b1027aba6d0deaad302^sys_idNOT IN465a859783704b1027aba6d0deaad371"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:27&lt;/sys_created_on&gt;&lt;sys_id&gt;465a859783704b1027aba6d0deaad371&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:48:54&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created"&gt;798916a0c31322002841b63b12d3ae7c&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/9VZ227jNhD9FUFPLZACutixnbdtkkUDbDeo7W0fglSgxKEtlKZciVLWu8i/d6ibZV0cO1a2zksAkRTn8OjMmaHz8F3nxAWuX+lz4nLQL3RfSAgF4fPNGnBYqmFHkJWaWxFBiQzCjX4lwxgudBYGqzms1pxIXMwIj3AwCCmE+pV5oSeExzDbRHcUd8L3023yPfV8Gp+/OubEsEbjgeMFcRiBYzgyJL7wxcKJvCXQOF1O/QgDbf7M35rnS7TZdom39DkNQehXD48X+pqEGFAqMN9rU75C5DGPTCwwPNu0LcswrPHAdC9t17SoTcAwcMM6O7UTyBaStseHrxIEBVoy0+AvBELvBd+UK5ZIf8bVinyN/G+4+9hQ6xggdg+yufLRyTnJhr1l4Htwv5Z+ILKRDGc2GfB4JT5n+BWbwEjMZcEmjsTIPIW1gqxA5IjYbBk8TYuAH32Rni6f5IFHePlEpAx9N5YQKcKZz5F6J+Mmwg+bop/eXt9Pb5y/Psyvf7udOtPb2Xx6dz2/vdGf03M5/8ZqxwxhjsXJjvNcSuCjD1x9QCQTcs3g+sgL/bX84Ek/KcT4fLEV+HUgqJ9S0xC5V0xFuyIvKNincsPo1LlXiVho/e/bP5pSzgaPE+/lJSEUSId4XVYRb/XkLdBkCwnV0+2TcT5yiI4HhvE/KTn3qtcKeRVQ4Dfb7XScXCxQ2r5Yx1Kx9USEjBwZOIRSp8KjWoqYXlJ2drbnFxUcxgJfcMrv0dRxSlvJ3yc/QrgPmIoFN+mWOM8+5VtOY6EF+OHwj+bFIVIjtcLc2N2KLHJG2Qw4eLIiAvYlqj797kcRmnEFdRk05aARswyHYtKKI2WxoxODP/aZxE3SkxqZtWQ+OpNNkzEXmGWMVB6bhu0y0xgZQ8KobRieVcnkJphOlLImiTfJ6OPyOUrFyA+QXp3iHLxRzYaDZJTsarAgQUkkt43rfqCZPUGzFLSa/dlH+V8py2z4Zled+47WcwNAaELwDXqoDR7ogIwHT2i9r3A/l3j/LMIgFrRuR2pPzRfadoX2U87fzz06IQtC2A9gd8U5eeCW9kK4RGx6cD+bme4EBmCg6dnod+5wMnE9YjE2uhyBZdbcbwujFdu7cL0X1Ja0ybXLAVuFk7Tp7QjvOwFgwwePBni6A+bCbPW/bO59ON3TEoSDUEOHKy9rGN6C+xSKuX6zvRE62eb3qRnPxhNvaI5G3ghvLZjxbAAuMQfWkExGl/Z4WMv4BpR9MGULMz/kLhNtohRIhxt8yabO64b+lrKNQEpVjo6v0gL72PQdkgWpVEr1WbTUVIJQ+xyIX+6267QZYAFML7R9letDUKgPq70tDDeQy0a/gKF/xfGd0KrP7GDl7K5UNZEku2c9+UoFg/Fwwux2i2GTNovZgumGefbtxYEZknTmWlufcajgk9a86WwMXiHhmkyqHcOelqYvUszeSbHejhT75DaqyMXOe+RrwL6jEpb2FafUMRUTnIBVzfsm0HBCwyCaz7T8l0SgmrvR5BKQUo79svqvhop+qmtXq0gTSqngHwsk68Ab1QyHtbyBOr9CVZNCvzdgoCMyHNod/fCkfgNuA/QC3rMvW0dnRdKWZHtr13H71vdsrV4Vye4q4sC61Oup24vTaaduLU8vnfr0wrPv/t6C4kxLyuN/d+Nnhl0fAAA=&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=66e805d383704b1027aba6d0deaad302^sys_idNOT IN535bc91b83704b1027aba6d0deaad37f,ca5a859783704b1027aba6d0deaad374"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Delete Record"&gt;c3e09916c31332002841b63b12d3aedf&lt;/action_type&gt;&lt;action_type_parent display_value="Delete Record"&gt;a8f274c8c3c232002841b63b12d3aee9&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c3e09916c31332002841b63b12d3aedf&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;3&lt;/order&gt;&lt;parent_ui_id&gt;cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4&lt;/parent_ui_id&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:48:54&lt;/sys_created_on&gt;&lt;sys_id&gt;535bc91b83704b1027aba6d0deaad37f&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;celia.slavin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:37&lt;/sys_updated_on&gt;&lt;ui_id&gt;d8a96066-5409-4171-b01b-87bab2ea7538&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/42SW0vEMBCF/4rkuZR2K6L7JrsIghdQ8EWkTJPpbiBNYi6rtex/d9J2q/jk45y55DunfR2YFGzNigaLq6vygldlVa2KYnV5XjYXVVOuRAWIJcuYhg5p0iE3TlB9ABWTMAwbhxBQ1GXOo3Oow/FIfSG9VdC/zGOk8L1Ugvps/fqWMQuOLgZ0bD38af0XSUGDikafTkx/GUNvUy0Mjx1x1fIk3s2b27lzdrulDi0lnCJj+BlQCySOFpTHjHWgBQTjerYOLpJAnsWjVv0ysZc6TD47+PTyix4+L9Jci2SMzxksZT3nM8ntFgI802UeolviMpKjnyIR2EJUYfNbmwYebZBGTysBGnXaNip2+mEKhC0Hfn2O6AkCbfKZyCdb7fPefDydIG+kHhOZLSrDQS0VhOBkE0PCGRgqHCPuwFqpd7V15iDHZULp8p2iIm+V+aA3vdzpHHjizilVyG9I347yCziZTNzTGVo+Zsz3fqPA+x8rlGH9HhPJZGy2UI8pjBHU44+QlrmTNlzTUwecwY9v3/htygL1AgAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=535bc91b83704b1027aba6d0deaad37f"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Look Up Records"&gt;43400a1587003300663ca1bb36cb0b4b&lt;/action_type&gt;&lt;action_type_parent display_value="Look Up Records"&gt;d1c56ec50b30030085c083eb37673a50&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;43400a1587003300663ca1bb36cb0b4b&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_id&gt;ca5a859783704b1027aba6d0deaad374&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;celia.slavin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:37&lt;/sys_updated_on&gt;&lt;ui_id&gt;871eb496-e96d-4cc0-9911-edc9b57eb2a2&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+VXW2/aMBT+KyzPKEqAUtanVXSVJvUilaovXWs5tgPWTJLZDpSi/Pcdx06IuHQgUa3VHn0uPt85/j7HeVx6nHpn3iDuBQEOTwanQdDtBkG/3yU4jKJun0RB1Iu8tpfgKYNIjSPBYDnDIjfrFxR+DTqngx4iaS4VQwHSEvOEJ2OkyITRvAynXGUCLx5c1r0LaY1WIWTCBZUs8c4en9pehiUU1Ex6Z8s1176IBY6YMMUc5LUO9CKrl6j0WdtVM611Yx2ppAZK0PbYi2YJZYAhxkKxtjfFCcU6lYvaIhmmt4lYGSY80bCjZ4JfFH+FuoPAxMUMuiLM+uolctOy5vgCazzSMic6ly6UTFJOmLLzoCzGudDDps0G3Gaap4lNsW3b7FTk0+TGjsOrN6gOByw5HCRlmWnUIHdtxKNJOr+rUF7ypJyJc4qUYFGvsNaSR7k2eJYeE2wKG6EpzjJDjEymM14mA5apPxaw8GORzqGo4uPEx8QA92Gu2L8E+0VpfsCSmy6uYRtIBkBcAEOQPUIF/CtHOUNE5Kp0SJwou5dXtD21UEOBlVp1DiNHv3OD287BdYzs0EwKkTzT57DFjLnmivZeojkJVpQjaUK5QaEayrF6+ZlDMl0uh0AazSgKfZJLmK/2rb8onmEKzKlrdH79/XzUMHyjePEMfSFOv+zeygYUxaYQ/w2IY0q9nHMl9WFz0NuG70S/YbvatoETfXg00UMfn0n2UPzjqf5wHdsR/EXM5PRNkp2s+KRSqZGdZUPNm9I6mOd7QKh4fmuY2YoWu1A5msecCbrt23ZpHGvfts7/+W37kCQHQBTZ0+OJ4En5UAGg78X+4O0r9usaz0p6rbhf2rAimxrALZ22Xg9Wwh5wKiWMoHbr3uLZArG670vKrN/1ldEJoHs0AXQ7xxHAsm6zHuSWmVdvU3OaVfyricfr8UDBRkJYbBPYQTXDQ2t2ik0Bdw9ScJNs1nOxg3NHfsTuUGT7Pa+ACaS6esjqF805HTO9ql5F0VTPsfi1ze8Yh6qDKtt7hwdx703Z9sOVREEpSDIFh9d8EYebF0h48N2xB4hqDtf4pXVXo9gKzd0fIHE2Lg+leYH8qK2O3b0jvhQ/7Cc0hEfsTvGFvvV+ih/I4yng6Q/q2PNjSREAAA==&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=ca5a859783704b1027aba6d0deaad374"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=66e805d383704b1027aba6d0deaad302^sys_idNOT IN9f5bc91b83704b1027aba6d0deaad37b"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;attributes/&gt;&lt;block display_value=""&gt;1b5bc91b83704b1027aba6d0deaad37a&lt;/block&gt;&lt;comment/&gt;&lt;connected_to/&gt;&lt;decision_table/&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/flow&gt;&lt;flow_variables_assigned/&gt;&lt;generation_source/&gt;&lt;logic_definition display_value="If"&gt;af4e1945c3e232002841b63b12d3ae3e&lt;/logic_definition&gt;&lt;order&gt;2&lt;/order&gt;&lt;outputs_assigned/&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_flow_logic_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:48:54&lt;/sys_created_on&gt;&lt;sys_id&gt;9f5bc91b83704b1027aba6d0deaad37b&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:13&lt;/sys_updated_on&gt;&lt;ui_id&gt;cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1Uy27bMBD8lUJnWdDDciLfghQBCrQN0AS5tIGwIlc2UYpUScqJa/jfu9TDNhoHLYIeexNnubszw4F2ge5c2zl7r6+sFSsVLL8+hoFQHqPvXaCgwWAZMK24cEKrsgfCYAOy8wX65MK2ErYPR4StheQGx2ktGOpxaILl7reS27ZYSqhQUuOdM0KtqF1wOtUx1EnBEpaliyyN4/RynlSLrEpSngFCRvemxuuJ3LuPPRK+ytrvI9xOm7ThnlYShwE+O1QcaXUN0mIYNKA4OG22B8Qg8Fslj8BaKDcobuDZip80O81zf7FG0shGOw7HcrRqckkLhretJzggDio5Wahl16jPgw5vMtbQSXdicmdpHraetGcxUqrv1vrpy7TwRqhe4FiUmoE8nMCRDVXn0PqHQYkNDSobaFsyp2yN3oi+mbg00UrSIaqlfqKlPikRME88Io8guiH8fQ8/gBFexScaQ80DzQqsYGWfKhrnDEnY97aUPzpPaBA4SikHN+iCZUa07or2bHBkvQ9fRvIkjbvd5UWC1bxYzLBY8NmcsXhWFEkyQ86KKr/AKoU0utadcvv9ty6OM4xfRvitY/5F7gvI6zyJ8/O5ny/O5f5M4l8Pe/qHsPvn+cusx3H8P+ynYRe2HEI7auuXvznrjz7YwwY75IYjE5aI3Hvsw/SX9oUtBUCwU+hJm+9ewhHb/wJTwAo27wUAAA==&lt;/values&gt;&lt;workflow_reference/&gt;&lt;/sys_hub_flow_logic_instance_v2&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:27&lt;/sys_created_on&gt;&lt;sys_id&gt;425a859783704b1027aba6d0deaad32f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:27&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:27&lt;/sys_created_on&gt;&lt;sys_id&gt;c25a859783704b1027aba6d0deaad329&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:27&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_66e805d383704b1027aba6d0deaad302"/&gt;&lt;sys_hub_flow_snapshot action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;27800&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from/&gt;&lt;copied_from_name/&gt;&lt;description/&gt;&lt;flow_priority&gt;MEDIUM&lt;/flow_priority&gt;&lt;internal_name&gt;prevent_duplicate_training_schedule&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.current","label":"Trigger - Record Created➛Training Schedule Record","reference":"x_1902784_course_0_training_schedule","reference_display":"Training Schedule","type":"reference","base_type":"reference","usedInstances":{"d8a96066-5409-4171-b01b-87bab2ea7538":["record"]},"attributes":{}},{"name":"871eb496-e96d-4cc0-9911-edc9b57eb2a2.Count","label":"1 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","usedInstances":{"cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.course","label":"Trigger - Record Created➛Training Schedule Record➛Course Name","reference":"x_1902784_course_0_course_registration","reference_display":"Course Registration","type":"reference","base_type":"reference","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"course","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Training Schedule Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1902784_course_0_training_schedule","column_name":"sys_id","usedInstances":{"871eb496-e96d-4cc0-9911-edc9b57eb2a2":["conditions"]}}]&lt;/label_cache&gt;&lt;master&gt;true&lt;/master&gt;&lt;name&gt;Prevent Duplicate Training Schedule&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;parent_flow display_value="Prevent Duplicate Training Schedule"&gt;66e805d383704b1027aba6d0deaad302&lt;/parent_flow&gt;&lt;remote_trigger_id/&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;status&gt;published&lt;/status&gt;&lt;sys_class_name&gt;sys_hub_flow_snapshot&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;1e5a859783704b1027aba6d0deaad39f&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:14&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow_snapshot&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=1e5a859783704b1027aba6d0deaad39f^sys_idNOT IN9e5a859783704b1027aba6d0deaad3a1"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;1e5a859783704b1027aba6d0deaad39f&lt;/id&gt;&lt;name&gt;Prevent Duplicate Training Schedule&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_id&gt;9e5a859783704b1027aba6d0deaad3a1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:28&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=9e5a859783704b1027aba6d0deaad3a1"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=1e5a859783704b1027aba6d0deaad39f^sys_idNOT IN125a859783704b1027aba6d0deaad3b4,9e5a859783704b1027aba6d0deaad3a3"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Prevent Duplicate Training Schedule"&gt;1e5a859783704b1027aba6d0deaad39f&lt;/model&gt;&lt;model_id&gt;1e5a859783704b1027aba6d0deaad39f&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_id&gt;125a859783704b1027aba6d0deaad3b4&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:14&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=125a859783704b1027aba6d0deaad3b4"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Prevent Duplicate Training Schedule"&gt;1e5a859783704b1027aba6d0deaad39f&lt;/model&gt;&lt;model_id&gt;1e5a859783704b1027aba6d0deaad39f&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_id&gt;9e5a859783704b1027aba6d0deaad3a3&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:14&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=9e5a859783704b1027aba6d0deaad3a3"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=1e5a859783704b1027aba6d0deaad39f^sys_idNOT INd25a859783704b1027aba6d0deaad3c9"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;1e5a859783704b1027aba6d0deaad39f&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:29&lt;/sys_created_on&gt;&lt;sys_id&gt;d25a859783704b1027aba6d0deaad3c9&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:48:55&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created"&gt;798916a0c31322002841b63b12d3ae7c&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/9VZ227jNhD9FUFPLZACutixnbdtkkUDbDeo7W0fglSgxKEtlKZciVLWu8i/d6ibZV0cO1a2zksAkRTn8OjMmaHz8F3nxAWuX+lz4nLQL3RfSAgF4fPNGnBYqmFHkJWaWxFBiQzCjX4lwxgudBYGqzms1pxIXMwIj3AwCCmE+pV5oSeExzDbRHcUd8L3023yPfV8Gp+/OubEsEbjgeMFcRiBYzgyJL7wxcKJvCXQOF1O/QgDbf7M35rnS7TZdom39DkNQehXD48X+pqEGFAqMN9rU75C5DGPTCwwPNu0LcswrPHAdC9t17SoTcAwcMM6O7UTyBaStseHrxIEBVoy0+AvBELvBd+UK5ZIf8bVinyN/G+4+9hQ6xggdg+yufLRyTnJhr1l4Htwv5Z+ILKRDGc2GfB4JT5n+BWbwEjMZcEmjsTIPIW1gqxA5IjYbBk8TYuAH32Rni6f5IFHePlEpAx9N5YQKcKZz5F6J+Mmwg+bop/eXt9Pb5y/Psyvf7udOtPb2Xx6dz2/vdGf03M5/8ZqxwxhjsXJjvNcSuCjD1x9QCQTcs3g+sgL/bX84Ek/KcT4fLEV+HUgqJ9S0xC5V0xFuyIvKNincsPo1LlXiVho/e/bP5pSzgaPE+/lJSEUSId4XVYRb/XkLdBkCwnV0+2TcT5yiI4HhvE/KTn3qtcKeRVQ4Dfb7XScXCxQ2r5Yx1Kx9USEjBwZOIRSp8KjWoqYXlJ2drbnFxUcxgJfcMrv0dRxSlvJ3yc/QrgPmIoFN+mWOM8+5VtOY6EF+OHwj+bFIVIjtcLc2N2KLHJG2Qw4eLIiAvYlqj797kcRmnEFdRk05aARswyHYtKKI2WxoxODP/aZxE3SkxqZtWQ+OpNNkzEXmGWMVB6bhu0y0xgZQ8KobRieVcnkJphOlLImiTfJ6OPyOUrFyA+QXp3iHLxRzYaDZJTsarAgQUkkt43rfqCZPUGzFLSa/dlH+V8py2z4Zled+47WcwNAaELwDXqoDR7ogIwHT2i9r3A/l3j/LMIgFrRuR2pPzRfadoX2U87fzz06IQtC2A9gd8U5eeCW9kK4RGx6cD+bme4EBmCg6dnod+5wMnE9YjE2uhyBZdbcbwujFdu7cL0X1Ja0ybXLAVuFk7Tp7QjvOwFgwwePBni6A+bCbPW/bO59ON3TEoSDUEOHKy9rGN6C+xSKuX6zvRE62eb3qRnPxhNvaI5G3ghvLZjxbAAuMQfWkExGl/Z4WMv4BpR9MGULMz/kLhNtohRIhxt8yabO64b+lrKNQEpVjo6v0gL72PQdkgWpVEr1WbTUVIJQ+xyIX+6267QZYAFML7R9letDUKgPq70tDDeQy0a/gKF/xfGd0KrP7GDl7K5UNZEku2c9+UoFg/Fwwux2i2GTNovZgumGefbtxYEZknTmWlufcajgk9a86WwMXiHhmkyqHcOelqYvUszeSbHejhT75DaqyMXOe+RrwL6jEpb2FafUMRUTnIBVzfsm0HBCwyCaz7T8l0SgmrvR5BKQUo79svqvhop+qmtXq0gTSqngHwsk68Ab1QyHtbyBOr9CVZNCvzdgoCMyHNod/fCkfgNuA/QC3rMvW0dnRdKWZHtr13H71vdsrV4Vye4q4sC61Oup24vTaaduLU8vnfr0wrPv/t6C4kxLyuN/d+Nnhl0fAAA=&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=1e5a859783704b1027aba6d0deaad39f^sys_idNOT INd65a859783704b1027aba6d0deaad3c6,ef5bc91b83704b1027aba6d0deaad3dc"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Look Up Records"&gt;43400a1587003300663ca1bb36cb0b4b&lt;/action_type&gt;&lt;action_type_parent display_value="Look Up Records"&gt;d1c56ec50b30030085c083eb37673a50&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;43400a1587003300663ca1bb36cb0b4b&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;1e5a859783704b1027aba6d0deaad39f&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:29&lt;/sys_created_on&gt;&lt;sys_id&gt;d65a859783704b1027aba6d0deaad3c6&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:14&lt;/sys_updated_on&gt;&lt;ui_id&gt;871eb496-e96d-4cc0-9911-edc9b57eb2a2&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+VXW2/aMBT+KyzPKEqAUtanVXSVJvUilaovXWs5tgPWTJLZDpSi/Pcdx06IuHQgUa3VHn0uPt85/j7HeVx6nHpn3iDuBQEOTwanQdDtBkG/3yU4jKJun0RB1Iu8tpfgKYNIjSPBYDnDIjfrFxR+DTqngx4iaS4VQwHSEvOEJ2OkyITRvAynXGUCLx5c1r0LaY1WIWTCBZUs8c4en9pehiUU1Ex6Z8s1176IBY6YMMUc5LUO9CKrl6j0WdtVM611Yx2ppAZK0PbYi2YJZYAhxkKxtjfFCcU6lYvaIhmmt4lYGSY80bCjZ4JfFH+FuoPAxMUMuiLM+uolctOy5vgCazzSMic6ly6UTFJOmLLzoCzGudDDps0G3Gaap4lNsW3b7FTk0+TGjsOrN6gOByw5HCRlmWnUIHdtxKNJOr+rUF7ypJyJc4qUYFGvsNaSR7k2eJYeE2wKG6EpzjJDjEymM14mA5apPxaw8GORzqGo4uPEx8QA92Gu2L8E+0VpfsCSmy6uYRtIBkBcAEOQPUIF/CtHOUNE5Kp0SJwou5dXtD21UEOBlVp1DiNHv3OD287BdYzs0EwKkTzT57DFjLnmivZeojkJVpQjaUK5QaEayrF6+ZlDMl0uh0AazSgKfZJLmK/2rb8onmEKzKlrdH79/XzUMHyjePEMfSFOv+zeygYUxaYQ/w2IY0q9nHMl9WFz0NuG70S/YbvatoETfXg00UMfn0n2UPzjqf5wHdsR/EXM5PRNkp2s+KRSqZGdZUPNm9I6mOd7QKh4fmuY2YoWu1A5msecCbrt23ZpHGvfts7/+W37kCQHQBTZ0+OJ4En5UAGg78X+4O0r9usaz0p6rbhf2rAimxrALZ22Xg9Wwh5wKiWMoHbr3uLZArG670vKrN/1ldEJoHs0AXQ7xxHAsm6zHuSWmVdvU3OaVfyricfr8UDBRkJYbBPYQTXDQ2t2ik0Bdw9ScJNs1nOxg3NHfsTuUGT7Pa+ACaS6esjqF805HTO9ql5F0VTPsfi1ze8Yh6qDKtt7hwdx703Z9sOVREEpSDIFh9d8EYebF0h48N2xB4hqDtf4pXVXo9gKzd0fIHE2Lg+leYH8qK2O3b0jvhQ/7Cc0hEfsTvGFvvV+ih/I4yng6Q/q2PNjSREAAA==&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=d65a859783704b1027aba6d0deaad3c6"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Delete Record"&gt;c3e09916c31332002841b63b12d3aedf&lt;/action_type&gt;&lt;action_type_parent display_value="Delete Record"&gt;a8f274c8c3c232002841b63b12d3aee9&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c3e09916c31332002841b63b12d3aedf&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;1e5a859783704b1027aba6d0deaad39f&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;3&lt;/order&gt;&lt;parent_ui_id&gt;cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4&lt;/parent_ui_id&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:48:55&lt;/sys_created_on&gt;&lt;sys_id&gt;ef5bc91b83704b1027aba6d0deaad3dc&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:48:55&lt;/sys_updated_on&gt;&lt;ui_id&gt;d8a96066-5409-4171-b01b-87bab2ea7538&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/42SW0vEMBCF/4rkuZR2K6L7JrsIghdQ8EWkTJPpbiBNYi6rtex/d9J2q/jk45y55DunfR2YFGzNigaLq6vygldlVa2KYnV5XjYXVVOuRAWIJcuYhg5p0iE3TlB9ABWTMAwbhxBQ1GXOo3Oow/FIfSG9VdC/zGOk8L1Ugvps/fqWMQuOLgZ0bD38af0XSUGDikafTkx/GUNvUy0Mjx1x1fIk3s2b27lzdrulDi0lnCJj+BlQCySOFpTHjHWgBQTjerYOLpJAnsWjVv0ysZc6TD47+PTyix4+L9Jci2SMzxksZT3nM8ntFgI802UeolviMpKjnyIR2EJUYfNbmwYebZBGTysBGnXaNip2+mEKhC0Hfn2O6AkCbfKZyCdb7fPefDydIG+kHhOZLSrDQS0VhOBkE0PCGRgqHCPuwFqpd7V15iDHZULp8p2iIm+V+aA3vdzpHHjizilVyG9I347yCziZTNzTGVo+Zsz3fqPA+x8rlGH9HhPJZGy2UI8pjBHU44+QlrmTNlzTUwecwY9v3/htygL1AgAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=ef5bc91b83704b1027aba6d0deaad3dc"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=1e5a859783704b1027aba6d0deaad39f^sys_idNOT INab5bc91b83704b1027aba6d0deaad3df"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;attributes/&gt;&lt;block display_value=""&gt;1b5bc91b83704b1027aba6d0deaad37a&lt;/block&gt;&lt;comment/&gt;&lt;connected_to/&gt;&lt;decision_table/&gt;&lt;display_text/&gt;&lt;flow display_value="Prevent Duplicate Training Schedule"&gt;1e5a859783704b1027aba6d0deaad39f&lt;/flow&gt;&lt;flow_variables_assigned/&gt;&lt;generation_source/&gt;&lt;logic_definition display_value="If"&gt;af4e1945c3e232002841b63b12d3ae3e&lt;/logic_definition&gt;&lt;order&gt;2&lt;/order&gt;&lt;outputs_assigned/&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_flow_logic_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:48:55&lt;/sys_created_on&gt;&lt;sys_id&gt;ab5bc91b83704b1027aba6d0deaad3df&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:14&lt;/sys_updated_on&gt;&lt;ui_id&gt;cd5cf16f-5ec7-4575-b1fa-24a7e845d8d4&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1V0W6bMBT9lcnPBBkIaclblarSpG6V1qovW4UutkmsGZthkzSL8u+7BkKiNtPWbY97w8e+1+cc3yN2xLSubp19MFfWyqUm889PAZHaY/i9IxoqQeaEGc2lk0bnHRCQNajWb+Anl7ZWsH08ImwlFW/E0K2GBmucaMh892JLciwoKZRRxiKWxLMkpjS+nEbFLCmimCcgIMGGCgqh8OjiQOPdbYcEP+XntrXHrWukXg7r26HL/QE0DfesIhoQ8eyE5gL5lKCsCEgFmoMzzXZEGgH8TqsjsJLa9YIreLbyO14Yp6k/WAqUyAY3xmU+ONXD5TU4QCotc20zGmckE7Y3h4sSWuUWp1h/4K72UvsSB4U6VBvVVvpj7wgZG5w8TGuRhKi9Uk990FHer8zm04HljdSdK8OmMgzUuAKH3hWt83x2RChRYaO8grpGR/O6MWvZFSOXKlwqXISlMhu81E9XCMwTD9FYCG8Qv+7gR2ikV/EB22BxT7MAK1neTSK2Q5sE2QfEbu1CgbVHkehu/q31FHvJg7i898eXsEbW7gpvXotBxz54PdgnM73bXV5Eophms4nIZnwyZYxOsiyKJoKzrEgvRBFDHC5Mq91+/6WlNBH0dRD+tM3b0pNBWqYRTc+nZzo7l54zuXljZOJfRMa/128mhlL6PzJ/HRlp837QB23d5f8wMU8+Hv2do9dMWqT24LH3hz+G39jicEl2Cm1M89WLOmL7H3X1bDd7BgAA&lt;/values&gt;&lt;workflow_reference/&gt;&lt;/sys_hub_flow_logic_instance_v2&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_id&gt;d25a859783704b1027aba6d0deaad3b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:28&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:28&lt;/sys_created_on&gt;&lt;sys_id&gt;de5a859783704b1027aba6d0deaad3ba&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:44:28&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_1e5a859783704b1027aba6d0deaad39f"/&gt;&lt;sys_hub_flow action="UPDATE"&gt;&lt;sys_id&gt;66e805d383704b1027aba6d0deaad302&lt;/sys_id&gt;&lt;latest_snapshot&gt;1e5a859783704b1027aba6d0deaad39f&lt;/latest_snapshot&gt;&lt;compiler_build&gt;glide-yokohama-12-18-2024__patch11-12-16-2025_01-04-2026_2103.zip&lt;/compiler_build&gt;&lt;/sys_hub_flow&gt;&lt;sys_flow_trigger_plan action="delete_multiple" query="plan_id=66e805d383704b1027aba6d0deaad302^sys_idNOT IN9e5a859783704b1027aba6d0deaad3d9"/&gt;&lt;sys_flow_trigger_plan action="INSERT_OR_UPDATE"&gt;&lt;binding_strategy&gt;com.snc.process_flow.engine.binding.OncePerRecord&lt;/binding_strategy&gt;&lt;plan&gt;{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"9e5a859783704b1027aba6d0deaad3d9","name":"plan","plan_signature":null}}&lt;/plan&gt;&lt;plan_id&gt;66e805d383704b1027aba6d0deaad302&lt;/plan_id&gt;&lt;snapshot&gt;dccb4d5b83704b1027aba6d0deaad315&lt;/snapshot&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-17 03:44:29&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;9e5a859783704b1027aba6d0deaad3d9&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:50:15&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;d25a859783704b1027aba6d0deaad3d6&lt;/trigger&gt;&lt;/sys_flow_trigger_plan&gt;&lt;sys_flow_subflow_plan action="delete_multiple" query="plan_id=66e805d383704b1027aba6d0deaad302"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1504786247</payload_hash>
+        <record_name>Prevent Duplicate Training Schedule</record_name>
+        <reverted_from/>
+        <source>300e9c1283b0431027aba6d0deaad378</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:57:34</sys_created_on>
+        <sys_id>c65d055f83704b1027aba6d0deaad374</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3415097a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:57:34</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>465d055f7c704b100205deaf2b1e6373</update_guid>
+        <update_guid_history>465d055f7c704b100205deaf2b1e6373:-1504786247,0fab095b06704b10c9df539136e8eed9:-68225185,e2abc55bc2704b10e177a8fddb3c90c5:197053391,ff5b0d1bb3704b109fcce6f99e7a638c:-2065299129,d35bc91b81704b10e03c4f196fd3109c:-617820505,6e5a859715704b1050879a24658a0aee:1695560063,065a859733704b10e73ab4cc0f590389:-1737132911,2ee889d3f6704b1033ec1fb7d64f6051:689264594</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 04:05:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>01aeb08250604c4986cba7cfa3eface9</sys_id>
+        <sys_metadata>66e805d383704b1027aba6d0deaad302</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Prevent Duplicate Training Schedule</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_66e805d383704b1027aba6d0deaad302</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_66e805d383704b1027aba6d0deaad302">c65d055f83704b1027aba6d0deaad374</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:05:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

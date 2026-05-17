@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_data_policy2">
+    <sys_data_policy2 action="DELETE">
+        <active>true</active>
+        <apply_import_set>true</apply_import_set>
+        <apply_soap>true</apply_soap>
+        <conditions/>
+        <description>Prevent Duplicate Training Schedule</description>
+        <enforce_ui>true</enforce_ui>
+        <inherit>false</inherit>
+        <model_id/>
+        <model_table>x_1902784_course_0_training_schedule</model_table>
+        <reverse_if_false>true</reverse_if_false>
+        <short_description>Prevent Duplicate Training Schedule</short_description>
+        <sys_class_name>sys_data_policy2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:36:22</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c358859383704b1027aba6d0deaad3e7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Prevent Duplicate Training Schedule</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_data_policy2_c358859383704b1027aba6d0deaad3e7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:36:22</sys_updated_on>
+    </sys_data_policy2>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_data_policy2_c358859383704b1027aba6d0deaad3e7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_data_policy2"><sys_data_policy2 action="INSERT_OR_UPDATE"><active>true</active><apply_import_set>true</apply_import_set><apply_soap>true</apply_soap><conditions/><description>Prevent Duplicate Training Schedule</description><enforce_ui>true</enforce_ui><inherit>false</inherit><model_id/><model_table>x_1902784_course_0_training_schedule</model_table><reverse_if_false>true</reverse_if_false><short_description>Prevent Duplicate Training Schedule</short_description><sys_class_name>sys_data_policy2</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-17 03:36:22</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c358859383704b1027aba6d0deaad3e7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Prevent Duplicate Training Schedule</sys_name><sys_overrides/><sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package><sys_policy/><sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope><sys_update_name>sys_data_policy2_c358859383704b1027aba6d0deaad3e7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-17 03:36:22</sys_updated_on></sys_data_policy2></record_update>]]></payload>
+        <payload_hash>-1729509495</payload_hash>
+        <record_name>Prevent Duplicate Training Schedule</record_name>
+        <reverted_from/>
+        <source>300e9c1283b0431027aba6d0deaad378</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:36:22</sys_created_on>
+        <sys_id>6f78899383704b1027aba6d0deaad3c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3401a14e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:36:22</sys_updated_on>
+        <type>Data Policy</type>
+        <update_guid>e778899355704b10d2be2bed81f02dc6</update_guid>
+        <update_guid_history>e778899355704b10d2be2bed81f02dc6:-1729509495</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:37:37</sys_created_on>
+        <sys_db_object display_value="" name="sys_data_policy2">sys_data_policy2</sys_db_object>
+        <sys_id>6cc6724190684be6b32bff0307a8f2e1</sys_id>
+        <sys_metadata>c358859383704b1027aba6d0deaad3e7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Prevent Duplicate Training Schedule</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent display_value="Training Schedule">cbad9ca98334031027aba6d0deaad3a0</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_data_policy2_c358859383704b1027aba6d0deaad3e7</sys_update_name>
+        <sys_update_version display_value="sys_data_policy2_c358859383704b1027aba6d0deaad3e7">6f78899383704b1027aba6d0deaad3c7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:37:37</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

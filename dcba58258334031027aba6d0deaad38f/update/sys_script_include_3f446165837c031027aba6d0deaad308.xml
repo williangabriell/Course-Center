@@ -25,8 +25,7 @@ TrainingScheduleUtils.prototype = Object.extendsObject(global.AbstractAjaxProces
         gr.setLimit(1);
         gr.query();
 
-        var response = this.newItem('response');
-        response.setAttribute('answer', gr.next() ? 'true' : 'false');
+        return gr.hasNext() ? 'true' : 'false';
     },
     type: 'TrainingScheduleUtils'
 });]]></script>
@@ -34,13 +33,13 @@ TrainingScheduleUtils.prototype = Object.extendsObject(global.AbstractAjaxProces
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-11 19:11:04</sys_created_on>
         <sys_id>3f446165837c031027aba6d0deaad308</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_name>TrainingScheduleUtils</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>sys_script_include_3f446165837c031027aba6d0deaad308</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-11 19:21:31</sys_updated_on>
+        <sys_updated_on>2026-05-17 03:58:40</sys_updated_on>
     </sys_script_include>
 </record_update>
