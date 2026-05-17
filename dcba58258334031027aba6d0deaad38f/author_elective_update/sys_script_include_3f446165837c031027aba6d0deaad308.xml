@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="DELETE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1902784_course_0.TrainingScheduleUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>TrainingScheduleUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var TrainingScheduleUtils = Class.create();
+TrainingScheduleUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    checkDuplicate: function() {
+        var course = this.getParameter('sysparm_course');
+        var date   = this.getParameter('sysparm_date');
+        var sysId  = this.getParameter('sysparm_sysid');
+
+        var gr = new GlideRecord('x_1902784_course_0_training_schedule');
+        gr.addQuery('course', course);
+        gr.addQuery('date_course', date);
+        if (sysId && sysId != '-1') {
+            gr.addQuery('sys_id', '!=', sysId);
+        }
+        gr.setLimit(1);
+        gr.query();
+
+        return gr.hasNext() ? 'true' : 'false';
+    },
+    type: 'TrainingScheduleUtils'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 19:11:04</sys_created_on>
+        <sys_id>3f446165837c031027aba6d0deaad308</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>TrainingScheduleUtils</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_script_include_3f446165837c031027aba6d0deaad308</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:58:40</sys_updated_on>
+    </sys_script_include>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_script_include_3f446165837c031027aba6d0deaad308</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;x_1902784_course_0.TrainingScheduleUtils&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;TrainingScheduleUtils&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var TrainingScheduleUtils = Class.create();
+TrainingScheduleUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    checkDuplicate: function() {
+        var course = this.getParameter('sysparm_course');
+        var date   = this.getParameter('sysparm_date');
+        var sysId  = this.getParameter('sysparm_sysid');
+
+        var gr = new GlideRecord('x_1902784_course_0_training_schedule');
+        gr.addQuery('course', course);
+        gr.addQuery('date_course', date);
+        if (sysId &amp;&amp; sysId != '-1') {
+            gr.addQuery('sys_id', '!=', sysId);
+        }
+        gr.setLimit(1);
+        gr.query();
+
+        return gr.hasNext() ? 'true' : 'false';
+    },
+    type: 'TrainingScheduleUtils'
+});]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-11 19:11:04&lt;/sys_created_on&gt;&lt;sys_id&gt;3f446165837c031027aba6d0deaad308&lt;/sys_id&gt;&lt;sys_mod_count&gt;14&lt;/sys_mod_count&gt;&lt;sys_name&gt;TrainingScheduleUtils&lt;/sys_name&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy&gt;read&lt;/sys_policy&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_3f446165837c031027aba6d0deaad308&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 03:58:40&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1533871831</payload_hash>
+        <record_name>TrainingScheduleUtils</record_name>
+        <reverted_from/>
+        <source>300e9c1283b0431027aba6d0deaad378</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 03:58:40</sys_created_on>
+        <sys_id>da9dc55f83704b1027aba6d0deaad36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e34160c500000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 03:58:40</sys_updated_on>
+        <type>Script Include</type>
+        <update_guid>5a9dc55f84704b1016a9e55a104ab96a</update_guid>
+        <update_guid_history>5a9dc55f84704b1016a9e55a104ab96a:1533871831,69384193c7704b109ec10198f1c09342:-567175384,bad5411f19304b10592f5f2f17ca1b38:1533871831,e8f3cd1b91304b106c1eb2f33aaab42a:-1009823580,81630dd7fd304b106a811fc5c6b051a8:-1047352636,add18517dc304b10aacdf171d20d2405:-1086461005,2248163246bc4710bf691b1904827628:1435879564,9c47127e3f7c47102279d157fe925b5c:-70591888,13161afa047c47106e464d9f3c96fea8:-26276825,ae355eba947c4710d4084748c331a8cc:2110532917,7e4412f6ca7c4710b2a981ad73a89452:819303317,c6531eb6817c47106521c40048ec17fb:1640903915,394761a9717c03107727f536e5142409:2074724302,f59521e5167c0310432edbb1712f40c1:604762375,49e4a1a5b67c031059e81d98a3cc2d8e:614046778</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 04:11:46</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_include">sys_script_include</sys_db_object>
+        <sys_id>37844319aef147fcb5758b933e630490</sys_id>
+        <sys_metadata>3f446165837c031027aba6d0deaad308</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TrainingScheduleUtils</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_script_include_3f446165837c031027aba6d0deaad308</sys_update_name>
+        <sys_update_version display_value="sys_script_include_3f446165837c031027aba6d0deaad308">da9dc55f83704b1027aba6d0deaad36b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:11:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

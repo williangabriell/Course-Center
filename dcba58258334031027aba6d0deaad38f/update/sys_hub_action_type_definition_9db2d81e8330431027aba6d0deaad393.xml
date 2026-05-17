@@ -31,7 +31,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>9db2d81e8330431027aba6d0deaad393</sys_id>
-        <sys_mod_count>76</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Translate Course Description</sys_name>
         <sys_overrides/>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
@@ -39,7 +39,7 @@
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>sys_hub_action_type_definition_9db2d81e8330431027aba6d0deaad393</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-14 14:37:06</sys_updated_on>
+        <sys_updated_on>2026-05-17 20:56:11</sys_updated_on>
         <system_level>false</system_level>
         <type/>
     </sys_hub_action_type_definition>
@@ -655,7 +655,7 @@
         <sys_created_on>2026-05-14 12:25:18</sys_created_on>
         <sys_id>dac4e3d68378831027aba6d0deaad38e</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>root</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1072,7 +1072,7 @@
         <sys_created_on>2026-05-14 12:16:49</sys_created_on>
         <sys_id>82d22bd28378831027aba6d0deaad330</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Api Host</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1095,7 +1095,7 @@
         <sys_created_on>2026-05-14 11:53:22</sys_created_on>
         <sys_id>a27d175a8338831027aba6d0deaad334</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Apikey</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1118,7 +1118,7 @@
         <sys_created_on>2026-05-14 11:53:22</sys_created_on>
         <sys_id>aa7d175a8338831027aba6d0deaad339</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Endpoint</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1141,7 +1141,7 @@
         <sys_created_on>2026-05-14 12:15:07</sys_created_on>
         <sys_id>cd72eb928378831027aba6d0deaad3bc</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Content Type</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1551,7 +1551,7 @@
         <sys_created_on>2026-05-14 11:52:46</sys_created_on>
         <sys_id>fd5ddf1a8338831027aba6d0deaad316</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Description PT-BR</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1575,7 +1575,7 @@
         <sys_created_on>2026-05-14 12:34:51</sys_created_on>
         <sys_id>16f62bda8378831027aba6d0deaad362</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Translated Description</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1598,7 +1598,7 @@
         <sys_created_on>2026-05-14 11:52:47</sys_created_on>
         <sys_id>865ddf1a8338831027aba6d0deaad380</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Action Status</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1621,7 +1621,7 @@
         <sys_created_on>2026-05-14 11:52:47</sys_created_on>
         <sys_id>c25ddf1a8338831027aba6d0deaad38c</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Don't Treat as Error</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2300,7 +2300,7 @@
         <sys_created_on>2026-05-14 12:35:33</sys_created_on>
         <sys_id>a427efda8378831027aba6d0deaad362</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>root</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2717,7 +2717,7 @@
         <sys_created_on>2026-05-14 12:35:32</sys_created_on>
         <sys_id>1427efda8378831027aba6d0deaad30d</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Api Host</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2740,7 +2740,7 @@
         <sys_created_on>2026-05-14 12:35:32</sys_created_on>
         <sys_id>1827afda8378831027aba6d0deaad3d7</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Apikey</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2763,7 +2763,7 @@
         <sys_created_on>2026-05-14 12:35:32</sys_created_on>
         <sys_id>1c27efda8378831027aba6d0deaad307</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Content Type</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2786,7 +2786,7 @@
         <sys_created_on>2026-05-14 12:35:32</sys_created_on>
         <sys_id>dc27afda8378831027aba6d0deaad3dc</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Endpoint</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -3196,7 +3196,7 @@
         <sys_created_on>2026-05-14 12:35:32</sys_created_on>
         <sys_id>c427afda8378831027aba6d0deaad3c1</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Description PT-BR</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -3220,7 +3220,7 @@
         <sys_created_on>2026-05-14 12:35:33</sys_created_on>
         <sys_id>6827efda8378831027aba6d0deaad39e</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Don't Treat as Error</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -3243,7 +3243,7 @@
         <sys_created_on>2026-05-14 12:35:33</sys_created_on>
         <sys_id>a027efda8378831027aba6d0deaad37c</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Action Status</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -3266,7 +3266,7 @@
         <sys_created_on>2026-05-14 12:35:33</sys_created_on>
         <sys_id>e427efda8378831027aba6d0deaad375</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Translated Description</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>

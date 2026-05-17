@@ -37,9 +37,10 @@
         <mandatory>false</mandatory>
         <message/>
         <message_html><![CDATA[<p>Hello: ${opened_by.name}</p>
-<p>Your enrollment was successful!</p>
-<p>Training Details: ${course_name.sys_class_name} || ${course_name.course_name} || Registration Date Course Name: ${registration_date.course}</p>
-<p>Date: Due date: ${due_date} || Registration Date Date Course: ${registration_date.date_course}<br><br>See you there!</p>
+<p>Your enrollment has been confirmed!</p>
+<p>Training Details:&nbsp; ${course_name.course_name}&nbsp;</p>
+<p>Date: ${date_course.date_course}</p>
+<p>See you there!</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>]]></message_html>
@@ -64,7 +65,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>e85206e18370431027aba6d0deaad3b6</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_name>Enrollment Confirmation</sys_name>
         <sys_overrides/>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
@@ -72,7 +73,7 @@
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>sysevent_email_action_e85206e18370431027aba6d0deaad3b6</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-12 13:24:50</sys_updated_on>
+        <sys_updated_on>2026-05-17 21:20:48</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>

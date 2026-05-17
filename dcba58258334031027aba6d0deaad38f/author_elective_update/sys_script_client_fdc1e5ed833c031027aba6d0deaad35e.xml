@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>false</isolate_script>
+        <messages/>
+        <name>Verify Duplicate Schedule</name>
+        <order/>
+        <script><![CDATA[var _submitting = false;
+
+function onSubmit() {
+    var course = g_form.getValue('course');
+    var date   = g_form.getValue('date_course');
+    var sysId  = g_form.getUniqueValue() || '-1';
+
+    if (!course || !date) return true;
+    if (_submitting) return true;
+
+    var ga = new GlideAjax('x_1902784_course_0.TrainingScheduleUtils');
+    ga.addParam('sysparm_name', 'checkDuplicate');
+    ga.addParam('sysparm_course', course);
+    ga.addParam('sysparm_date', date);
+    ga.addParam('sysparm_sysid', sysId);
+
+    ga.getXMLAnswer(function(answer) {
+        if (answer == 'true') {
+            g_form.showFieldMsg('date_course', 'There is already a training course for this date.', 'error');
+        } else {
+            _submitting = true;
+            g_form.submit();
+        }
+    });
+
+    return false;
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 19:03:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fdc1e5ed833c031027aba6d0deaad35e</sys_id>
+        <sys_mod_count>48</sys_mod_count>
+        <sys_name>Verify Duplicate Schedule</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sys_script_client_fdc1e5ed833c031027aba6d0deaad35e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:02:46</sys_updated_on>
+        <table>x_1902784_course_0_training_schedule</table>
+        <type>onSubmit</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sys_script_client_fdc1e5ed833c031027aba6d0deaad35e</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Verify Duplicate Schedule&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[var _submitting = false;
+
+function onSubmit() {
+    var course = g_form.getValue('course');
+    var date   = g_form.getValue('date_course');
+    var sysId  = g_form.getUniqueValue() || '-1';
+
+    if (!course || !date) return true;
+    if (_submitting) return true;
+
+    var ga = new GlideAjax('x_1902784_course_0.TrainingScheduleUtils');
+    ga.addParam('sysparm_name', 'checkDuplicate');
+    ga.addParam('sysparm_course', course);
+    ga.addParam('sysparm_date', date);
+    ga.addParam('sysparm_sysid', sysId);
+
+    ga.getXMLAnswer(function(answer) {
+        if (answer == 'true') {
+            g_form.showFieldMsg('date_course', 'There is already a training course for this date.', 'error');
+        } else {
+            _submitting = true;
+            g_form.submit();
+        }
+    });
+
+    return false;
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-05-11 19:03:30&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;fdc1e5ed833c031027aba6d0deaad35e&lt;/sys_id&gt;&lt;sys_mod_count&gt;48&lt;/sys_mod_count&gt;&lt;sys_name&gt;Verify Duplicate Schedule&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Course Center" source="x_1902784_course_0"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Course Center"&gt;dcba58258334031027aba6d0deaad38f&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_fdc1e5ed833c031027aba6d0deaad35e&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-05-17 04:02:46&lt;/sys_updated_on&gt;&lt;table&gt;x_1902784_course_0_training_schedule&lt;/table&gt;&lt;type&gt;onSubmit&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1608824095</payload_hash>
+        <record_name>Verify Duplicate Schedule</record_name>
+        <reverted_from/>
+        <source>300e9c1283b0431027aba6d0deaad378</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 04:02:46</sys_created_on>
+        <sys_id>da8e8ddf83704b1027aba6d0deaad329</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3419cce70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:02:46</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>5a8e8ddfbd704b1097f0ce28519ac528</update_guid>
+        <update_guid_history>5a8e8ddfbd704b1097f0ce28519ac528:-1608824095,792e01dfc8704b106d0df2fdfca941f2:-160189882,685d451fce704b103d233d27548f8cca:-422391751,cc3cc99b89704b1045fcbf763fb32f21:1427666610,ac38455374704b108dc5748b6524ff79:-1173544009,fec70913b3704b10880a7354e97a1510:-1628881878,f1674513f9704b10215f98f217a7bdb4:235373602,c93781dfc4304b10493dce60f73a1466:-861084667,dbc6cd9f09304b1015c578c7a41934be:1234421366,4a76059f97304b10458aea150336fde7:-1968422819,7156895f02304b107172eb541e171f99:-488830752,62c54d1f4e304b104ebfd8c55456701a:-1928487035,92b5891f3a304b101cfc74f3fddb1563:-1410739259,5875011fd5304b105b26e1f0832ca6b7:449050280,44648d5bba304b10a4f41c67463ff8b6:-279515633,f6f3415b62304b100cc71ece9836a725:-1765846949,2a63c1d7b9304b101c3dd8288c19ff31:1310602504,9de1851734304b10326560c527cd1d82:-2071061104,28d856b266bc47109df6ef223ca87710:-11684118,1c481632e0bc4710cfb8c5c056a1bef8:-1772626129,00a7dafe867c47106cbad13f54082d59:825507738,cf379ebec17c4710b1c160fe7b215342:-342589833,2e165a3eb17c4710e7220d16d09e4593:-1801386803,7135927aa47c4710a6450e532be1eac5:-1090933513,9454127aaf7c47108c245ad0d13d75bd:1499437935,3b539eb6937c47102a12c9e81062ed7f:37413973,f1729e36197c4710380aab80633a60db:1145774871,eb9156b2617c4710d9a6b2e9c9b4b5c6:430493524,7901da72087c47107561f78c1e1ae9ab:-1854673459,42d09232267c47109354282fba2b70ce:-622764247,869bf9e10d30431095e9efd6d724a038:-1931656977,633921ed2b7c03104525d2a016525998:1946288731,8f0969ad5c7c03103b43e0a9dd05edb1:430493524,2f58ad2d5a7c0310b2089ca82f94452d:675914236,f62825e9927c031049eb32bc0c23071a:751195140,9af7e52d407c031088e5d8c151e9424c:-1978380432,208761a9247c0310fbc9b75690a98ce1:1014104128,d94721a98a7c03104ed49265214f2be6:93334742,75e665a9837c031020bf43ae2cf8be28:-638594933,7bb6ed692a7c0310fb656ccff544ca9d:1444332017,74962d29c97c0310bce5d361d534ddb0:213700293,c156a9e5ca7c0310bb4f3b36f2777cc4:1160815320,cc2621296b7c0310f040679f360999ae:955479062,eff5a529a07c03108c37f9cbf3614489:-1551757065,bcd52129347c0310c98ec6177204a4a7:1096968657,5e156125ef7c031095f37d243f5a3557:2062594667,4714a925b97c031092fe85a2d2febd58:-1839617208,63c32125227c0310196ffcaef8687e23:-484959411,0e23e9a1b07c0310f0619b586656cee2:1303203493</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 04:12:12</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>364f3283027348209690a7fd58acc990</sys_id>
+        <sys_metadata>fdc1e5ed833c031027aba6d0deaad35e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Verify Duplicate Schedule</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent display_value="Training Schedule">cbad9ca98334031027aba6d0deaad3a0</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sys_script_client_fdc1e5ed833c031027aba6d0deaad35e</sys_update_name>
+        <sys_update_version display_value="sys_script_client_fdc1e5ed833c031027aba6d0deaad35e">da8e8ddf83704b1027aba6d0deaad329</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:12:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

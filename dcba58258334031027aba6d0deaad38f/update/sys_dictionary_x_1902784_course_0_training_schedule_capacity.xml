@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="capacity" table="x_1902784_course_0_training_schedule">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation/>
         <choice/>

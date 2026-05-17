@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="DELETE">
+        <sc_cat_item display_value="Course Center">abe0de6183f0431027aba6d0deaad3bc</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 22:31:43</sys_created_on>
+        <sys_id>9cd25aa583f0431027aba6d0deaad364</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Course Center.Only authorized users can access it.</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_9cd25aa583f0431027aba6d0deaad364</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 22:31:43</sys_updated_on>
+        <user_criteria display_value="Only authorized users can access it.">57b296a583f0431027aba6d0deaad37f</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Course Center">dcba58258334031027aba6d0deaad38f</application>
+        <file_path/>
+        <instance_id>acb5df9afbd7dad0843df4344eefdc1d</instance_id>
+        <instance_name>dev292903</instance_name>
+        <name>sc_cat_item_user_criteria_mtom_9cd25aa583f0431027aba6d0deaad364</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom"><sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="Course Center">abe0de6183f0431027aba6d0deaad3bc</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-11 22:31:43</sys_created_on><sys_id>9cd25aa583f0431027aba6d0deaad364</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Course Center.Only authorized users can access it.</sys_name><sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package><sys_policy/><sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope><sys_update_name>sc_cat_item_user_criteria_mtom_9cd25aa583f0431027aba6d0deaad364</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-11 22:31:43</sys_updated_on><user_criteria display_value="Only authorized users can access it.">57b296a583f0431027aba6d0deaad37f</user_criteria></sc_cat_item_user_criteria_mtom></record_update>]]></payload>
+        <payload_hash>-936748785</payload_hash>
+        <record_name>Course Center.Only authorized users can access it.</record_name>
+        <reverted_from/>
+        <source>5cba58258334031027aba6d0deaad398</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-11 22:31:44</sys_created_on>
+        <sys_id>54d25aa583f0431027aba6d0deaad36b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e192aec960000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-11 22:31:44</sys_updated_on>
+        <type>Catalog Item Available for</type>
+        <update_guid>50d25aa5daf04310cf2ba18f586ff36a</update_guid>
+        <update_guid_history>50d25aa5daf04310cf2ba18f586ff36a:-936748785</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Course Center.Only authorized users can access it.">84a0115783b04b1027aba6d0deaad350</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-17 04:11:55</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_mtom">sc_cat_item_user_criteria_mtom</sys_db_object>
+        <sys_id>679c2ebc83744dd398df29fb3bde3791</sys_id>
+        <sys_metadata>9cd25aa583f0431027aba6d0deaad364</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Course Center.Only authorized users can access it.</sys_name>
+        <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
+        <sys_scope_delete display_value="">04ee96698a9c4c80802122cd43895900</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_9cd25aa583f0431027aba6d0deaad364</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_mtom_9cd25aa583f0431027aba6d0deaad364">54d25aa583f0431027aba6d0deaad36b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:11:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

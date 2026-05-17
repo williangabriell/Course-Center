@@ -36,7 +36,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>bb77eb1e8378831027aba6d0deaad32a</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Rapid API Integration</sys_name>
         <sys_overrides/>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
@@ -44,7 +44,7 @@
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
         <sys_update_name>sys_hub_flow_bb77eb1e8378831027aba6d0deaad32a</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-05-14 16:48:21</sys_updated_on>
+        <sys_updated_on>2026-05-17 20:56:16</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
@@ -1137,7 +1137,7 @@
         <sys_created_on>2026-05-14 12:41:56</sys_created_on>
         <sys_id>42982f9e8378831027aba6d0deaad3c3</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1160,7 +1160,7 @@
         <sys_created_on>2026-05-14 12:41:56</sys_created_on>
         <sys_id>75982f9e8378831027aba6d0deaad3bd</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -1183,7 +1183,7 @@
         <sys_created_on>2026-05-14 12:41:56</sys_created_on>
         <sys_id>c2982f9e8378831027aba6d0deaad3c8</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2284,7 +2284,7 @@
         <sys_created_on>2026-05-14 12:41:57</sys_created_on>
         <sys_id>1a986f9e8378831027aba6d0deaad38e</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Changed Fields</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2307,7 +2307,7 @@
         <sys_created_on>2026-05-14 12:41:57</sys_created_on>
         <sys_id>5e986f9e8378831027aba6d0deaad376</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Record</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2330,7 +2330,7 @@
         <sys_created_on>2026-05-14 12:41:57</sys_created_on>
         <sys_id>5e986f9e8378831027aba6d0deaad3a5</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="Course Center" source="x_1902784_course_0">dcba58258334031027aba6d0deaad38f</sys_package>
         <sys_policy/>
         <sys_scope display_value="Course Center">dcba58258334031027aba6d0deaad38f</sys_scope>
@@ -2352,7 +2352,7 @@
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
         <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"6a98af9e8378831027aba6d0deaad317","name":"plan","plan_signature":null}}</plan>
         <plan_id>bb77eb1e8378831027aba6d0deaad32a</plan_id>
-        <snapshot>5311e8ae8330c31027aba6d0deaad39d</snapshot>
+        <snapshot>4617b86383bc8b1027aba6d0deaad3b8</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-05-14 12:41:58</sys_created_on>
         <sys_domain>global</sys_domain>
